@@ -51305,8 +51305,7 @@ countries = {
 
     # --- MUA ---
 
-    DAI = {
-        #Dai Viet
+    DAI = { #Dai Viet
         own_control_core = {
             thang_long
             anbang quang_yen van_don
@@ -54643,8 +54642,7 @@ countries = {
     # east_china_region
     # -----------------
 
-    CHI = {
-        #Míng
+    CHI = { #Míng/Ming
         own_control_core = {
             #Proper China
             ningde fuan changshi
@@ -54795,7 +54793,6 @@ countries = {
             qiongzhou pujiang_qiongzhou dayi
             qingchuan
             nanchong yingshan_shunqing huaying xichong yilong linshui qujiang_guangan liujiang yuechi xiangru dazhu
-            huili huichuan_dechang kuozhou puge
             qixian_tongchuan pengxi lezhi xiaoxi shehong anyue yanting zhongjiang suining
             yibin changning_changning fushun nanxi qingfu xuanhua
             mingshan yandao rongjing
@@ -54826,6 +54823,26 @@ countries = {
             guzhou yongcong longquanping liping
             wuluo qiongshui tongren tixi
             wuzhai xiajiang yanhe tonggu_liping
+
+            huili huichuan_dechang
+            guide
+            kunming lufeng yiliang kunyang anning chenggong yimen songming fumin zhennan dingyuan_chuxiong weichu nanan heyang jiangchuan lunan xinxing #Liang Administrative Region
+            taihe_dali binchuan yangbei yunnan langqiong midu dingbian_shunning yongping_yongchang #Dali Tusi
+            nanning #Qujing Tusi
+            jianshui #Jianshui Tusi
+            xisha tonghai pingdian xie #Ningzhou Tusi
+            heqing jianchuan #Heqing Tusi
+            ningfan jinshajiang #Běishèng Tusi
+            mengding_mengzi #Nalou Tusi
+            zhanyi #Zhanyi Tusi
+            mengzi #Annan Tusi
+            jianchang_sichuan lizhou_mahu #Luoluosi
+            yunlian #Yunlian Tusi
+            rongxian #Rong Tusi
+            luoji #Gong Tusi
+            qijiang # Nanping Tusi
+            dingnan_anshun puding #Puding Tusi
+            puan_puan #Pu'an Tusi
         }
 
         our_cores_conquered_by_others = { }
@@ -54888,36 +54905,8 @@ countries = {
             jianning_culture
             hui_muslim_culture
             wuzhou_culture
+            dian_culture
 		}
-        tolerated_cultures = {
-            minnan_culture
-            chaozhou_culture
-            fulao_culture
-            yuehai_culture
-            xinhui_culture
-            leizhou_culture
-            qiong_culture
-            huazhou_culture
-            gaozhou_culture
-            wuchuan_culture
-            yangjiang_culture
-            guangxin_culture
-            zhuang_culture
-            yao_china_culture
-            yi_culture
-            miao / hmong_culture
-            lahu_culture
-            sui_culture
-            mulam_culture
-            kam_culture
-            rma_culture
-            shu_culture
-            tubai_culture
-            amdowa_culture
-            monguor_culture
-            yugur_culture
-            hlai_culture
-        }
         flag = "CHI_Ming"
         country_name = "MNG"
         court_language = southern_mandarin_dialect
@@ -62422,10 +62411,38 @@ countries = {
 
     # south_china_region
     # ------------------
-
-    YNA = {
-        #Yunnan
+    NYZ = { #Sip Song Chau Tai (Níngyuǎnzhōu)
         own_control_core = {
+            phong_tho muong_te
+        }
+
+        include = "asia_advanced_tribe"
+        government = {
+            ruler = random
+        }
+        capital = muong_te
+    }
+    LNG = { #Liang
+
+        our_cores_conquered_by_others = {
+            kunming lufeng yiliang kunyang anning chenggong yimen songming fumin
+            zhennan dingyuan_chuxiong weichu nanan
+            heyang jiangchuan lunan xinxing
+        }
+
+        capital = kunming
+        include = "chinese_monarchy"
+        include = "expl_silk_road_west"
+        include = "expl_silk_road_center"
+        include = "expl_silk_road_east"
+        government = { type = monarchy }
+        court_language = northern_mandarin_dialect
+        liturgical_language = classical_chinese_language
+        country_rank = rank_kingdom
+        capital = ganzhou
+    }
+    YNA = { #Yunnan
+        our_cores_conquered_by_others = {
             kunming lufeng yiliang songming fumin
             kunyang anning chenggong yimen
             heyang jiangchuan lunan xinxing
@@ -62437,37 +62454,403 @@ countries = {
         }
         capital = kunming
     }
-
-    # --- YNA ---
-
-    CXG = {
-        #Chuxiong
-        own_control_core = {
-            weichu dingyuan_chuxiong zhennan nanan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = weichu
-    }
-
-    # --- CXG ---
-
-    DLI = {
-        #Dali province
-        own_control_core = {
+    CDL = { #Dali
+		our_cores_conquered_by_others = {
+			taihe_dali menghua yunlong binchuan yangbei wujing yunnan langqiong
+			midu dingbian_shunning
+			yongping_yongchang luzhang
+		}
+		include = "far_east_asia_monarchy_no_coast"
+		capital = taihe_dali
+		court_language = southern_mandarin_dialect
+		government = {
+			ruler = random
+		}
+		country_rank = rank_kingdom
+	}
+    DLI = { #Dali province
+        our_cores_conquered_by_others = {
             taihe_dali menghua yunlong binchuan yangbei wujing yunnan langqiong
             midu dingbian_shunning
             yongping_yongchang
         }
-
         include = "south_east_asia_monarchy_no_mandala_no_coast"
         government = {
             ruler = random
         }
         capital = taihe_dali
+    }
+    QJG = { #Qujing
+        our_cores_conquered_by_others = {
+            nanning
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = nanning
+    }
+    JSI = { #Jianshui
+        our_cores_conquered_by_others = {
+            jianshui
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = jianshui
+    }
+    NGZ = { #Ningzhou
+        our_cores_conquered_by_others = {
+            xisha tonghai pingdian xie
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = xisha
+    }
+    HQG = { #Heqing
+        our_cores_conquered_by_others = {
+            heqing jianchuan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = heqing
+    }
+    NNN = { #Annan
+        our_cores_conquered_by_others = {
+            mengzi
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = mengzi
+    }
+    YNL = { #Yunlian
+        our_cores_conquered_by_others = {
+            yunlian
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = yunlian
+    }
+    RNG = { #Rong
+        our_cores_conquered_by_others = {
+            rongxian
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = rongxian
+    }
+    GNG = { #Gong
+        our_cores_conquered_by_others = {
+            luoji
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = luoji
+    }
+    NPG = { #Nanping
+        our_cores_conquered_by_others = {
+            qijiang
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = qijiang
+    }
+    #Alive Tusi
+    WIS = { #Weishan
+        own_control_core = {
+            menghua
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = menghua
+    }
+    SNN = { #Shunning
+        own_control_core = {
+            dingbian_shunning
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = dingbian_shunning
+    }
+    LJG = { #Lijiang
+        own_control_core = {
+            tongan_lijiang jujin
+        }
+
+        own_control_integrated = {
+            lanzhou_lanzhou
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = tongan_lijiang
+    }
+    YNG = { #Yongning
+        own_control_core = {
+            yongning_baisheng
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = yongning_baisheng
+    }
+    LAG = { #Langqu
+        own_control_core = {
+            langqu
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = langqu
+    }
+    MUZ = { #Muli
+        own_control_core = {
+            muli waerhdje kheong
+        }
+
+        include = "asia_advanced_no_pagan_tribe"
+        capital = muli
+        government = {
+            type = theocracy
+            ruler = random
+        }
+    }
+    BZH = { #Yongsheng (Běishèng)
+        own_control_core = {
+            beisheng
+        }
+        our_cores_conquered_by_others = {
+            ningfan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = ningfan
+    }
+    YJI = { #Runyan (Yánjǐng)
+        own_control_core = {
+            runyan pingchuan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = runyan
+    }
+    ZUO = { #Zuosuo
+        own_control_core = {
+            zuosuo
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = zuosuo
+    }
+    YAN = { #Yáo'ān
+        own_control_core = {
+            yaozhou dayao juque
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = yaozhou
+    }
+    YNJ = { #Yuanjiang
+        own_control_core = {
+            yuanjiang_yuanjiang malongtalang
+        }
+
+        own_control_integrated = {
+            talang tongguan_yuanjiang luokong
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = yuanjiang_yuanjiang
+    }
+    NLU = { #Nalou
+        own_control_core = {
+            nalou
+        }
+
+        our_cores_conquered_by_others = {
+            mengding_mengzi
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = nalou
+    }
+    NWU = { #Niuwu
+        own_control_core = {
+            niuwu puri_simao situo
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = yuanjiang_yuanjiang
+    }
+    WDG = { #Wǔdìng
+        own_control_core = {
+            hequ_wuding yuanmou luquan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = hequ_wuding
+    }
+    DCN = { #Dongchuan
+        own_control_core = {
+            dongchuan zhehai qiaojia tangdan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = dongchuan
+    }
+    WNG = { #Wumeng
+        own_control_core = {
+            wumeng luozuoguan yongshan daguan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = wumeng
+    }
+    WSA = { #Wusa
+        own_control_core = {
+            wusa zhaoban heizhang
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = wusa
+    }
+    RND = { #Xundian (Réndé)
+        own_control_core = {
+            rende
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = rende
+    }
+    ZYI = { #Zhanyi
+        own_control_core = {
+            kedu
+        }
+        our_cores_conquered_by_others = {
+            zhanyi
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = kedu
+    }
+    MLG = { #Malong
+        own_control_core = {
+            malong_qujing
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = malong_qujing
+    }
+    LLN = { #Luliang
+        own_control_core = {
+            luliang
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = luliang
+    }
+    LXG = { #Luoxiong
+        own_control_core = {
+            luoxiong
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = luoxiong
+    }
+    YZO = { #Yizuo
+        own_control_core = {
+            luoshan_qujing
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = luoshan_qujing
     }
     MLE = { #Mile
         own_control_core = {
@@ -62483,65 +62866,6 @@ countries = {
         }
         capital = mile
     }
-
-    # --- MLE ---
-
-    LBO = { #Leibo
-        own_control_core = {
-            leibo
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = leibo
-    }
-
-    # --- LBO ---
-
-    YZO = { #Yizuo
-        own_control_core = {
-            luoshan_qujing
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = luoshan_qujing
-    }
-
-    # --- YZO ---
-
-    MLG = { #Malong
-        own_control_core = {
-            malong_qujing
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = malong_qujing
-    }
-
-    # --- MLG ---
-
-    LLN = { #Luliang
-        own_control_core = {
-            luliang
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = luliang
-    }
-
-    # --- LLN ---
-
     SZG = { #Shizong
         own_control_core = {
             shizong
@@ -62553,12 +62877,133 @@ countries = {
         }
         capital = shizong
     }
-
-    # --- SZG ---
-
-    NPG = { #Nanping
+    GGX = { #Guangxi
         own_control_core = {
-            qijiang
+            guangxi qiubei
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = guangxi
+    }
+    WEM = { #Weimo
+        own_control_core = {
+            wucao weimo jiaha
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = weimo
+    }
+    AGN = { #Ami (Aning)
+        own_control_core = {
+            ami
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = ami
+    }
+    SPG = { #Shiping
+        own_control_core = {
+            shiping
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = shiping
+    }
+    LLS = { #Luóluósī
+        own_control_core = {
+            beishe zhenxi_lizhou suzhou kuozhou puge
+        }
+        our_cores_conquered_by_others = {
+            jianchang_sichuan lizhou_mahu
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = beishe
+    }
+    LUU = { #Lugu
+        own_control_core = {
+            lugu
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = lugu
+    }
+    QIO = { #Qiongbu
+        own_control_core = {
+            qiongbu
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = qiongbu
+    }
+    CGZ = { #Chāngzhōu
+        own_control_core = {
+            dechang
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = dechang
+    }
+    XLG = { #Xianlong
+        own_control_core = {
+            mingyi mala
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = mingyi
+    }
+    MHU = { #Mahu
+        own_control_core = {
+            mabian muchuan mahu
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = mabian
+    }
+    LBO = { #Leibo
+        own_control_core = {
+            leibo
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = leibo
+    }
+    SXI = { #Shuixi
+        own_control_core = {
+            shuicheng zhijin huozhu caoni cengtai dafang jinji dagu_shunyuan shuixi
         }
 
         include = "south_east_asia_monarchy_no_mandala_no_coast"
@@ -62566,12 +63011,163 @@ countries = {
             ruler = random
         }
         tolerated_cultures = {
-            shu_culture
+            hmong_culture
         }
-        capital = qijiang
+        capital = shuicheng
     }
+    CLE = { #Yongning (Chelei)
+        own_control_core = {
+            gulin yongning
+        }
 
-    # --- NPG ---
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        tolerated_cultures = {
+            hmong_culture
+        }
+        capital = gulin
+    }
+    BZU = { #Bozhou
+        own_control_core = {
+            bozhou wujiang_bozhou shaxi suiyang bochuan zizhou renhuai
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = bozhou
+    }
+    ZNX = { #Mangbu (Zhenxiong)
+        own_control_core = {
+            mangbu luojiao guihua
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        tolerated_cultures = {
+            hmong_culture
+        }
+        capital = mangbu
+    }
+    PDN = { #Puding
+        own_control_core = {
+            guangsuoling kangzuo xibao zhenning
+        }
+        our_cores_conquered_by_others = {
+            dingnan_anshun puding
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        tolerated_cultures = {
+            hmong_culture
+        }
+        capital = guangsuoling
+    }
+    PAN = { #Pu'an
+        own_control_core = {
+            huangcaoba anlong lemin
+        }
+        our_cores_conquered_by_others = {
+            puan_puan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        tolerated_cultures = {
+            hmong_culture
+        }
+        capital = huangcaoba
+    }
+    YNN = { #Yongning
+        own_control_core = {
+            xincheng_annan xinxing_annan annan
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = xincheng_annan
+    }
+    NLG = { #Anlong
+        own_control_core = {
+            ceheng xilong zhenfeng machang lucheng
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        tolerated_cultures = {
+            gelao_culture
+        }
+        capital = ceheng
+    }
+    GNN = { #Guangnan
+        own_control_core = {
+            guangnan zhehong bangban
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = guangnan
+    }
+    FZH = { #Fuzhou
+        own_control_core = {
+            fuzhou_guangnan boai
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = fuzhou_guangnan
+    }
+    LZO = { #Luozuo
+        our_cores_conquered_by_others = {
+            boai
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = boai
+    }
+    LZI = { #Liangzhai
+        own_control_core = {
+            bazhai nanlang xisa
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = bazhai
+    }
+    SZI = { #Shezi
+        own_control_core = {
+            lihua jiaohua
+        }
+
+        include = "south_east_asia_monarchy_no_mandala_no_coast"
+        government = {
+            ruler = random
+        }
+        capital = lihua
+    }
 
     ZNZ = { #Zhenzhou
         own_control_core = {
@@ -62822,37 +63418,6 @@ countries = {
 
     # --- PGB ---
 
-    YNN = { #Yongning
-        own_control_core = {
-            xincheng_annan xinxing_annan annan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = xincheng_annan
-    }
-
-    # --- YNN ---
-
-    NLG = { #Anlong
-        own_control_core = {
-            ceheng xilong zhenfeng machang lucheng
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            gelao_culture
-        }
-        capital = ceheng
-    }
-
-    # --- NLG ---
-
     SHG = { #Shanglin
         own_control_core = {
             xilin bada
@@ -62965,34 +63530,6 @@ countries = {
 
     # --- SGS ---
 
-    LZO = { #Luozuo
-        own_control_core = {
-            boai
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = boai
-    }
-
-    # --- LZO ---
-
-    FZH = { #Fuzhou
-        own_control_core = {
-            fuzhou_guangnan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = fuzhou_guangnan
-    }
-
-    # --- FZH ---
-
     GZH = { #Guzhou
         own_control_core = {
             guzhou
@@ -63081,52 +63618,6 @@ countries = {
 
     # --- SZH ---
 
-    LNG = {
-        #Liang
-
-        our_cores_conquered_by_others = {
-            kunming lufeng yiliang kunyang anning chenggong yimen songming fumin
-            zhennan dingyuan_chuxiong weichu nanan
-            heyang jiangchuan lunan xinxing
-        }
-
-        capital = kunming
-        include = "chinese_monarchy"
-        include = "expl_silk_road_west"
-        include = "expl_silk_road_center"
-        include = "expl_silk_road_east"
-        government = { type = monarchy }
-        court_language = northern_mandarin_dialect
-        liturgical_language = classical_chinese_language
-        country_rank = rank_kingdom
-        capital = ganzhou
-
-        tolerated_cultures = {
-            yi_culture
-            lahu_culture
-        }
-    }
-
-    # --- LNG ---
-
-    BZU = { #Bozhou
-        own_control_core = {
-            bozhou wujiang_bozhou shaxi suiyang bochuan zizhou renhuai
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            shu_culture
-            hmong_culture
-        }
-        capital = bozhou
-    }
-
-    # --- BZU ---
-
     MMA = {
         #Mong Mao
         own_control_core = {
@@ -63208,23 +63699,6 @@ countries = {
 
     # --- LIN ---
 
-    SXI = { #Shuixi
-        own_control_core = {
-            shuicheng zhijin huozhu caoni cengtai dafang jinji dagu_shunyuan shuixi
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            hmong_culture
-        }
-        capital = shuicheng
-    }
-
-    # --- SXI ---
-
     SDG = { #Shuidong
         own_control_core = {
             suidong dizhai guizhou_guizhou jinzhu xintian longli
@@ -63242,102 +63716,6 @@ countries = {
 
     # --- SDG ---
 
-    YNJ = { #Yuanjiang
-        own_control_core = {
-            yuanjiang_yuanjiang malongtalang
-        }
-
-        own_control_integrated = {
-            talang tongguan_yuanjiang luokong
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            yi_culture
-        }
-        capital = yuanjiang_yuanjiang
-    }
-
-    # --- YNJ ---
-
-    LJG = { #Lijiang
-        own_control_core = {
-            tongan_lijiang jujin
-        }
-
-        own_control_integrated = {
-            gongshan adeqiu linxi zhuluo lanzhou_lanzhou zhiziluo luzhang
-        }
-
-        include = "asia_advanced_tribe"
-
-        tolerated_cultures = {
-            bai_culture
-        }
-
-        capital = tongan_lijiang
-        government = {
-            ruler = random
-        }
-    }
-
-    # --- LJG ---
-
-    GGX = { #Guangxi
-        own_control_core = {
-            qiubei wucao guangxi weimo jiaha
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            hani_culture
-        }
-        capital = qiubei
-    }
-
-    # --- GGX ---
-
-    PDN = { #Puding
-        own_control_core = {
-            dingnan_anshun puding guangsuoling kangzuo xibao zhenning
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            hmong_culture
-        }
-        capital = dingnan_anshun
-    }
-
-    # --- PDN ---
-
-    PAN = { #Pu'an
-        own_control_core = {
-            puan_puan huangcaoba anlong lemin
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            hmong_culture
-            yi_culture
-        }
-        capital = puan_puan
-    }
-
-    # --- PAN ---
-
     TNZ = { #Tianzhou
         own_control_core = {
             laian_tianzhou bama sienzhou tianzhou baishan
@@ -63352,23 +63730,6 @@ countries = {
 
     # --- TNZ ---
 
-    BZH = { #Běishèng
-        own_control_core = {
-            ningfan beisheng jinshajiang
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            yi_culture
-        }
-        capital = ningfan
-    }
-
-    # --- BZH ---
-
     TPG = { #Taiping
         own_control_core = {
             chongshan longzhou_longzhou mingying doukang guwan
@@ -63382,20 +63743,6 @@ countries = {
     }
 
     # --- TPG ---
-
-    GNN = { #Guangnan
-        own_control_core = {
-            guangnan zhehong bangban
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = guangnan
-    }
-
-    # --- GNN ---
 
     MGK = { #Möng Ku
         own_control_core = {
@@ -63413,34 +63760,6 @@ countries = {
     }
 
     # --- MGK ---
-
-    NGZ = { #Ningzhou
-        own_control_core = {
-            xisha tonghai pingdian xie
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = xisha
-    }
-
-    # --- NGZ ---
-
-    QJG = { #Qujing
-        own_control_core = {
-            nanning
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = nanning
-    }
-
-    # --- QJG ---
 
     SMG = { #Siming
         own_control_core = {
@@ -63544,54 +63863,6 @@ countries = {
 
     # --- MHA ---
 
-    NWU = { #Niuwu
-        own_control_core = {
-            niuwu puri_simao situo
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            tai_lu_culture
-        }
-        capital = yuanjiang_yuanjiang
-    }
-
-    # --- NWU ---
-
-    YAN = { #Yáo'ān
-        own_control_core = {
-            yaozhou dayao juque
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            yi_culture
-        }
-        capital = yaozhou
-    }
-
-    # --- YAN ---
-
-    WDG = { #Wǔdìng
-        own_control_core = {
-            hequ_wuding yuanmou luquan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = hequ_wuding
-    }
-
-    # --- WDG ---
-
     ZNN = { #Zhen'an
         own_control_core = {
             zhenan_guishun guishun xiaozhenan
@@ -63605,20 +63876,6 @@ countries = {
     }
 
     # --- ZNN ---
-
-    LZI = { #Liangzhai
-        own_control_core = {
-            bazhai nanlang xisa
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = bazhai
-    }
-
-    # --- LZI ---
 
     GYT = { #Gyelthang
         own_control_core = {
@@ -63657,89 +63914,6 @@ countries = {
 
     # --- MWO ---
 
-    NYZ = { #Níngyuǎnzhōu
-        own_control_core = {
-            phong_tho muong_te
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            dai_culture
-        }
-        capital = muong_te
-    }
-
-    # --- NYZ ---
-
-    NLU = { #Nalou
-        own_control_core = {
-            mengding_mengzi
-        }
-
-        own_control_integrated = {
-            nalou
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            dai_culture
-        }
-        capital = mengding_mengzi
-    }
-
-    # --- NLU ---
-
-    HQG = { #Heqing
-        own_control_core = {
-            heqing jianchuan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = heqing
-    }
-
-    # --- HQG ---
-
-    ZYI = { #Zhanyi
-        own_control_core = {
-            zhanyi kedu
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = zhanyi
-    }
-
-    # --- ZYI ---
-
-    SZI = { #Shezi
-        own_control_core = {
-            lihua jiaohua
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            yi_culture
-        }
-        capital = lihua
-    }
-
-    # --- SZI ---
-
     DYN = { #Duyun
         own_control_core = {
             duyun pingzhu
@@ -63756,96 +63930,6 @@ countries = {
     }
 
     # --- DYN ---
-
-    NNN = { #Annan
-        own_control_core = {
-            mengzi
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = mengzi
-    }
-
-    # --- NNN ---
-
-    AGN = { #Aning
-        own_control_core = {
-            ami
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            hani_culture
-        }
-        capital = ami
-    }
-
-    # --- AGN ---
-
-    JSI = { #Jianshui
-        own_control_core = {
-            jianshui
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = jianshui
-    }
-
-    # --- JSI ---
-
-    SPG = { #Shiping
-        own_control_core = {
-            shiping
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = shiping
-    }
-
-    # --- SPG ---
-
-    RND = { #Réndé
-        own_control_core = {
-            rende
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = rende
-    }
-
-    # --- RND ---
-
-    LXG = { #Luoxiong
-        own_control_core = {
-            luoxiong
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            zhuang_culture
-        }
-        capital = luoxiong
-    }
-
-    # --- LXG ---
 
     PDG = { #Pingding
         own_control_core = {
@@ -64127,7 +64211,7 @@ countries = {
     # --- MAR ---
 
     AMD = { #Amdo
-        own_control_core = {
+        our_cores_conquered_by_others = {
             chabcha buha caka dulan dungkar_amdo guolimu qardam amnye_machen quge sailahai zeku muxihe sanjiaocheng
         }
 
@@ -64505,20 +64589,6 @@ countries = {
 
     # --- SNP ---
 
-    LLS = { #Luóluósī
-        own_control_core = {
-            beishe lizhou_mahu zhenxi_lizhou qiongbu suzhou lugu jianchang_sichuan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = jianchang_sichuan
-    }
-
-    # --- LLS ---
-
     MNZ = {
         #Minzhou
         our_cores_conquered_by_others = {
@@ -64535,76 +64605,6 @@ countries = {
     }
 
     # --- MNZ ---
-
-    YJI = { #Yánjǐng
-        own_control_core = {
-            runyan zuosuo pingchuan
-        }
-
-        own_control_integrated = {
-            mala
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            yi_culture
-        }
-        capital = runyan
-    }
-
-    # --- YJI ---
-
-    DCN = { #Dongchuan
-        own_control_core = {
-            dongchuan zhehai qiaojia tangdan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = dongchuan
-    }
-
-    # --- DCN ---
-
-    WNG = { #Wumeng
-        own_control_core = {
-            wumeng luozuoguan yongshan daguan
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            shu_culture
-        }
-        capital = wumeng
-    }
-
-    # --- WNG ---
-
-    MHU = { #Mahu
-        own_control_core = {
-            mabian muchuan mahu
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            shu_culture
-        }
-        capital = mabian
-    }
-
-    # --- MHU ---
-
     KHG = { #Khagya
         own_control_core = {
             amchok taktsang sangqu tso_gon
@@ -64623,37 +64623,6 @@ countries = {
     }
 
     # --- KHG ---
-
-    ZNX = { #Zhenxiong
-        own_control_core = {
-            mangbu luojiao guihua
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            hmong_culture
-        }
-        capital = mangbu
-    }
-
-    # --- ZNX ---
-
-    WSA = { #Wusa
-        own_control_core = {
-            wusa zhaoban heizhang
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = wusa
-    }
-
-    # --- WSA ---
 
     TNQ = { #Tianquan
         own_control_core = {
@@ -64674,7 +64643,7 @@ countries = {
 
     # --- TNQ ---
 
-    TSK = { #TSK
+    TSK = { #Tsakho
         own_control_core = {
             baoning_maozhou maerkang qiongxi
         }
@@ -64708,23 +64677,6 @@ countries = {
     }
 
     # --- TAZ ---
-
-    CLE = { #Chelei
-        own_control_core = {
-            gulin yongning
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            hmong_culture
-        }
-        capital = gulin
-    }
-
-    # --- CLE ---
 
     MCI = { #Muchi
         own_control_core = {
@@ -64781,88 +64733,6 @@ countries = {
             ruler = random
         }
     }
-
-    # --- HEZ ---
-
-    CGZ = { #Chāngzhōu
-        own_control_core = {
-            dechang
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = dechang
-    }
-
-    # --- CGZ ---
-
-    XLG = { #Xianlong
-        own_control_core = {
-            mingyi
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        capital = mingyi
-    }
-
-    # --- XLG ---
-
-    YNL = { #Yunlian
-        own_control_core = {
-            yunlian
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            shu_culture
-        }
-        capital = yunlian
-    }
-
-    # --- YNL ---
-
-    RNG = { #Rong
-        own_control_core = {
-            rongxian
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            shu_culture
-        }
-        capital = rongxian
-    }
-
-    # --- RNG ---
-
-    GNG = { #Gong
-        own_control_core = {
-            luoji
-        }
-
-        include = "south_east_asia_monarchy_no_mandala_no_coast"
-        government = {
-            ruler = random
-        }
-        tolerated_cultures = {
-            shu_culture
-        }
-        capital = luoji
-    }
-
-    # --- GNG ---
-
     SZU = { #Shizu
         own_control_core = {
             shizhu
@@ -64941,7 +64811,7 @@ countries = {
     # --- JIZ ---
 
     BIR = { #Biri
-        own_control_core = {
+        our_cores_conquered_by_others = {
             guide
         }
 
@@ -82831,29 +82701,6 @@ countries = {
     }
 
     # --- MGE ---
-
-    YNG = { #Yongning
-        own_control_core = {
-            yongning_baisheng muli kheong langqu
-        }
-
-        own_control_integrated = {
-            waerhdje
-        }
-
-        include = "asia_advanced_tribe"
-
-        tolerated_cultures = {
-            yi_culture
-        }
-
-        capital = yongning_baisheng
-        government = {
-            ruler = random
-        }
-    }
-
-    # --- YNG ---
 
     MUU = {
         #Mulun
