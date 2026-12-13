@@ -3347,3 +3347,24 @@ ING = { # Ingolstadt - city arms: azure panther, red-armed, on argent
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
 	}
 }
+GNV = { # Geneva 1440 - per pale Or, demi-eagle sable, red-armed | Gules, key Or palewise
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "yellow"
+	color2 = "red"
+	color3 = "black"
+
+	colored_emblem = {
+		texture = "ce_eagle_wide_per_pale_half.dds"
+		color1 = color3
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+		mask = { 1 }
+	}
+	colored_emblem = {
+		texture = "ce_key_in_pale_short.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.70 0.5 } scale = { -0.5 -1.0 } }
+	}
+}
