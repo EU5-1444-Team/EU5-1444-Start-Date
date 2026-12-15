@@ -3368,3 +3368,27 @@ GNV = { # Geneva 1440 - per pale Or, demi-eagle sable, red-armed | Gules, key Or
 		instance = { position = { 0.70 0.5 } scale = { -0.5 -1.0 } }
 	}
 }
+
+LUX_moravia = { # Luxembourg with Moravia — quarterly Luxembourg & Moravia (like BRB_limburg)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "blue_light"
+	color3 = "red_secondary"
+
+	sub = {
+		parent = "LUX" # Q1 Q4 Luxembourg
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "MVA" # Q2 Q3 Moravia
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+		color1 = "grey"
+		color2 = "grey"
+	}
+}

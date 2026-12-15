@@ -1186,3 +1186,43 @@ KOR = {
 		priority = 1
 	}
 }
+
+REPLACE:LUX = { # Luxembourg (vanilla list + Moravia variant)
+	flag_definition = {
+		coa = LUX
+		priority = 1
+	}
+	flag_definition = {
+		coa = LUX_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = LUX_moravia
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					AND = {
+						owns = location:olomouc
+						owns = location:brno
+					}
+					any_subject_or_below = { this = c:MVA }
+					any_subject = {
+						owns = location:olomouc
+						owns = location:brno
+					}
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = LUX_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
