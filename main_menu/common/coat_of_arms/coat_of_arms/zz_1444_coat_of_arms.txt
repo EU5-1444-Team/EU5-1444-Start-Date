@@ -2842,6 +2842,25 @@ SCA_wittelsbach = { # Christopher III Norway
 		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
     }
 }
+TTL = { # Three Leagues: top quarters split, ibex across the full bottom
+    pattern = "pattern_quarterly_flag.dds"
+    color1 = "white"
+    color2 = "blue"
+    color3 = "white"
+    color4 = "white"
+    sub = {
+        parent = "sub_ttl_black_white" # top-left: left black, right white
+		instance = { scale = { 0.49 0.49 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_ttl_blue_gold" # top-right: nested blue/yellow squares
+		instance = { scale = { 0.49 0.49 } offset = { 0.51 0.0 } }
+    }
+    sub = {
+        parent = "BCH" # bottom: ibex stretched across the full width
+		instance = { scale = { 1.0 0.49 } offset = { 0.0 0.51 } }
+    }
+}
 SCA_denmark = { # Denmark Scandi
 	pattern = "pattern_quarterly_flag.dds"
 	color1 = "red"
@@ -3366,6 +3385,37 @@ GNV = { # Geneva 1440 - per pale Or, demi-eagle sable, red-armed | Gules, key Or
 		color1 = color1
 		color2 = color1
 		instance = { position = { 0.70 0.5 } scale = { -0.5 -1.0 } }
+	}
+}
+KUL = { # Bayreuth (Brandenburg-Kulmbach) - quarterly Zollern checky / Nuremberg lion, crossed horns (EU4 Bayreuth flag)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color3 = "black"
+
+	sub = {
+		parent = "sub_bayreuth_checky" # Q1/Q4 Zollern checky
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_lion" # Q2/Q3 Nuremberg lion
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	colored_emblem = { # black horn NW-SE
+		texture = "ce_bayreuth_horn.dds"
+		color1 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = { # white horn NE-SW, black outline
+		texture = "ce_bayreuth_horn.dds"
+		color1 = color3
+		instance = { position = { 0.5 0.5 } scale = { -1.06 1.06 } }
+	}
+	colored_emblem = { # white horn NE-SW
+		texture = "ce_bayreuth_horn.dds"
+		color1 = color1
+		instance = { position = { 0.5 0.5 } scale = { -1.0 1.0 } }
 	}
 }
 
