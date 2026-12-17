@@ -1233,3 +1233,35 @@ REPLACE:LUX = { # Luxembourg (vanilla list + Moravia variant)
 		}
 	}
 }
+
+REPLACE:MFA = { # Montferrat (vanilla list + Palaiologos variant)
+	flag_definition = {
+		coa = MFA
+		priority = 1
+	}
+	flag_definition = {
+		coa = MFA_paleologos
+		priority = 10
+		trigger = {
+			exists = dynasty:palaiologos_monferrato_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:palaiologos_monferrato_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:palaiologos_monferrato_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = MFA_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}

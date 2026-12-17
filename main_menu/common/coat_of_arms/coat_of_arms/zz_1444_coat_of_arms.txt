@@ -3419,6 +3419,30 @@ KUL = { # Bayreuth (Brandenburg-Kulmbach) - quarterly Zollern checky / Nuremberg
 	}
 }
 
+MFA_paleologos = { # Montferrat under the Palaiologos marquises — quarterly Montferrat & Byzantine Palaiologos (tetragram cross)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "yellow"
+
+	sub = {
+		parent = "MFA" # Q1 Q4 Montferrat
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BYZ" # Q2 Q3 Palaiologos (Byzantine tetragrammatic cross)
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+		color1 = "grey"
+		color2 = "grey"
+	}
+}
+
 LUX_moravia = { # Luxembourg with Moravia — quarterly Luxembourg & Moravia (like BRB_limburg)
 	pattern = "pattern_solid.dds"
 	color1 = "white"
