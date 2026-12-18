@@ -1325,3 +1325,35 @@ REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
 		}
 	}
 }
+
+REPLACE:HAI = { # Hainaut (vanilla list + Wittelsbach variant)
+	flag_definition = {
+		coa = HAI
+		priority = 1
+	}
+	flag_definition = {
+		coa = HAI_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = HAI_ancient
+		priority = 50
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+}
