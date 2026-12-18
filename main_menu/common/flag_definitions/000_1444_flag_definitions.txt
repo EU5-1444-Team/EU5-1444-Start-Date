@@ -1265,3 +1265,63 @@ REPLACE:MFA = { # Montferrat (vanilla list + Palaiologos variant)
 		}
 	}
 }
+
+REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
+	flag_definition = {
+		coa = BRA
+		priority = 1
+	}
+	flag_definition = {
+		coa = BRA_crown
+		priority = 2
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_crown_scepter_sword
+		priority = 5
+		trigger = {
+			coa_def_kingdom_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_merchant
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}

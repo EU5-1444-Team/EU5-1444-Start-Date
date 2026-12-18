@@ -3555,3 +3555,27 @@ RUG = { # Rügen — Or, a lion rampant sable crowned gules, on a base azure/gul
 		instance = { position = { 0.839 0.928 } scale = { 0.322 0.143 } }
 	}
 }
+
+BRA_wittelsbach = { # Brandenburg under the Wittelsbachs — quarterly Wittelsbach (Bavaria lozengy) & Brandenburg (like BRB_limburg)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "blue"
+	color3 = "red"
+
+	sub = {
+		parent = "BAV" # Q1 Q4 Wittelsbach
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BRA" # Q2 Q3 Brandenburg
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+		color1 = "grey"
+		color2 = "grey"
+	}
+}
