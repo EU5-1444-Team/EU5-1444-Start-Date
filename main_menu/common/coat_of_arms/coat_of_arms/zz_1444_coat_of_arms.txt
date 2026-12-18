@@ -3466,3 +3466,92 @@ LUX_moravia = { # Luxembourg with Moravia — quarterly Luxembourg & Moravia (li
 		color2 = "grey"
 	}
 }
+
+RUG = { # Rügen — Or, a lion rampant sable crowned gules, on a base azure/gules masoned (Rugia arms; full-size lion on yellow, brick base overlaid on its lower half)
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "black"
+	color3 = "red_secondary"
+	color4 = rgb { 135 26 22 }
+	color5 = rgb { 5 90 134 }
+
+	colored_emblem = { # black lion, red crown/claws — entire flag
+		texture = "ce_lion_crowned_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = { # blue base rectangle (bottom half, over the lion)
+		texture = "ce_solid.dds"
+		color1 = color5
+		color2 = color5
+		instance = { position = { 0.5 0.786 } scale = { 1.0 0.428 } }
+	}
+	colored_emblem = { # black divider line at top of base
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.566 } scale = { 1.0 0.012 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.500 0.637 } scale = { 0.342 0.147 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.304 0.780 } scale = { 0.393 0.146 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.696 0.780 } scale = { 0.394 0.146 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.161 0.928 } scale = { 0.338 0.159 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.839 0.928 } scale = { 0.338 0.159 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.500 0.637 } scale = { 0.326 0.131 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.304 0.780 } scale = { 0.377 0.130 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.696 0.780 } scale = { 0.378 0.130 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.161 0.928 } scale = { 0.322 0.143 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.839 0.928 } scale = { 0.322 0.143 } }
+	}
+}
