@@ -1357,3 +1357,28 @@ REPLACE:HAI = { # Hainaut (vanilla list + Wittelsbach variant)
 		}
 	}
 }
+
+REPLACE:HOL = { # Holland (vanilla DEFAULT + Wittelsbach variant)
+	flag_definition = {
+		coa = HOL
+		priority = 1
+	}
+	flag_definition = {
+		coa = HOL_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+}
