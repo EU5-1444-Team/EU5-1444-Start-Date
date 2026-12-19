@@ -1382,3 +1382,49 @@ REPLACE:HOL = { # Holland (vanilla DEFAULT + Wittelsbach variant)
 		}
 	}
 }
+
+REPLACE:PAL = { # Palatinate (vanilla list + Wittelsbach variant)
+	flag_definition = {
+		coa = PAL
+		priority = 1
+	}
+	flag_definition = {
+		coa = PAL_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = PAL_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+}
+
+REPLACE:FRI = { # Friesland (vanilla DEFAULT + West Frisia monarchy variant)
+	flag_definition = {
+		coa = FRI_monarchy
+		priority = 10
+		trigger = {
+			government_type = government_type:monarchy
+		}
+	}
+	flag_definition = {
+		coa = FRI
+		priority = 1
+	}
+}
