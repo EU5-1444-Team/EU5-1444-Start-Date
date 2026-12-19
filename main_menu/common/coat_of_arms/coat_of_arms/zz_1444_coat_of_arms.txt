@@ -3589,22 +3589,13 @@ BRA_wittelsbach = { # Brandenburg under the Wittelsbachs — quarterly Wittelsba
 	}
 }
 
-HAI_wittelsbach = { # Hainaut under the Wittelsbachs — quarterly Wittelsbach lozengy (Q1/Q4) & Hainaut red lion on gold (Q2/Q3), LBV-style construction
+HAI_wittelsbach = { # Hainaut under the Wittelsbachs: Bavarian lozenges with the quartered Avesnes-Hainaut arms
 	pattern = "pattern_quarterly_flag.dds"
-	color1 = "red"
+	color1 = "white"
 	color2 = "yellow"
 	color3 = "white"
 	color4 = "blue"
-	color5 = "blue_secondary"
 
-	colored_emblem = {
-		texture = "ce_lion_wide.dds"
-		color1 = color1
-		color2 = color5
-		color3 = color2
-		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
-		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
-	}
 	colored_emblem = {
 		texture = "ce_lozengy_bend.dds"
 		color1 = color4
@@ -3612,6 +3603,11 @@ HAI_wittelsbach = { # Hainaut under the Wittelsbachs — quarterly Wittelsbach l
 		color3 = color3
 		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
 		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "HAI"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
 	}
 }
 
