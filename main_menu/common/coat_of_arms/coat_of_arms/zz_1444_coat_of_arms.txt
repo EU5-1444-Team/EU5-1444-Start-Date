@@ -3840,3 +3840,24 @@ REPLACE:LIM = { # Limbourg
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
 	}
 }
+
+TIR_gorz = { # Tyrol quartered with Görz
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "TIR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "GOR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		color2 = "black"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+}

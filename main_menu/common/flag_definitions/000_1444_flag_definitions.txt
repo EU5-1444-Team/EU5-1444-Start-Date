@@ -1535,3 +1535,62 @@ ANH = { # Anhalt after 1458
 		priority = 1
 	}
 }
+
+REPLACE:TIR = { # Tyrol (vanilla list + quartered Görz variant)
+	flag_definition = {
+		coa = TIR
+		priority = 1
+	}
+	flag_definition = {
+		coa = TIR_crown
+		priority = 2
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = TIR_gorz
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					owns = location:gorizia
+					any_subject = { owns = location:gorizia }
+				}
+				OR = {
+					NOT = { country_exists = c:GOR }
+					any_subject = { this = c:GOR }
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = TIR_bicolor
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = TIR_bicolor_escutcheon
+		priority = 101
+		trigger = {
+			coa_def_republic_trigger = yes
+			coa_def_discovery_age_3_trigger = yes # or higher rank
+		}
+	}
+	flag_definition = {
+		coa = TIR_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
