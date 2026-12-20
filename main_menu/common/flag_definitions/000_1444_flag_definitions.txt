@@ -1194,6 +1194,69 @@ TTL = { # Three Leagues
 	}
 }
 
+REPLACE:BOH = { # Bohemia and dynastic variants
+	flag_definition = {
+		coa = BOH
+		priority = 1
+	}
+	flag_definition = {
+		coa = BOH_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BOH_hussite
+		priority = 150
+		trigger = {
+			coa_def_hussite_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BOH_luxembourg
+		priority = 160
+		trigger = {
+			coa_def_luxembourg_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BOH_hungary_jagiellon
+		priority = 161
+		trigger = {
+			coa_def_jagiellon_dynasty_trigger = yes
+			scope:actor ?= {
+				OR = {
+					in_union_with = c:HUN
+					AND = {
+						owns = location:pest
+						NOT = { country_exists = c:HUN }
+					}
+				}
+			}
+		}
+	}
+}
+
+GEL = { # Guelders under the houses of Egmond and Jülich
+	flag_definition = {
+		coa = GEL
+		priority = 1
+	}
+	flag_definition = {
+		coa = GEL_julich
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					ruler.dynasty ?= dynasty:egmond_dynasty
+					ruler.dynasty ?= dynasty:julich_dynasty
+				}
+			}
+		}
+	}
+}
+
 KLE = { # Cleves and Mark
 	flag_definition = {
 		coa = KLE

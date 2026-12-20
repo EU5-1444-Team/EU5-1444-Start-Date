@@ -3443,6 +3443,82 @@ MFA_paleologos = { # Montferrat under the Palaiologos marquises — quarterly Mo
 	}
 }
 
+BOH_hungary_jagiellon = { # Arms of Vladislaus II of Bohemia and Hungary
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+
+	sub = {
+		parent = "sub_barry_08"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BOH"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = { parent = "sub_div_quarterly_mid" }
+	sub = {
+		parent = "sub_frame_shield"
+		instance = { scale = { 0.5 0.5 } offset = { 0.25 0.25 } }
+		color1 = "red"
+		color2 = "black"
+	}
+	colored_emblem = {
+		texture = "ce_eagle_crowned_wide.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.49 } scale = { 0.34 0.34 } }
+	}
+}
+
+BOH_luxembourg = { # Bohemia and Luxembourg quartered
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+
+	sub = {
+		parent = "BOH"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "LUX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
+GEL_julich = { # Guelders and Jülich impaled, with the lions facing each other
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+	color3 = "red_light"
+	color4 = "black"
+	color5 = "red_secondary"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.75 0.5 } scale = { 0.5 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_lion_rampant_queue_forchee_crowned_shield.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color2
+		instance = { position = { 0.25 0.5 } scale = { -0.73 0.94 } }
+	}
+	colored_emblem = {
+		texture = "ce_lion_rampant_shield.dds"
+		color1 = color4
+		color2 = color5
+		color3 = color4
+		instance = { position = { 0.75 0.5 } scale = { 0.73 0.94 } }
+	}
+}
+
 KLE_mark = { # Cleves and the County of Mark quartered
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
