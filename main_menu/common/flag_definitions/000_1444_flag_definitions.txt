@@ -1194,6 +1194,49 @@ TTL = { # Three Leagues
 	}
 }
 
+REPLACE:LAU = { # Saxony-Lauenburg
+	flag_definition = {
+		coa = LAU_horse
+		priority = 1
+	}
+	flag_definition = {
+		coa = SAX
+		priority = 2
+		trigger = {
+			NOT = { country_exists = c:SAX }
+		}
+	}
+	flag_definition = {
+		coa = LAU_askanier
+		priority = 5
+		trigger = {
+			coa_def_askanier_dynasty_trigger = yes
+			coa_def_monarchy_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = LAU_oldenburg
+		priority = 10
+		trigger = {
+			coa_def_oldenburg_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = SAX_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = LAU_bicolor
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+}
+
 REPLACE:LUX = { # Luxembourg (vanilla list + Moravia and Brandenburg variants)
 	flag_definition = {
 		coa = LUX
@@ -1235,6 +1278,13 @@ REPLACE:LUX = { # Luxembourg (vanilla list + Moravia and Brandenburg variants)
 					is_subject_type = vassal
 				}
 			}
+		}
+	}
+	flag_definition = {
+		coa = LUX_nassau
+		priority = 160
+		trigger = {
+			scope:actor.ruler.dynasty ?= dynasty:nassau_dynasty
 		}
 	}
 	flag_definition = {
@@ -1505,6 +1555,23 @@ REPLACE:BRB = { # Brabant and its Low Countries holdings
 			coa_def_flanders_ownership_trigger = yes
 			coa_def_holland_ownership_trigger = yes
 			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_luxembourg
+		priority = 20
+		trigger = {
+			coa_def_luxembourg_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_valois
+		priority = 20
+		trigger = {
+			OR = {
+				coa_def_valois_dynasty_trigger = yes
+				coa_def_valois_burgundy_dynasty_trigger = yes
+			}
 		}
 	}
 	flag_definition = {

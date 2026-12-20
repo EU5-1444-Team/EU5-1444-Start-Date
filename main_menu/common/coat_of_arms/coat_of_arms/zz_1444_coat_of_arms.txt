@@ -3443,6 +3443,76 @@ MFA_paleologos = { # Montferrat under the Palaiologos marquises — quarterly Mo
 	}
 }
 
+LAU_askanier = { # Ascanian arms of Saxe-Lauenburg with the electoral swords
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "SAX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+	}
+	sub = {
+		parent = "sub_lau_electoral_swords"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+	}
+	sub = {
+		parent = "sub_TCK"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_lau_palatine_eagle"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+}
+
+sub_lau_electoral_swords = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "white"
+	color3 = "red"
+
+	colored_emblem = {
+		texture = "ce_per_fess.dds"
+		color1 = color1
+		color2 = color2
+	}
+	colored_emblem = {
+		texture = "ce_swords_crossed.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color3
+	}
+}
+
+sub_lau_palatine_eagle = {
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_eagle_crowned_wide.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color2
+	}
+}
+
+LUX_nassau = { # Nassau and Luxembourg quartered
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "NSA"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "LUX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
 LUX_brandenburg = { # Luxembourg with Brandenburg as its vassal
 	pattern = "pattern_solid.dds"
 	color1 = "white"

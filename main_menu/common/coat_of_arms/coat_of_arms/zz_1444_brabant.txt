@@ -1,5 +1,55 @@
 # Quartered Brabant arms using the same territorial devices as Lower Lorraine.
 
+BRB_luxembourg = { # Arms of Wenceslaus I of Luxembourg, Duke of Brabant
+    pattern = "pattern_solid.dds"
+    color1 = "black"
+
+    sub = {
+        parent = "BOH"
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "BRB"
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "LUX"
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "LIM"
+        color3 = "yellow" # Gold crown and claws on the Limburg lion
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_bold"
+        instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+    }
+}
+
+BRB_valois = { # Arms of the Valois dukes of Brabant
+    pattern = "pattern_solid.dds"
+    color1 = "black"
+
+    sub = {
+        parent = "sub_touraine" # Valois-Burgundy
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "BRB"
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "LIM"
+        color3 = "yellow" # Gold crown and claws on the Limburg lion
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_bold"
+        instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+    }
+}
 
 BRB_flanders_holland = {
     pattern = "pattern_solid.dds"
