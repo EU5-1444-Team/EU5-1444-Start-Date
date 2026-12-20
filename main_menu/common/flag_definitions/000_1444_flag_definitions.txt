@@ -1194,7 +1194,7 @@ TTL = { # Three Leagues
 	}
 }
 
-REPLACE:LUX = { # Luxembourg (vanilla list + Moravia variant)
+REPLACE:LUX = { # Luxembourg (vanilla list + Moravia and Brandenburg variants)
 	flag_definition = {
 		coa = LUX
 		priority = 1
@@ -1221,6 +1221,18 @@ REPLACE:LUX = { # Luxembourg (vanilla list + Moravia variant)
 						owns = location:olomouc
 						owns = location:brno
 					}
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = LUX_brandenburg
+		priority = 150
+		trigger = {
+			scope:actor ?= {
+				any_subject = {
+					this = c:BRA
+					is_subject_type = vassal
 				}
 			}
 		}
@@ -1425,6 +1437,101 @@ REPLACE:FRI = { # Friesland (vanilla DEFAULT + West Frisia monarchy variant)
 	}
 	flag_definition = {
 		coa = FRI
+		priority = 1
+	}
+}
+
+REPLACE:BRB = { # Brabant and its Low Countries holdings
+	flag_definition = {
+		coa = BRB
+		priority = 1
+	}
+	flag_definition = {
+		coa = BRB_holland
+		priority = 10
+		trigger = {
+			coa_def_holland_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_flanders
+		priority = 11
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_limburg
+		priority = 12
+		trigger = {
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_flanders_holland
+		priority = 15
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+			coa_def_holland_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_flanders_limburg
+		priority = 16
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_holland_limburg
+		priority = 17
+		trigger = {
+			coa_def_holland_ownership_trigger = yes
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_low_countries
+		priority = 19
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+			coa_def_holland_ownership_trigger = yes
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_lower_lorraine
+		priority = 21
+		trigger = {
+			coa_def_limburg_ownership_trigger = yes
+			coa_def_flanders_ownership_trigger = yes
+			OR = {
+				coa_def_hainaut_ownership_trigger = yes
+				coa_def_holland_ownership_trigger = yes
+			}
+			coa_def_kingdom_or_higher_trigger = yes
+		}
+	}
+}
+
+ANH = { # Anhalt after 1458
+	flag_definition = {
+		coa = ANH_ascanian
+		priority = 10
+		trigger = {
+			current_date >= 1459.1.1
+		}
+	}
+	flag_definition = {
+		coa = ANH
 		priority = 1
 	}
 }

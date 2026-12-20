@@ -3443,6 +3443,22 @@ MFA_paleologos = { # Montferrat under the Palaiologos marquises — quarterly Mo
 	}
 }
 
+LUX_brandenburg = { # Luxembourg with Brandenburg as its vassal
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "LUX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BRA"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
 LUX_moravia = { # Luxembourg with Moravia — quarterly Luxembourg & Moravia (like BRB_limburg)
 	pattern = "pattern_solid.dds"
 	color1 = "white"
@@ -3716,5 +3732,111 @@ FRI_monarchy = { # Friesland under monarchy — two gold lions passant guardant 
 		color3 = yellow
 		instance = { position = { 0.5 0.275 } scale = { 1.0 1.0 } }
 		instance = { position = { 0.5 0.725 } scale = { 1.0 1.0 } }
+	}
+}
+
+ANH_ascanian = { # Anhalt with the green Saxon crancelin
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "yellow"
+	color4 = "black"
+	color5 = "green"
+
+	colored_emblem = {
+		texture = "ce_eagle_wide_per_pale_half.dds"
+		color1 = color2
+		color2 = "yellow_mid"
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+		mask = { 1 }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color3
+		color2 = color3
+		mask = { 2 }
+	}
+	colored_emblem = {
+		texture = "ce_barry_10.dds"
+		color1 = color4
+		color2 = color3
+		mask = { 2 }
+	}
+	colored_emblem = {
+		texture = "ce_bend_crancelin_saxony.dds"
+		color1 = color5
+		color2 = color5
+		instance = { position = { 0.75 0.5 } scale = { 0.5 1.0 } }
+		mask = { 2 }
+	}
+}
+
+# Jülich-Berg with Ravensberg in the centre, after the supplied Julich_Berg.svg.
+REPLACE:BRG_Julich = {
+	pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
+	color1 = "yellow"
+	color2 = "white"
+	color3 = "black"
+
+	sub = {
+		parent = "JUL" # Jülich in quarters I and IV
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BRG" # Berg in quarters II and III
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "black"
+		color2 = "black"
+		mask = { 3 }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "white"
+		color2 = "white"
+		mask = { 2 }
+	}
+	colored_emblem = {
+		texture = "ce_chevrons_03.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.5 0.505 } scale = { 0.22 0.38 } }
+		mask = { 2 }
+	}
+}
+
+REPLACE:BRG = { # Berg
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue_light"
+	color4 = "blue_light"
+
+	colored_emblem = {
+		texture = "ce_lion_queue_forchee_crowned_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+
+REPLACE:LIM = { # Limbourg
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue_light"
+
+	colored_emblem = {
+		texture = "ce_lion_queue_forchee_crowned_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
 	}
 }
