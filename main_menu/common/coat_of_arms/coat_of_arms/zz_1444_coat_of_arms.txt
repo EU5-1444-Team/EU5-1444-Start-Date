@@ -3443,6 +3443,22 @@ MFA_paleologos = { # Montferrat under the Palaiologos marquises — quarterly Mo
 	}
 }
 
+KLE_mark = { # Cleves and the County of Mark quartered
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+
+	sub = {
+		parent = "KLE"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "GMK"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
 LAU_askanier = { # Ascanian arms of Saxe-Lauenburg with the electoral swords
 	pattern = "pattern_solid.dds"
 	color1 = "white"

@@ -1194,6 +1194,20 @@ TTL = { # Three Leagues
 	}
 }
 
+KLE = { # Cleves and Mark
+	flag_definition = {
+		coa = KLE
+		priority = 1
+	}
+	flag_definition = {
+		coa = KLE_mark
+		priority = 10
+		trigger = {
+			scope:actor ?= { owns = location:soest }
+		}
+	}
+}
+
 REPLACE:LAU = { # Saxony-Lauenburg
 	flag_definition = {
 		coa = LAU_horse
