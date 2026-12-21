@@ -1891,6 +1891,56 @@ ANH = { # Anhalt after 1458
 	}
 }
 
+BAR = { # Bar (Valois-Anjou quarterly variants)
+	flag_definition = {
+		coa = BAR
+		priority = 1
+	}
+	flag_definition = {
+		coa = BAR_valois_anjou
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				ruler.dynasty ?= {
+					OR = {
+						dynasty:valois_anjou_dynasty ?= this
+						dynasty:anjou_dynasty ?= this
+					}
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = BAR_valois_anjou_three_fleurs
+		priority = 11
+		trigger = {
+			coa_def_discovery_age_3_trigger = yes
+			scope:actor ?= {
+				ruler.dynasty ?= {
+					OR = {
+						dynasty:valois_anjou_dynasty ?= this
+						dynasty:anjou_dynasty ?= this
+					}
+				}
+			}
+		}
+	}
+}
+
+REPLACE:TUS = { # Tuscany (vanilla list, but the yellow Medici arms are the default)
+	flag_definition = {
+		coa = TUS
+		priority = 1
+	}
+	flag_definition = {
+		coa = TUS_cross
+		priority = 110
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
+
 REPLACE:MLO = { # Milan (vanilla list + Habsburg escutcheon variant)
 	flag_definition = {
 		coa = MLO

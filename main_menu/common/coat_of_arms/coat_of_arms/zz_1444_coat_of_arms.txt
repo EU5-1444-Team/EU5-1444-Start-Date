@@ -4082,6 +4082,103 @@ REPLACE:LIM = { # Limbourg
 	}
 }
 
+sub_bordure_red = { # Plain red bordure around a unit square (thickness 11%)
+	# no pattern: only the four bars are drawn
+	color1 = "red_secondary"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.5 0.055 } scale = { 1.0 0.11 } }
+		instance = { position = { 0.5 0.945 } scale = { 1.0 0.11 } }
+		instance = { position = { 0.055 0.5 } scale = { 0.11 1.0 } }
+		instance = { position = { 0.945 0.5 } scale = { 0.11 1.0 } }
+	}
+}
+
+sub_valois_anjou_ancient = { # France ancient (semy of fleurs-de-lis) within a red bordure
+	sub = { parent = "VLS" }
+	sub = { parent = "sub_bordure_red" }
+}
+
+sub_valois_anjou_modern = { # France modern (three fleurs-de-lis) within a red bordure
+	sub = { parent = "VLS_three_fleurs" }
+	sub = { parent = "sub_bordure_red" }
+}
+
+# Bar under René of Anjou (after Rene_Anjou_1420.svg): Valois-Anjou in 1 and 4,
+# Bar in 2 and 3, Lorraine on an escutcheon over the centre.
+BAR_valois_anjou = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "sub_valois_anjou_ancient"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BAR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		color2 = "black"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_fess.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_lorraine_rene.dds"
+		color1 = "red_secondary"
+		color2 = "white"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+}
+
+BAR_valois_anjou_three_fleurs = { # Same with the modern three-fleur France
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "sub_valois_anjou_modern"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BAR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		color2 = "black"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_fess.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_lorraine_rene.dds"
+		color1 = "red_secondary"
+		color2 = "white"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+}
+
 MLO_habsburg = { # Milan duchy arms with the Habsburg escutcheon in the centre
 	pattern = "pattern_solid.dds"
 	color1 = "white"
