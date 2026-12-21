@@ -1639,6 +1639,36 @@ TTL_f = { # Three Leagues
 	}
 }
  
+ELS_f = { # Alsace / Elsass
+	level = 1
+	required_locations_fraction = 0.7
+	rule = historical
+
+	potential = {
+		OR = {
+			culture = culture:rhine_alemannic
+			culture = culture:high_alemannic
+			tag = SFC # Strasbourg Free City
+		}
+	}
+
+	allow = {
+		owns = location:strasbourg
+	}
+
+	name = ELS
+	flag = ELS
+	adjective = ELS_ADJ
+	tag = ELS
+	color = map_ELS
+
+	areas = {
+		alsace_area
+	}
+	form_effect = {
+	}
+}
+
 POR_f = { #Portugal
 	level = 2
 	required_locations_fraction = 0.8
