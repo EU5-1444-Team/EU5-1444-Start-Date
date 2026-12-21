@@ -12,6 +12,66 @@ MTX = {
     }
 }
 
+# Belgium: Brabant's gold lion with the Saxon arms on a central escutcheon.
+BEL_brabant = {
+    pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
+    color1 = "black"
+    color2 = "black"
+    color3 = "black"
+
+    colored_emblem = {
+        texture = "ce_lion_wide.dds"
+        color1 = "yellow"
+        color2 = "red_light"
+        color3 = "black"
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        mask = { 3 }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "black"
+        color2 = "black"
+        mask = { 2 }
+    }
+    colored_emblem = {
+        texture = "ce_barry_10.dds"
+        color1 = "black"
+        color2 = "yellow"
+        instance = { position = { 0.5 0.505 } scale = { 0.215 0.375 } }
+        mask = { 2 }
+    }
+    colored_emblem = {
+        texture = "ce_bend_crancelin_saxony.dds"
+        color1 = "green"
+        color2 = "green"
+        instance = { position = { 0.5 0.5 } scale = { 0.22 0.37 } }
+        mask = { 2 }
+    }
+}
+
+BEL_revolutionary_tricolor = {
+    sub = {
+        parent = "BEL"
+        instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+    }
+}
+
+# Mecklenburg-Stargard: red field with the arm and ring from Layer_2 of
+# Historical European Tags' MST_Mecklenburg-Stargard.svg.
+SAD = {
+    pattern = "pattern_solid.dds"
+    color1 = "red"
+
+    textured_emblem = {
+        texture = "te_stargard_arm.dds"
+        instance = { position = { 0.5 0.5 } scale = { 0.73 0.75 } }
+    }
+}
+
 # Coburg: later Saxe-Coburg and Gotha arms adapted as a banner.
 CBR = {
     pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
