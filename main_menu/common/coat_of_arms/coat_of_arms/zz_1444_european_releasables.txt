@@ -158,3 +158,36 @@ CBR = {
         instance = { position = { 0.5 0.276 } scale = { 0.34 0.27 } }
     }
 }
+
+# Würzburg prince-bishopric: Franconian Rake quartered with the Rennfähnlein.
+REPLACE:WBG = {
+    pattern = "pattern_solid.dds"
+    color1 = "red"
+
+    sub = {
+        parent = "FKN"
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_wbg_rennfaehnlein"
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+}
+
+sub_wbg_rennfaehnlein = {
+    pattern = "pattern_solid.dds"
+    color1 = "blue"
+
+    colored_emblem = {
+        texture = "ce_rennfaehnlein_wurzburg.dds"
+        color1 = "yellow"
+        color2 = "red"
+        color3 = "white"
+        # The texture's artwork sits up-left of its canvas centre (content
+        # bbox x 36-373, y 39-469 of 512); offset it so the banner is centred.
+        instance = { position = { 0.6 0.504 } scale = { 1.0 1.0 } }
+    }
+}
+
