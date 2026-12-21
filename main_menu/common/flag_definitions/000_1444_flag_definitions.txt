@@ -1891,6 +1891,54 @@ ANH = { # Anhalt after 1458
 	}
 }
 
+REPLACE:MLO = { # Milan (vanilla list + Habsburg escutcheon variant)
+	flag_definition = {
+		coa = MLO
+		priority = 1
+	}
+	flag_definition = {
+		coa = MLO_duchy
+		priority = 2
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = MLO_duchy_france
+		priority = 50
+		trigger = {
+			coa_def_capetian_trigger = yes
+			coa_def_duchy_or_higher_trigger = yes
+			coa_def_discovery_age_3_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = MLO_habsburg
+		priority = 55
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+			OR = {
+				coa_def_habsburg_dynasty_trigger = yes
+				scope:overlord ?= { tag = HAB }
+			}
+		}
+	}
+	flag_definition = {
+		coa = MLO_cross_ambrosian
+		priority = 100
+		trigger = {
+			has_reform = government_reform:ambrosian_republic_reform
+		}
+	}
+	flag_definition = {
+		coa = MLO_revolutionary_republic
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
+
 REPLACE:TIR = { # Tyrol (vanilla list + quartered Görz variant)
 	flag_definition = {
 		coa = TIR
