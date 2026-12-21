@@ -3795,6 +3795,25 @@ BRA_wittelsbach = { # Brandenburg under the Wittelsbachs — quarterly Wittelsba
 	}
 }
 
+BRA_hohenzollern = { # Brandenburg under the Hohenzollerns - Q1 Brandenburg eagle, Q2/Q3 Nuremberg lion, Q4 Zollern checky (Hohenzollern-Brandenburg arms)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "BRA" # Q1 Brandenburg eagle
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_lion" # Q2/Q3 Nuremberg lion
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_checky" # Q4 Zollern checky
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+}
+
 HAI_wittelsbach = { # Hainaut under the Wittelsbachs: Bavarian lozenges with the quartered Avesnes-Hainaut arms
 	pattern = "pattern_quarterly_flag.dds"
 	color1 = "white"

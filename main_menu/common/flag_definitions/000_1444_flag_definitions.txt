@@ -1456,6 +1456,24 @@ REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
 		}
 	}
 	flag_definition = {
+		coa = BRA_hohenzollern
+		priority = 9
+		trigger = {
+			exists = dynasty:hohenzollern_brandenburg_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
 		coa = BRA_wittelsbach
 		priority = 10
 		trigger = {
