@@ -168,6 +168,60 @@
 			}
 		}
 	}
+	text = { # Guard (Chinese Subject)
+		localization_key = tusi_guard
+		trigger = {
+			OR = {
+				culture = { has_culture_group = culture_group:mongolian_group }
+				tag = TPG
+			}
+			NOT = { government_type = government_type:steppe_horde }
+			is_subject_of = c:CHI
+			is_subject_type = tusi
+		}
+	}
+	text = { # Tusi Xuānfǔsī
+		localization_key = tusi_chieftancy_kingdom
+		trigger = {
+			OR = {
+				country_rank_is_kingdom = yes
+				country_rank_is_empire = yes #Fallback
+			}
+			is_subject_type = tusi
+			NOT = { tag = TPG }
+			NOT = { culture = { has_culture_group = culture_group:mongolian_group } }
+		}
+	}
+	text = { # Tusi Xuānwèisī
+		localization_key = tusi_chieftancy_duchy
+		trigger = {
+			country_rank_is_duchy = yes
+			is_subject_type = tusi
+			NOT = { tag = TPG }
+			NOT = { culture = { has_culture_group = culture_group:mongolian_group } }
+		}
+	}
+	text = { # Tusi Chángguānsī
+		localization_key = tusi_chieftancy_county
+		trigger = {
+			is_subject_type = tusi
+			country_rank_is_county = yes
+			NOT = { tag = TPG }
+			NOT = { culture = { has_culture_group = culture_group:mongolian_group } }
+		}
+	}
+	text = { #Tibetians
+		localization_key = rank_tibetan_monastery
+		trigger = {
+			OR = {
+				has_reform = government_reform:gelugpa_institution
+				AND = {
+					culture = { has_culture_group = culture_group:tibetan_group }
+					government_type = government_type:theocracy
+				}
+			}
+		}
+	}
 	text = {
 		#Great Perm
 		localization_key = country_name_great_perm

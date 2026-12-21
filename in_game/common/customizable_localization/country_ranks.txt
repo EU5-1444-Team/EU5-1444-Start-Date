@@ -205,12 +205,6 @@
 			tag = BBC
 		}
 	}
-	text = { # Tusi Chieftancy
-		localization_key = tusi_chieftancy
-		trigger = {
-			is_subject_type = tusi
-		}
-	}
 
 	################## EMPIRE ##################
 	text = {
@@ -745,15 +739,6 @@
 		}
 	}
 	text = {
-		localization_key = rank_tibetan_monastery
-		trigger = {
-			AND = {
-				has_reform = government_reform:gelugpa_institution
-				tag = GPH
-			}
-		}
-	}
-	text = {
 		localization_key = rank_athos_monastery
 		trigger = {
 			tag = AHS
@@ -853,9 +838,7 @@
 	text = {
 		localization_key = rank_japanese_court
 		trigger = {
-			culture = {
-				has_culture_group = culture_group:japanese_group
-			}
+			culture = { has_culture_group = culture_group:japanese_group }
 			OR = {
 				has_reform = government_reform:japanese_imperial_family
 				tag = YMT
@@ -865,9 +848,7 @@
 	text = {
 		localization_key = rank_japanese_shogunate
 		trigger = {
-			culture = {
-				has_culture_group = culture_group:japanese_group
-			}
+			culture = { has_culture_group = culture_group:japanese_group }
 			has_reform = government_reform:shogunate
 		}
 	}

@@ -1289,3 +1289,204 @@ flavor_steppe.26 = { # Kalmykia Rising
         ai_chance = { factor = 0 }
     }
 }
+
+flavor_steppe.27 = { # Khoshut migration
+    type = country_event
+    title = flavor_steppe.27.title
+    desc = flavor_steppe.27.desc
+    fire_only_once = yes
+ 
+    illustration_tags = {
+        10 = regular
+        10 = interior
+    }
+ 
+    dynamic_historical_event = {
+        tag = KHO
+        from = 1450.1.1
+        to = 1800.1.1
+        monthly_chance = 1
+    }
+ 
+    trigger = {
+        country_exists = c:KHO
+        country_exists = c:GPH
+        NOT = { is_member_of_international_organization = international_organization:oirat_confederation }
+    }
+ 
+    immediate = {
+        event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+    }
+ 
+    option = { # Migrate
+        name = flavor_steppe.27.a
+        ai_chance = { factor = 1.0 }
+ 
+        custom_tooltip = kho_pops_arrive_tt
+ 
+        c:KHO = {
+            add_gold = { value = c:KHO.monthly_income_trade_and_tax multiply = 48 }
+            change_government_type = government_type:steppe_horde
+        }
+        international_organization:northern_yuan = { remove_country_from_international_organization = c:KHO }
+ 
+        region:tibet_region = { every_location_in_region = { discover_location = root } }
+        region:west_china_region = { every_location_in_region = { discover_location = root } }
+ 
+        if = {
+            limit = { c:KHO = { country_rank_level < 3 } }
+            c:KHO = { set_country_rank = country_rank:rank_kingdom }
+        }
+ 
+        location:dungkar_amdo = {
+            change_location_owner = c:KHO
+            add_core = c:KHO
+            change_integration_level = core
+        }
+
+        area:amdo_area = {
+            every_location_in_area = {
+                limit = { is_ownable = yes has_owner = no }
+                change_location_owner = c:KHO
+            }
+        }
+        province_definition:kumkol_province = {
+            every_location_in_province_definition = {
+                limit = { is_ownable = yes has_owner = no }
+                change_location_owner = c:KHO
+            }
+        }
+ 
+        set_capital = location:dungkar_amdo
+ 
+        location:dungkar_amdo = {
+            change_building_level_in_location = {
+                building = building_type:kurultai
+                value = 1
+                owner = owner
+            }
+            save_scope_as = target_location
+        }
+ 
+        set_variable = {
+            name = total_gained_cavalry_variable
+            value = {
+                add = {
+                    value = c:KHO.expected_army_size
+                    multiply = 2
+                }
+                min = 1
+                ceiling = yes
+            }
+        }
+ 
+        every_owned_location = {
+            limit = {
+                OR = {
+                    region = region:mongolia_region
+                    region = region:xinjiang_region
+                    region = region:west_siberia_region
+                    region = region:khorasan_region
+                    region = region:west_china_region
+                }
+            }
+            save_temporary_scope_as = origin_loc
+            add_migration = {
+                owner = c:KHO
+                from = scope:origin_loc.province_definition
+                to = scope:target_location.province_definition
+                amount = 50.000
+                months = 4
+            }
+            every_unit_in_location = { destroy_unit = yes }
+        }
+ 
+        while = {
+            limit = {
+                var:total_gained_cavalry_variable > 0
+            }
+            change_variable = {
+                name = total_gained_cavalry_variable
+                subtract = 1
+            }
+            scope:target_location = {
+                create_sub_unit_of_category = sub_unit_category:army_light_cavalry
+            }
+        }
+ 
+        region:mongolia_region = { every_location_in_region = { limit = { owner ?= c:KHO } c:KHO = { abandon_location = prev } } }
+        region:xinjiang_region = { every_location_in_region = { limit = { owner ?= c:KHO } c:KHO = { abandon_location = prev } } }
+        region:west_siberia_region = { every_location_in_region = { limit = { owner ?= c:KHO } c:KHO = { abandon_location = prev } } }
+        region:khorasan_region = { every_location_in_region = { limit = { owner ?= c:KHO } c:KHO = { abandon_location = prev } } }
+        region:west_china_region = { every_location_in_region = { limit = { owner ?= c:KHO } c:KHO = { abandon_location = prev } } }
+ 
+        c:KHO = {
+            create_relation = {
+                first = this
+                second = c:GPH
+                type = relation_type:alliance
+            }
+            add_opinion = { target = c:GPH modifier = opinion_kho_gph_patron }
+        }
+        c:GPH = {
+            add_opinion = { target = c:KHO modifier = opinion_kho_gph_patron }
+        }
+         c:KHO = {
+            add_country_modifier = {
+                modifier = kho_kokonor_settlement
+                years = 10
+            }
+        }
+        form_country = formable_country:KSD_f
+    }
+ 
+    option = { # Refuse
+        name = flavor_steppe.27.b
+        ai_chance = { factor = 0 }
+    }
+}
+flavor_steppe.28 = { # Fall of Lhasa
+    type = country_event
+    title = flavor_steppe.28.title
+    desc = flavor_steppe.28.desc
+    fire_only_once = yes
+ 
+    illustration_tags = {
+        10 = regular
+        10 = interior
+    }
+ 
+    dynamic_historical_event = {
+        tag = KSD
+        from = 1450.1.1
+        to = 1800.1.1
+        monthly_chance = 1
+    }
+ 
+    trigger = {
+        country_exists = c:GPH
+        owns = location:lhasa
+        has_mutual_scripted_relation = {
+            type = relation_type:alliance
+            target = c:GPH
+        }
+    }
+ 
+    immediate = {
+        event_illustration_estate_effect = { foreground = estate_type:clergy_estate background = estate_type:nobles_estate }
+    }
+ 
+    option = { # Give Lhasa to the Dalai Lama
+        name = flavor_steppe.28.a
+ 
+        c:GPH = { change_country_type = location }
+ 
+        location:lhasa = {
+            change_location_owner = c:GPH
+            add_core = c:GPH
+            change_integration_level = core
+        }
+ 
+        c:GPH = { set_capital = location:lhasa }
+    }
+}

@@ -1,0 +1,63 @@
+tribal_defense_pact = {
+	has_target = no
+	unique = no
+	expel_members_who_are_targets_of_other_members = no
+	expel_members_who_are_attackers_at_war_with_other_members = no
+	expel_members_who_are_defenders_at_war_with_other_members = no
+	has_leader_country = no
+	show_on_diplomatic_map = yes
+
+	join_defensive_wars_always = {
+		exists = scope:target
+		scope:target ?= {
+			NOT = { is_member_of_international_organization = root }
+		}
+	}
+
+	join_defensive_wars_auto_call = {
+		exists = scope:target
+		scope:target ?= {
+			NOT = { is_member_of_international_organization = root }
+		}
+	}
+
+	create_visible_trigger = {
+		always = yes
+	}
+
+	invite_visible_trigger = {
+		always = yes
+	}
+
+	can_leave_trigger = {
+		always = no
+	}
+
+	auto_leave_trigger = {
+		always = no
+	}
+
+	auto_disband_trigger = {
+		total_members < 2
+	}
+
+	on_joined = {
+	}
+
+	on_left = {
+	}
+
+	ai_desire_to_join = {
+		add = {
+			desc = "WE_WANT_TO_JOIN_DEFENSIVE_PACT"
+			value = -200
+		}
+	}
+
+	ai_desire_to_allow_new_member = {
+		add = {
+			desc = "WE_WANT_THE_ORGANIZATION_TO_GROW"
+			value = -200
+		}
+	}
+}

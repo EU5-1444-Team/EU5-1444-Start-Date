@@ -53,6 +53,7 @@ diplomacy_manager = {
     dependency = { first = MCM second = MKY subject_type = appanage }
 
     scripted_mutual = { first = MYO second = UMH type = alliance }
+    scripted_mutual = { first = DLG second = NCN type = alliance }
 
     # Anglo-Portuguese Alliance
     scripted_mutual = { first = ENG second = POR type = alliance }
@@ -713,7 +714,6 @@ diplomacy_manager = {
     dependency = { first = CHI second = YEH subject_type = tributary }
 
     # Mongolian Clans
-    dependency = { first = CRS second = HMI subject_type = vassal }
     dependency = { first = DRB second = AUK subject_type = vassal }
     dependency = { first = DRB second = YKZ subject_type = vassal }
     dependency = { first = DRB second = TVA subject_type = vassal }
@@ -722,88 +722,115 @@ diplomacy_manager = {
     dependency = { first = CHI second = DOY subject_type = tributary }
     dependency = { first = CHI second = TIZ subject_type = tributary }
     dependency = { first = CHI second = FUY subject_type = tributary }
-
-    # Xinjiang Tributes
     dependency = { first = CHI second = SRY subject_type = tributary }
     dependency = { first = CHI second = CGM subject_type = tributary }
     dependency = { first = CHI second = SGM subject_type = tributary }
     dependency = { first = CHI second = HGM subject_type = tributary }
+    dependency = { first = CHI second = AGG subject_type = tributary }
+    dependency = { first = CRS second = HMI subject_type = tributary }
 
-    # Vassals and Tusi
-    dependency = { first = CHI second = MMA subject_type = vassal }
-    dependency = { first = CHI second = CHH subject_type = tusi }
+    # Shan & Southwestern Border Tusi
     dependency = { first = CHI second = CHH subject_type = tusi }
     dependency = { first = CHI second = TNQ subject_type = tusi }
     dependency = { first = CHI second = MCI subject_type = tusi }
-    dependency = { first = CHI second = WMO subject_type = tusi }
-    dependency = { first = CHI second = TSK subject_type = tusi }
-    dependency = { first = CHI second = LGZ subject_type = tusi }
-    dependency = { first = CHI second = KHG subject_type = tusi }
-    dependency = { first = CHI second = BIR subject_type = tusi }
     dependency = { first = CHI second = MHK subject_type = tusi }
     dependency = { first = CHI second = MHN subject_type = tusi }
     dependency = { first = CHI second = MTG subject_type = tusi }
     dependency = { first = CHI second = MGN subject_type = tusi }
     dependency = { first = CHI second = MHA subject_type = tusi }
-    dependency = { first = CHI second = HOR subject_type = tusi }
-    dependency = { first = CHI second = NYA subject_type = tusi }
-    dependency = { first = CHI second = GYE subject_type = tusi }
-    dependency = { first = CHI second = GOL subject_type = tusi }
-    dependency = { first = CHI second = AMD subject_type = tusi }
-    dependency = { first = CHI second = CKL subject_type = tusi }
-    #Vassals of Liang
-    dependency = { first = CHI second = DLI subject_type = tusi }
-    dependency = { first = CHI second = BZU subject_type = tusi }
-    dependency = { first = CHI second = SZH subject_type = tusi }
-    dependency = { first = CHI second = YGS subject_type = tusi }
-    dependency = { first = CHI second = SDG subject_type = tusi }
-    dependency = { first = CHI second = PDN subject_type = tusi }
-    dependency = { first = CHI second = QYN subject_type = tusi }
-    dependency = { first = CHI second = LIN subject_type = tusi }
-    dependency = { first = CHI second = PAN subject_type = tusi }
-    dependency = { first = CHI second = TNZ subject_type = tusi }
-    dependency = { first = CHI second = SMG subject_type = tusi }
-    dependency = { first = CHI second = GNN subject_type = tusi }
-    dependency = { first = CHI second = GGX subject_type = tusi }
-    dependency = { first = CHI second = MHU subject_type = tusi }
-    dependency = { first = CHI second = BZH subject_type = tusi }
-    dependency = { first = CHI second = YNJ subject_type = tusi }
     dependency = { first = CHI second = MGK subject_type = tusi }
     dependency = { first = CHI second = MWO subject_type = tusi }
     dependency = { first = CHI second = NGZ subject_type = tusi }
-    dependency = { first = CHI second = SPG subject_type = tusi }
-    dependency = { first = CHI second = JSI subject_type = tusi }
-    dependency = { first = CHI second = AGN subject_type = tusi }
-    dependency = { first = CHI second = NNN subject_type = tusi }
+    dependency = { first = CHI second = LGQ subject_type = tusi }
+    dependency = { first = CHI second = ZNZ subject_type = tusi }
+    dependency = { first = CHI second = ZGO subject_type = tusi }
+    dependency = { first = CHI second = MHZ subject_type = tusi }
+    dependency = { first = CHI second = DBU subject_type = tusi }
+    dependency = { first = CHI second = MPG subject_type = tusi }
+
+    # Yunnan, Dali, Naic and Qiangic Tusi
+    dependency = { first = CHI second = WIS subject_type = tusi }
+    dependency = { first = CHI second = SNN subject_type = tusi }
+    dependency = { first = CHI second = LJG subject_type = tusi }
+    dependency = { first = CHI second = YNG subject_type = tusi }
+    dependency = { first = CHI second = LAG subject_type = tusi }
+    dependency = { first = CHI second = BZH subject_type = tusi }
+    dependency = { first = CHI second = YJI subject_type = tusi }
+    dependency = { first = CHI second = ZUO subject_type = tusi }
+    dependency = { first = CHI second = YAN subject_type = tusi }
+
+    # Red River Tusi
+    dependency = { first = CHI second = YNJ subject_type = tusi }
     dependency = { first = CHI second = NLU subject_type = tusi }
-    dependency = { first = DAI second = NYZ subject_type = vassal }
+    dependency = { first = CHI second = NWU subject_type = tusi }
     dependency = { first = CHI second = SZI subject_type = tusi }
     dependency = { first = CHI second = LZI subject_type = tusi }
+
+    #Yi Tusi
     dependency = { first = CHI second = WDG subject_type = tusi }
-    dependency = { first = CHI second = YAN subject_type = tusi }
-    dependency = { first = CHI second = XLG subject_type = tusi }
-    dependency = { first = CHI second = CGZ subject_type = tusi }
-    dependency = { first = CHI second = YJI subject_type = tusi }
-    dependency = { first = CHI second = LLS subject_type = tusi }
-    dependency = { first = CHI second = HQG subject_type = tusi }
-    dependency = { first = CHI second = LJG subject_type = tusi }
-    dependency = { first = CHI second = GYT subject_type = tusi }
-    dependency = { first = CHI second = RND subject_type = tusi }
     dependency = { first = CHI second = DCN subject_type = tusi }
-    dependency = { first = CHI second = ZYI subject_type = tusi }
-    dependency = { first = CHI second = WSA subject_type = tusi }
     dependency = { first = CHI second = WNG subject_type = tusi }
+    dependency = { first = CHI second = WSA subject_type = tusi }
     dependency = { first = CHI second = ZNX subject_type = tusi }
-    dependency = { first = CHI second = YNL subject_type = tusi }
-    dependency = { first = CHI second = GNG subject_type = tusi }
-    dependency = { first = CHI second = RNG subject_type = tusi }
-    dependency = { first = CHI second = CLE subject_type = tusi }
+    dependency = { first = CHI second = RND subject_type = tusi }
+    dependency = { first = CHI second = ZYI subject_type = tusi }
+    dependency = { first = CHI second = MLG subject_type = tusi }
+    dependency = { first = CHI second = LLN subject_type = tusi }
+    dependency = { first = CHI second = LXG subject_type = tusi }
+    dependency = { first = CHI second = YZO subject_type = tusi }
+    dependency = { first = CHI second = MLE subject_type = tusi }
+    dependency = { first = CHI second = SZG subject_type = tusi }
+    dependency = { first = CHI second = GGX subject_type = tusi }
+    dependency = { first = CHI second = WEM subject_type = tusi }
+    dependency = { first = CHI second = AGN subject_type = tusi }
+    dependency = { first = CHI second = SPG subject_type = tusi }
+    dependency = { first = CHI second = LLS subject_type = tusi }
+    dependency = { first = CHI second = LUU subject_type = tusi }
+    dependency = { first = CHI second = QIO subject_type = tusi }
+    dependency = { first = CHI second = CGZ subject_type = tusi }
+    dependency = { first = CHI second = XLG subject_type = tusi }
+    dependency = { first = CHI second = MHU subject_type = tusi }
+    dependency = { first = CHI second = LBO subject_type = tusi }
     dependency = { first = CHI second = SXI subject_type = tusi }
-    dependency = { first = CHI second = DYN subject_type = tusi }
-    dependency = { first = CHI second = LTU subject_type = tusi }
-    dependency = { first = CHI second = PDG subject_type = tusi }
+    dependency = { first = CHI second = CLE subject_type = tusi }
+    dependency = { first = CHI second = BZU subject_type = tusi }
+
+    #Zhuang & Bouyei Tusi
+    dependency = { first = CHI second = PDN subject_type = tusi }
+    dependency = { first = CHI second = PAN subject_type = tusi }
+    dependency = { first = CHI second = YNN subject_type = tusi }
+    dependency = { first = CHI second = NLG subject_type = tusi }
+    dependency = { first = CHI second = LIN subject_type = tusi }
+    dependency = { first = CHI second = QYN subject_type = tusi }
+    dependency = { first = CHI second = NDN subject_type = tusi }
+    dependency = { first = CHI second = DLN subject_type = tusi }
+    dependency = { first = CHI second = XCG subject_type = tusi }
+    dependency = { first = CHI second = TNZ subject_type = tusi }
     dependency = { first = CHI second = ZNN subject_type = tusi }
-    dependency = { first = CHI second = TPG subject_type = tusi }
+    dependency = { first = CHI second = TPG subject_type = vassal }
+    dependency = { first = CHI second = SMG subject_type = tusi }
+    dependency = { first = CHI second = GNN subject_type = tusi }
+
+    #Wuling Tujia / Kam / Sui / Hmong Tusi
+    dependency = { first = CHI second = SDG subject_type = tusi }
+    dependency = { first = CHI second = DZH subject_type = tusi }
+    dependency = { first = BZU second = COG subject_type = tusi }
+    dependency = { first = CHI second = BNI subject_type = tusi }
+    dependency = { first = BZU second = RGS subject_type = tusi }
+    dependency = { first = BZU second = XNL subject_type = tusi }
+    dependency = { first = CHI second = ALI subject_type = tusi }
+    dependency = { first = CHI second = LTU subject_type = tusi }
+    dependency = { first = CHI second = XSY subject_type = tusi }
+    dependency = { first = CHI second = HZH subject_type = tusi }
+    dependency = { first = CHI second = ZLD subject_type = tusi }
+    dependency = { first = CHI second = GZH subject_type = tusi }
+    dependency = { first = CHI second = TXI subject_type = tusi }
+    dependency = { first = CHI second = QGS subject_type = tusi }
+    dependency = { first = CHI second = WZH subject_type = tusi }
+    dependency = { first = CHI second = PTZ subject_type = tusi }
+    dependency = { first = CHI second = YNH subject_type = tusi }
+    dependency = { first = CHI second = YGS subject_type = tusi }
+    dependency = { first = CHI second = BJG subject_type = tusi }
     dependency = { first = CHI second = PCD subject_type = tusi }
     dependency = { first = CHI second = YYG subject_type = tusi }
     dependency = { first = CHI second = DWG subject_type = tusi }
@@ -813,71 +840,42 @@ diplomacy_manager = {
     dependency = { first = CHI second = GLU subject_type = tusi }
     dependency = { first = CHI second = SGZ subject_type = tusi }
     dependency = { first = CHI second = RGM subject_type = tusi }
-    dependency = { first = CHI second = TNP subject_type = tusi }
-    dependency = { first = CHI second = YNG subject_type = tusi }
-    dependency = { first = CHI second = YZO subject_type = tusi }
-    dependency = { first = CHI second = MLG subject_type = tusi }
-    dependency = { first = CHI second = LLN subject_type = tusi }
-    dependency = { first = CHI second = LXG subject_type = tusi }
-    dependency = { first = CHI second = WIS subject_type = tusi }
-    dependency = { first = CHI second = SNN subject_type = tusi }
-    dependency = { first = CHI second = LAG subject_type = tusi }
-    dependency = { first = CHI second = MUZ subject_type = tusi }
-    dependency = { first = CHI second = ZUO subject_type = tusi }
-    dependency = { first = CHI second = WEM subject_type = tusi }
-    dependency = { first = CHI second = LUU subject_type = tusi }
-    dependency = { first = CHI second = QIO subject_type = tusi }
-    #Vassals of Tusi
-    dependency = { first = DLI second = YNA subject_type = tusi }
-    dependency = { first = YNJ second = NWU subject_type = tusi }
-    dependency = { first = MHU second = LBO subject_type = tusi }
-    dependency = { first = GGX second = SZG subject_type = tusi }
-    dependency = { first = GGX second = MLE subject_type = tusi }
-    dependency = { first = YGS second = BJG subject_type = tusi }
-    dependency = { first = BZU second = NPG subject_type = tusi }
-    dependency = { first = BZU second = ZNZ subject_type = tusi }
-    dependency = { first = BZU second = RGS subject_type = tusi }
-    dependency = { first = BZU second = BNI subject_type = tusi }
-    dependency = { first = BZU second = COG subject_type = tusi }
-    dependency = { first = BZU second = XNL subject_type = tusi }
-    dependency = { first = BZU second = ALI subject_type = tusi }
-    dependency = { first = SDG second = PYE subject_type = tusi }
-    dependency = { first = SDG second = DZH subject_type = tusi }
-    dependency = { first = SDG second = XNG subject_type = tusi }
-    dependency = { first = PDN second = PGB subject_type = tusi }
-    dependency = { first = PAN second = YNN subject_type = tusi }
-    dependency = { first = LIN second = NLG subject_type = tusi }
+
+    #Sichuan / Tibetan Frontier Tusi
+    dependency = { first = CHI second = TSK subject_type = tusi }
+    dependency = { first = CHI second = SNZ subject_type = tusi }
+    dependency = { first = CHI second = NDI subject_type = tusi }
+    dependency = { first = SMG second = PIX subject_type = tusi }
+    dependency = { first = LIN second = WGM subject_type = tusi }
+    dependency = { first = CHI second = LDN subject_type = tusi }
+    dependency = { first = CHI second = DUS subject_type = tusi }
+    dependency = { first = CHI second = BFA subject_type = tusi }
+    dependency = { first = CHI second = LGZ subject_type = tusi }
+    dependency = { first = CHI second = DYN subject_type = tusi }
+    dependency = { first = CHI second = PDG subject_type = tusi }
+    dependency = { first = CHI second = CKL subject_type = tusi }
+    dependency = { first = CHI second = LZA subject_type = tusi }
+    dependency = { first = CHI second = CNE subject_type = tusi }
+    dependency = { first = CHI second = LCH subject_type = tusi }
+
+    #Sub-Tusi Vassal Tusi
     dependency = { first = LIN second = SHG subject_type = tusi }
-    dependency = { first = QYN second = NDN subject_type = tusi }
-    dependency = { first = QYN second = DLN subject_type = tusi }
-    dependency = { first = QYN second = XCG subject_type = tusi }
-    dependency = { first = QYN second = YSN subject_type = tusi }
-    dependency = { first = TNZ second = ADG subject_type = tusi }
-    dependency = { first = TNZ second = DYG subject_type = tusi }
     dependency = { first = SMG second = SGS subject_type = tusi }
-    dependency = { first = GNN second = LZO subject_type = tusi }
     dependency = { first = GNN second = FZH subject_type = tusi }
-    dependency = { first = SZH second = YNH subject_type = tusi }
-    dependency = { first = SZH second = TXI subject_type = tusi }
-    dependency = { first = SZH second = TGR subject_type = tusi }
-    dependency = { first = SZH second = QGS subject_type = tusi }
-    dependency = { first = SZH second = WZH subject_type = tusi }
-    dependency = { first = SZH second = PTZ subject_type = tusi }
-    dependency = { first = SZH second = LGQ subject_type = tusi }
-    dependency = { first = SZH second = GZH subject_type = tusi }
-    dependency = { first = SZH second = LPG subject_type = tusi }
-    dependency = { first = SZH second = ZLD subject_type = tusi }
-    dependency = { first = SZH second = HZH subject_type = tusi }
-    dependency = { first = SZH second = XSY subject_type = tusi }
+    dependency = { first = TPG second = MGY subject_type = tusi }
+    dependency = { first = TPG second = DKG subject_type = tusi }
+    dependency = { first = TPG second = LZU subject_type = tusi }
+    dependency = { first = CHI second = MLM subject_type = tusi }
+
+
+    dependency = { first = DAI second = NYZ subject_type = vassal }
 
     #-------------Xinjiang----------
-    dependency = { first = CHG second = YKD subject_type = vassal }
     dependency = { first = CHG second = KDZ subject_type = vassal }
     dependency = { first = CHG second = KGH subject_type = vassal }
     dependency = { first = CHG second = KUC subject_type = vassal }
 
     #------------South East Asia-------------
-    dependency = { first = CHI second = MLM subject_type = tributary }
     dependency = { first = CHI second = MPH subject_type = tributary }
     dependency = { first = AVV second = TNG subject_type = tributary }
     dependency = { first = AVV second = BPR subject_type = tributary }

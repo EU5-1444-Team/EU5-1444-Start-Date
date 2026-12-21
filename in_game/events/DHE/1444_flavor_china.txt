@@ -1,0 +1,211 @@
+namespace = flavor_china
+
+flavor_china.1000 = { #Ming Establishes the Tusi of the Southwest
+    type = country_event
+    title = flavor_china.1000.title
+    desc = flavor_china.1000.desc
+    fire_only_once = yes
+
+    illustration_tags = {
+        10 = regular
+        10 = interior
+    }
+
+    dynamic_historical_event = {
+        tag = CHI
+        from = 1490.1.1
+        to = 1520.1.1
+        monthly_chance = 2
+    }
+
+    trigger = {
+        has_or_had_tag = CHI
+        OR = {
+            AND = {
+                NOT = { country_exists = c:YSN }
+                owns = location:yongshun
+            }
+            AND = {
+                NOT = { country_exists = c:ADG }
+                owns = location:anding_mashan
+            }
+            AND = {
+                NOT = { country_exists = c:DYG }
+                owns = location:duyang
+            }
+        }
+    }
+
+    immediate = {
+        event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+    }
+    option = {
+        name = flavor_china.1000.a
+        add_prestige = prestige_mild_bonus
+        ai_chance = { factor = 1 }
+        if = {
+            limit = {
+                NOT = { country_exists = c:YSN }
+                owns = location:yongshun
+            }
+            create_country_from_cores_in_our_locations = c:YSN
+            c:YSN = {
+                make_subject_of = {
+                    target = root
+                    type = subject_type:tusi
+                }
+            }
+        }
+        if = {
+            limit = {
+                NOT = { country_exists = c:ADG }
+                owns = location:anding_mashan
+            }
+            create_country_from_cores_in_our_locations = c:ADG
+            c:ADG = {
+                make_subject_of = {
+                    target = root
+                    type = subject_type:tusi
+                }
+            }
+        }
+        if = {
+            limit = {
+                NOT = { country_exists = c:DYG }
+                owns = location:duyang
+            }
+            create_country_from_cores_in_our_locations = c:DYG
+            c:DYG = {
+                make_subject_of = {
+                    target = root
+                    type = subject_type:tusi
+                }
+            }
+        }
+    }
+
+    option = {
+        name = flavor_china.1000.b
+        add_prestige = prestige_mild_penalty
+        ai_chance = { factor = 0 }
+    }
+}
+
+
+scripted_trigger can_spawn_tibetan_nation_here = {
+	has_owner = no
+	is_ownable = yes
+}
+
+scripted_trigger khagya_can_spawn = {
+	NOT = { country_exists = c:KHG }
+	OR = {
+		location:amchok = { can_spawn_tibetan_nation_here = yes }
+		location:taktsang = { can_spawn_tibetan_nation_here = yes }
+		location:sangqu = { can_spawn_tibetan_nation_here = yes }
+		location:tso_gon = { can_spawn_tibetan_nation_here = yes }
+	}
+}
+
+scripted_trigger litang_can_spawn = {
+	NOT = { country_exists = c:LTN }
+	OR = {
+		location:litang = { can_spawn_tibetan_nation_here = yes }
+		location:nyachukha = { can_spawn_tibetan_nation_here = yes }
+		location:daoba = { can_spawn_tibetan_nation_here = yes }
+	}
+}
+scripted_effect spawn_khagya = {
+	if = {
+		limit = { location:amchok = { can_spawn_tibetan_nation_here = yes } }
+		location:amchok = { change_location_owner = c:KHG change_building_level_in_location = { building = building_type:monastery value = 1 } }
+	}
+	if = {
+		limit = { location:taktsang = { can_spawn_tibetan_nation_here = yes } }
+		location:taktsang = { change_location_owner = c:KHG change_building_level_in_location = { building = building_type:monastery value = 1 } }
+	}
+	if = {
+		limit = { location:sangqu = { can_spawn_tibetan_nation_here = yes } }
+		location:sangqu = { change_location_owner = c:KHG change_building_level_in_location = { building = building_type:monastery value = 1 } }
+	}
+	if = {
+		limit = { location:tso_gon = { can_spawn_tibetan_nation_here = yes } }
+		location:tso_gon = { change_location_owner = c:KHG change_building_level_in_location = { building = building_type:monastery value = 1 } }
+	}
+}
+scripted_effect spawn_litang = {
+	if = {
+		limit = { location:litang = { can_spawn_tibetan_nation_here = yes } }
+		location:litang = { change_location_owner = c:LTN change_building_level_in_location = { building = building_type:monastery value = 1 } }
+	}
+	if = {
+		limit = { location:nyachukha = { can_spawn_tibetan_nation_here = yes } }
+		location:nyachukha = { change_location_owner = c:LTN change_building_level_in_location = { building = building_type:monastery value = 1 } }
+	}
+	if = {
+		limit = { location:daoba = { can_spawn_tibetan_nation_here = yes } }
+		location:daoba = { change_location_owner = c:LTN change_building_level_in_location = { building = building_type:monastery value = 1 } }
+	}
+}
+chinese_events.1001 = {
+	type = country_event
+	title = chinese_events.1001.title
+	desc = chinese_events.1001.desc
+	outcome = neutral
+	fire_only_once = yes
+
+	dynamic_historical_event = {
+		tag = CHI
+		from = 1500.1.1
+		to = 1600.1.1
+		monthly_chance = 1
+	}
+
+	illustration_tags = {
+		10 = regular
+		10 = exterior
+	}
+
+	trigger = {
+		khagya_can_spawn = yes
+	}
+
+	immediate = {
+		spawn_khagya = yes
+	}
+
+	option = {
+		name = chinese_events.1001.a
+	}
+}
+chinese_events.1002 = {
+	type = country_event
+	title = chinese_events.1001.title
+	desc = chinese_events.1001.desc
+	outcome = neutral
+	fire_only_once = yes
+
+	dynamic_historical_event = {
+		tag = CHI
+		from = 1500.1.1
+		to = 1600.1.1
+		monthly_chance = 1
+	}
+
+	illustration_tags = {
+		10 = regular
+		10 = exterior
+	}
+
+	trigger = {
+		litang_can_spawn = yes
+	}
+
+	immediate = {
+		spawn_litang = yes
+	}
+
+	option = {
+		name = chinese_events.1001.a
+	}
+}

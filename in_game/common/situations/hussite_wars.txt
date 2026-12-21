@@ -8,8 +8,60 @@ hussite_wars = {
 		always = no
 	}
 	
-	can_end = {
-		hussite_wars_unified_requirements = yes
+	outcome = {
+		name = "hussite_wars_empire_dissolved"
+		trigger = {
+			NOT = { unique_international_organization_type_exists = international_organization_type:hre }
+		}
+	}
+	outcome = {
+		name = "hussite_wars_bohemia_subdued"
+		trigger = {
+			OR = {
+				NOT = { country_exists = c:BOH }
+				c:BOH ?= { is_subject = yes }
+			}
+		}
+	}
+	outcome = {
+		name = "hussite_wars_bohemia_reconverted"
+		desc = "hussite_wars_bohemia_reconverted_desc"
+		trigger = {
+			c:BOH ?= { religion = religion:catholic }
+		}
+	}
+	outcome = {
+		name = "hussite_wars_emperor_converted"
+		desc = "hussite_wars_emperor_converted_desc"
+		trigger = {
+			OR = {
+				AND = {
+					country_exists = international_organization:hre.leader_country
+					international_organization:hre.leader_country = {
+						religion = religion:hussite
+					}
+				}
+				situation:hussite_wars ?= {
+					custom_tooltip = {
+						text = hussite_wars_emperor_converted_tt
+						has_variable = hussite_wars_emperor_converted
+					}
+				}
+			}
+		}
+	}
+	outcome = {
+		name = "hussite_wars_hussite_bohemia_endures"
+		desc = "hussite_wars_hussite_bohemia_endures_desc"
+		trigger = {
+			situation:hussite_wars = {
+				years_since_situation_start > 30
+			}
+			c:BOH ?= {
+				at_war = no
+				NOT = { religion = religion:catholic }
+			}
+		}
 	}
 	
 	visible = {

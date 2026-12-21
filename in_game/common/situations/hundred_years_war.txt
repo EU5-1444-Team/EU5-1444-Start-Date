@@ -15,8 +15,96 @@
 		}
 	}
 	
-	can_end = {
-		hundred_years_war_unified_requirements = yes
+	outcome = {
+		name = "ENGLISH_VICTORY"
+		trigger = {
+			OR = {
+				c:FRA = { is_subject_or_below_of = c:ENG }
+				NOT = { country_exists = c:FRA }
+				custom_tooltip = {
+					text = england_has_enforced_union_through_claim_french_throne_treaty_tt
+					c:ENG = {
+						in_union_with = c:FRA
+						union ?= {
+							international_organization_has_policy = policy:union_establish_seniority_policy
+							country_has_special_status = {
+								type = special_status:senior_partner
+								country = c:ENG
+							}
+						}
+					}
+				}
+				region:france_region = {
+					any_ownable_location_in_region = {
+						owner = {
+							top_overlord_or_this ?= c:ENG
+						}
+						count > 160
+					}
+				}
+			}
+		}
+		effect = {
+			every_country = {
+				limit = {
+					capital.sub_continent = sub_continent:western_europe
+				}
+				trigger_event_non_silently = hundred_years_war.100
+			}
+		}
+	}
+	outcome = {
+		name = "FRENCH_VICTORY"
+		trigger = {
+			OR = {
+				NOT = { country_exists = c:ENG }
+				c:ENG = { is_subject_or_below_of = c:FRA }
+				custom_tooltip = {
+					text = hyw_english_concession_tt
+					has_variable = hyw_english_concession
+				}
+				AND = {
+					region:france_region = {
+						any_ownable_location_in_region = {
+							owner = {
+								top_overlord_or_this ?= c:ENG
+							}
+							count < 4
+						}
+					}
+					region:france_region = {
+						any_ownable_location_in_region = {
+							owner = {
+								this = c:FRA
+							}
+							count > 200
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			every_country = {
+				limit = {
+					NOT = { tag = FRA }
+					capital.sub_continent = sub_continent:western_europe
+				}
+				trigger_event_non_silently = hundred_years_war.101
+			}
+			c:FRA = { trigger_event_non_silently = flavor_fra.26 }
+		}
+	}
+	outcome = {
+		name = "HYW_STALEMATE"
+		trigger = {
+			hundred_years_war_unified_requirements = yes
+		}
+		effect = {
+			every_country = {
+				limit = { can_see_situation = situation:hundred_years_war }
+				trigger_event_non_silently = hundred_years_war.1537
+			}
+		}
 	}
 	
 	visible = {

@@ -1460,20 +1460,7 @@ ngari_culture = {
 		
 	}
 }
-nasu_culture = { #Nasu
-	language = yi_language
-
-	color = map_nasu
-
-	tags = { east_asian_gfx afrasian_gfx }
-
-	opinions = {
-	}
-	culture_groups = {
-		tibeto_burman_group
-	}
-}
-REPLACE:pumi_culture = { #Pumi
+REPLACE:pumi_culture = { #Pumi/Premi
 	language = qiangic_language
 
 	color = map_pumi
@@ -1482,20 +1469,6 @@ REPLACE:pumi_culture = { #Pumi
 
 	opinions = {
 		premi_culture = kindred
-	}
-	culture_groups = {
-		tibeto_burman_group
-	}
-}
-premi_culture = { #Premi
-	language = qiangic_language
-
-	color = map_premi
-
-	tags = { east_asian_gfx afrasian_gfx }
-
-	opinions = {
-		pumi_culture = kindred
 	}
 	culture_groups = {
 		tibeto_burman_group
@@ -1613,17 +1586,503 @@ bouyei_culture = {
 		thai_group
 	}
 }
-dian_culture = { #Dian Chinese - Yunnanese
-	language = shu_language
-
-	color = map_LNG
-
-	tags = { east_asian_gfx afrasian_gfx }
-
+REPLACE:yan_culture = { #燕 Yan
+	language = northern_mandarin_dialect
+	color = map_yan
+	tags = { east_asian_gfx }
 	opinions = {
 	}
 	culture_groups = {
 		chinese_group
 		confucian_group
+	}
+}
+REPLACE:jilu_culture = { #齊魯 Qi-Lu
+	language = northern_mandarin_dialect
+	color = map_jilu
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:jiaodong_culture = { #胶东 Jiaodong
+	language = northern_mandarin_dialect
+	color = map_jiaodong
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:liaodong_culture = { #遼東 Liaodong
+	language = northern_mandarin_dialect
+	color = map_liaodong
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:zhongyuan_culture = { #豫 Yu
+	language = zhongyuan_dialect
+	color = map_zhongyuan
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:qin_culture = { #秦 Qin
+	language = zhongyuan_dialect
+	color = map_qin
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:liang_culture = { #涼 Liang
+	language = zhongyuan_dialect
+	color = map_liang
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:huaihai_culture = { #河東 Hedong (reused id)
+	language = zhongyuan_dialect
+	color = map_huaihai
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:jianghuai_culture = { #江淮 Jianghuai
+	language = southern_mandarin_dialect
+	color = map_jianghuai
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:chu_culture = { #楚 Chu
+	language = xinan_dialect
+	color = map_chu
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:tubai_culture = { #滇 Dian (reused id)
+	language = xinan_dialect
+	color = map_tubai
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:changde_culture = { #黔 Qian (reused id)
+	language = xinan_dialect
+	color = map_changde
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:shu_culture = { #蜀 Shu
+	language = shu_language
+	color = map_sichuanese
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:tongtai_culture = { #巴 Ba (reused id)
+	language = shu_language
+	color = map_tongtai
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:jin_culture = { #并 Bing
+	language = jin_language
+	color = map_jin
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:xuanzhou_culture = { #代 Dai (reused id)
+	language = jin_language
+	color = map_xuanzhou
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:wu_culture = { #吳 Wu
+	language = taihu_wu_dialect
+	color = map_wu
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:yue_wu_culture = { #浙東 Zhedong
+	language = taihu_wu_dialect
+	color = map_yue_wu
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:taizhou_wu_culture = { #台州 Taizhou
+	language = taiou_wu_dialect
+	color = map_taizhou_wu
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:ouhai_culture = { #甌 Ou
+	language = taiou_wu_dialect
+	color = map_ouhai
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:wuzhou_culture = { #婺州 Wuzhou
+	language = jinqu_wu_dialect
+	color = map_wuzhou
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:quzhou_culture = { #衢州 Quzhou
+	language = jinqu_wu_dialect
+	color = map_quzhou
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:tunxi_culture = { #徽 Hui (reused id)
+	language = huizhou_language
+	color = map_tunxi
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:gan_culture = { #豫章 Yuzhang
+	language = gan_language
+	color = map_gan
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:jixi_culture = { #廬陵 Luling (reused id)
+	language = gan_language
+	color = map_jixi
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:qiwu_culture = { #臨川 Linchuan (reused id)
+	language = gan_language
+	color = map_qiwu
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:jiangshan_culture = { #贛南 Gannan (reused id)
+	language = gan_language
+	color = map_jiangshan
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:xinxiang_culture = { #湘 Xiang
+	language = xiang_language
+	color = map_xiang
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:laoxiang_culture = { #湘南 Xiangnan
+	language = xiang_language
+	color = map_laoxiang
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:xianxi_culture = { #湘西 Xiangxi
+	language = xiang_language
+	color = map_xiangxi
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:yuehai_culture = { #廣 Guang
+	language = yue_language
+	color = map_yue
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:gaozhou_culture = { #粵西 Yuexi
+	language = yue_language
+	color = map_gaozhou
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:guangxin_culture = { #蒼梧 Cangwu
+	language = yue_language
+	color = map_guangxin
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:guibei_culture = { #桂北 Guibei
+	language = ping_language
+	color = map_guibei
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:guinan_culture = { #桂南 Guinan
+	language = ping_language
+	color = map_guinan
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:fuzhou_culture = { #福州 Fuzhou
+	language = mindong_dialect
+	color = map_min
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:funing_culture = { #福寧 Funing
+	language = mindong_dialect
+	color = map_funing
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:minnan_culture = { #泉漳 Quan-Zhang
+	language = minnan_dialect
+	color = map_minnan
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:chaozhou_culture = { #潮 Chao
+	language = minnan_dialect
+	color = map_chaozhou
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:jianning_culture = { #建寧 Jianning
+	language = minbei_dialect
+	color = map_jianning
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:fulao_culture = { #延平 Yanping (reused id)
+	language = minbei_dialect
+	color = map_fulao
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:xinghua_culture = { #興化 Xinghua
+	language = puxian_dialect
+	color = map_xinghua
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:qiong_culture = { #瓊 Qiong
+	language = qionglei_dialect
+	color = map_qiong
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+REPLACE:leizhou_culture = { #雷 Lei
+	language = qionglei_dialect
+	color = map_leizhou
+	tags = { east_asian_gfx }
+	opinions = {
+	}
+	culture_groups = {
+		chinese_group
+		confucian_group
+	}
+}
+horpa_culture = {
+	language = tibetan_language
+
+	color = map_HOR
+
+	tags = { tibetan_gfx east_asian_gfx afrasian_gfx }
+	culture_groups = {
+		tibetan_group
+		tibeto_burman_group
+		mongolian_group
+	}
+
+	opinions = {
+		
 	}
 }

@@ -4,10 +4,12 @@
     level = 1
     annullment_favours_required = 10
     visible = {
-        can_country_have_tusi = yes
-        scope:target = {
-            subject_type_is_not_locked = yes
-            is_country_valid_for_tusi_subject = yes
+        OR = {
+            is_leader_of_international_organization = international_organization:middle_kingdom
+            AND = {
+			    is_subject_of = international_organization:middle_kingdom.leader_country
+                is_subject_type = tusi
+            }
         }
 
         #Japanese Imperial Courts Exception
@@ -28,10 +30,12 @@
     }
 
     visible_through_treaty = {
-        can_country_have_tusi = yes
-        scope:target = {
-            subject_type_is_not_locked = yes
-            is_country_valid_for_tusi_subject = yes
+        OR = {
+            is_leader_of_international_organization = international_organization:middle_kingdom
+            AND = {
+			    is_subject_of = international_organization:middle_kingdom.leader_country
+                is_subject_type = tusi
+            }
         }
 
         #Japanese Imperial Courts Exception
@@ -52,19 +56,24 @@
     }
 
     creation_visible = {
-        can_country_have_tusi = yes
+        OR = {
+            is_leader_of_international_organization = international_organization:middle_kingdom
+            AND = {
+			    is_subject_of = international_organization:middle_kingdom.leader_country
+                is_subject_type = tusi
+            }
+        }
     }
 
     subject_creation_enabled = {
-        can_country_have_tusi = yes
-        scope:target_province = {
-            OR = {
-                region = region:west_china_region
-                region = region:south_china_region
-                region = region:east_china_region
-                region = region:tibet_region
-                region = region:indochina_region
+        OR = {
+            is_leader_of_international_organization = international_organization:middle_kingdom
+            AND = {
+			    is_subject_of = international_organization:middle_kingdom.leader_country
+                is_subject_type = tusi
             }
+        }
+        scope:target_province = {
             dominant_culture ?= {
                 NOT = { has_culture_group = culture_group:chinese_group }
             }
@@ -72,9 +81,12 @@
     }
 
     release_country_enabled = {
-        can_country_have_tusi = yes
-        scope:target = {
-            is_country_valid_for_tusi_subject = yes
+        OR = {
+            is_leader_of_international_organization = international_organization:middle_kingdom
+            AND = {
+			    is_subject_of = international_organization:middle_kingdom.leader_country
+                is_subject_type = tusi
+            }
         }
     }
 

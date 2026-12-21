@@ -235,22 +235,26 @@ international_organization_manager = {
             #Emperor
             CHI
             #Tributaries
-            CHA DAI KOR SIB HDA DNG JEC JUS NEY YAL WGG YEH KHA HMI SRY AYU MUA RYU SSH HOI ULA CGM SGM HGM MPH
-            #Vassals
-            MMA CHH LJG
-            MLM
+            CHA DAI NYZ AYU MUA MPH #Indochina
+            KOR RYU #Korea & Ryukyu
+            HDA DNG JEC JUS NEY YAL WGG YEH SRY SSH HOI ULA  #Jurchen
+            CGM SGM HGM AGG HMI #Shazhou Guards
+            DOY TIZ FUY #Manchurian Guards
             #Tusi
-            GYT TNQ MCI WMO TSK LGZ KHG BIR MHK MHN MTG MGN MHA MWO MGK YNJ  NLU YJI BZH YAN HQG NNN AGN JSI SPG NGZ
-            LLS CGZ XLG WDG RND DCN WNG MHU YNL ZNX WSA ZYI QJG LXG GGX SXI CLE BZU RNG GNG SZU ZGL TGY
-            GLU RGM TNP SGZ DWG YGS YYG PCD SDG PDG PDN PAN
-            LIN QYN TNZ ZNN TPG SMG GNN LZI SZI DYN LTU AMD
-            DOY TIZ FUY
-            DLI SZH HOR NYA GYE GOL CKL NYZ
-            YNA YNG NWU LBO YZO MLG LLN SZG MLE BJG
-            NPG ZNZ RGS BNI COG XNL ALI PYE DZH XNG PGB
-            YNN NLG SHG NDN DLN XCG YSN ADG DYG SGS LZO FZH
-            YNH TXI TGR QGS WZH PTZ LGQ GZH LPG ZLD HZH XSY
-            WIS SNN LAG MUZ ZUO WEM LUU QIO
+            TNQ MCI TSK YNJ  NLU YJI BZH YAN AGN SPG NGZ
+            LLS CGZ XLG WDG RND DCN WNG MHU ZNX WSA ZYI LXG GGX SXI CLE BZU SZU ZGL TGY
+            GLU RGM SGZ DWG YGS YYG PCD SDG PDG PDN PAN
+            LIN QYN TNZ ZNN TPG SMG GNN LZI SZI DYN LTU
+            CKL
+            YNG NWU LBO YZO MLG LLN SZG MLE BJG
+            ZNZ RGS BNI COG XNL ALI DZH
+            YNN NLG SHG NDN DLN XCG SGS FZH
+            YNH TXI QGS WZH PTZ LGQ GZH ZLD HZH XSY
+            WIS SNN LAG ZUO WEM LUU QIO
+            SNZ NDI PIX LZU MGY DKG LDN DUS BFA
+            MNZ LGZ CNE LCH
+            ZGO DBU MHZ MPG LJG LZA
+            MMA CHH MLM MHK MHN MTG MGN MHA MWO MGK #Shan
         }
 
         # If changed, apply changes too to set_up_proper_china_for_middle_kingdom effect
@@ -944,7 +948,7 @@ international_organization_manager = {
             QAS JAI KDB AKK
             FUY TIZ DOY ADQ
             AUK KUH KVU TBU HMI
-            CGM SGM HGM
+            CGM SGM HGM AGG
         }
         leader = IMP
         yuan_holder = { IMP }
@@ -1582,7 +1586,7 @@ international_organization_manager = {
         creation_date = 1.1.1
         icon = mulasarvastivada
         members = {
-            JMB    PLB MYI PGS PAH MUA PNI
+            JMB PLB MYI PGS PAH MUA PNI
         }
         laws = { 
             mulasarvastivada_policy
@@ -1601,6 +1605,7 @@ international_organization_manager = {
         type = sect
         creation_date = 1.1.1
         members = {
+            KKT DAR SEA MEG CNE
         }
         laws = { 
             nyigma_policy
@@ -1618,8 +1623,7 @@ international_organization_manager = {
         type = sect
         creation_date = 1030.1.1
         members = {
-            #Clear
-             PUR
+            PUR
             
         }
         laws = { 
@@ -1637,8 +1641,9 @@ international_organization_manager = {
         type = sect
         creation_date = 1050.1.1
         members = {
-            #Clear
             ZNK LHL MAR SPI KHP
+            POO NCN NBH KGA ZYB DLG
+            DWU GNZ DWU NYA ZGO MPG
         }
         laws = { 
             kagyu_policy
@@ -1657,10 +1662,11 @@ international_organization_manager = {
         members = {
             #Clear
             GUG MGG LGT KIN SYA
+            WRA DRG CKL
+            KTU
 
-            #Unclear
-            KTU #Newar Buddhism
-            POO HOR GNJ NYA GYT GYE CKL
+
+            MNZ TAZ
         }
         laws = { 
             sakya_policy
@@ -1677,8 +1683,7 @@ international_organization_manager = {
         type = sect
         creation_date = 1409.1.1
         members = {
-            #Clear
-            RIN PHA LTN DRG NCN
+            RIN PHA GNJ TSK LCH
         }
         laws = { 
             gelug_policy
@@ -1695,8 +1700,7 @@ international_organization_manager = {
         type = sect
         creation_date = 1120.1.1
         members = {
-            #Unclear
-            GOL AMD SNP MNZ TAZ KHG HEZ JIZ BIR
+            DZM
         }
         laws = { 
             jonang_policy
@@ -2032,16 +2036,21 @@ international_organization_manager = {
         }
     }
     add_international_organization = { #Limbuwan Confederation
-        type = european_tribal_confederation
+        type = tribal_defense_pact
         creation_date = 1300.1.1
         members = { LB1 LB2 LB3 LB4 LB5 LB6 LB7 LB8 LB9 LBZ }
         leader = LB8
-        limbuwan_hang = { LB8 }
-        laws = {
-            european_tribal_defensive_auto_policy
-            european_tribal_no_offense_policy
-            european_tribal_no_tribute_policy
-            european_tribal_no_unification_policy
-        }
+    }
+    add_international_organization = { #Hor Confederation
+        type = tribal_defense_pact
+        creation_date = 1300.1.1
+        members = { GNZ KDG DWU }
+        leader = GNZ
+    }
+    add_international_organization = { #Golog Confederation
+        type = tribal_defense_pact
+        creation_date = 1300.1.1
+        members = { DAR SEA MEG }
+        leader = DAR
     }
 }

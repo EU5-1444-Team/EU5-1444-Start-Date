@@ -1,47 +1,93 @@
 ﻿sengoku = {
 	monthly_spawn_chance = monthly_spawn_chance_ultimate_high
 	hint_tag = hint_sengoku
+
 	can_start = {
-		current_year >= 1400		#To give a bit of margin of 'free wars' during the nanbokucho
-		international_organization:japanese_shogunate = {
-			OR = {
-				international_organization_has_leader = no
-				leader_country ?= {
-					OR = {
-						government_power <= 50
-						stability <= 20
-						in_civil_war = yes
-						any_rebel = {
-							rebel_progress > 0.9
-						}
-					}
-				}
+		current_year >= 1400 #To give a bit of margin of 'free wars' during the nanbokucho
+	}
+	
+	outcome = {
+		name = "sengoku_shogunate_dissolved"
+		desc = "sengoku_shogunate_dissolved_desc"
+		trigger = {
+			NOT = { unique_international_organization_type_exists = international_organization_type:japanese_shogunate }
+		}
+	}
+	outcome = {
+		name = "sengoku_sole_clan_remains"
+		desc = "sengoku_sole_clan_remains_desc"
+		trigger = {
+			exists = international_organization:japanese_shogunate
+			international_organization:japanese_shogunate = {
+				total_members < 2 #Only one country remaining (or completely gone)
+			}
+		}
+	}
+	outcome = {
+		name = "sengoku_shogun_and_emperor_remain"
+		desc = "sengoku_shogun_and_emperor_remain_desc"
+		trigger = {
+			exists = international_organization:japanese_shogunate
+			international_organization:japanese_shogunate = {
+				total_members = 2
 				any_international_organization_member = {
-					any_current_war = {
-						OR = {
-							any_attacker = {
-								is_member_of_international_organization = international_organization:japanese_shogunate
+					OR = {
+						is_leader_of_international_organization = international_organization:japanese_shogunate
+						AND = {
+							custom_tooltip = { #To avoid error log spam
+								text = has_emperor_status_tt
+								has_special_status_in_international_organization = {
+									type = special_status:japanese_emperor
+									international_organization = international_organization:japanese_shogunate
+								}
 							}
-							any_defender = {
-								is_member_of_international_organization = international_organization:japanese_shogunate
-							}
+							country_type = building
+						}
+						AND = {
+							exists = international_organization:japanese_shogunate.leader_country
+							overlord ?= international_organization:japanese_shogunate.leader_country
 						}
 					}
-					count >= 6
+					count = all
 				}
 			}
 		}
 	}
-	can_end = {
-		sengoku_end_trigger = yes
+	outcome = {
+		name = "sengoku_clans_reined_in"
+		desc = "sengoku_clans_reined_in_desc"
+		trigger = {
+			exists = international_organization:japanese_shogunate
+			international_organization:japanese_shogunate = {
+				any_international_organization_member = { #Reined in all clans back to a single location foreign building
+					OR = {
+						is_leader_of_international_organization = international_organization:japanese_shogunate
+						AND = {
+							country_type = building
+							custom_tooltip = {
+								text = clan_only_present_in_one_location_tt
+								any_owned_foreign_building_location = {
+									count < 3
+								}
+							}
+						}
+						AND = {
+							exists = international_organization:japanese_shogunate.leader_country
+							overlord ?= international_organization:japanese_shogunate.leader_country
+						}
+					}
+					count = all
+				}
+			}
+		}
 	}
+	
 	visible = {
 		is_member_of_international_organization = international_organization:japanese_shogunate
 	}
+
 	on_start = {
-		c:JAP ?= {
-			form_country = formable_country:ASK_f
-		}
+		c:JAP ?= { form_country = formable_country:ASK_f }
 		international_organization:japanese_shogunate = {
 			if = {
 				limit = {
@@ -49,12 +95,14 @@
 				}
 				add_policy_to_international_organization = policy:established_domains_policy
 			}
-			every_international_organization_member = {
-				limit = {
-					is_valid_landable_daimyo = yes
-				}
+			ordered_international_organization_member = {
+				limit = { is_valid_landable_daimyo = yes }
+				max = international_organization:japanese_shogunate.total_members #Needs a max to get all of them, otherwise just grabs the first
+				check_range_bounds = no #To avoid the error log due to the max
+				order_by = total_foreign_buildings_levels
 				turn_japanese_clan_into_normal_tag = yes
 			}
+
 			ordered_international_organization_member = {
 				order_by = {
 					add = {
@@ -74,23 +122,21 @@
 						divide = 10
 					}
 					if = {
-						limit = {
-							is_great_power = yes
-						}
+						limit = { is_great_power = yes }
 						add = 100
 					}
-				}
+				} 
 				limit = {
-					this != international_organization:japanese_shogunate.leader_country
+					NOT = { is_leader_of_international_organization = international_organization:japanese_shogunate }
 				}
 				max = 1
-				check_range_bounds = no
-				situation:sengoku = {
-					set_variable = {
-						name = sengoku_threatening_daimyo
-						value = prev
-					}
-				}
+				check_range_bounds = no 
+                situation:sengoku = {
+                    set_variable = {
+                        name = sengoku_threatening_daimyo
+                        value = prev
+                    }
+                }
 				add_to_global_variable_list = {
 					name = sengoku_strong_daimyo_list
 					target = this
@@ -115,23 +161,21 @@
 						divide = 10
 					}
 					if = {
-						limit = {
-							is_great_power = yes
-						}
+						limit = { is_great_power = yes }
 						add = 100
 					}
-				}
+				} 
 				limit = {
-					this != international_organization:japanese_shogunate.leader_country
+					NOT = { is_leader_of_international_organization = international_organization:japanese_shogunate }
 				}
 				position = 1
-				check_range_bounds = no
-				situation:sengoku = {
-					set_variable = {
-						name = sengoku_second_threatening_daimyo
-						value = prev
-					}
-				}
+				check_range_bounds = no 
+                situation:sengoku = {
+                    set_variable = {
+                        name = sengoku_second_threatening_daimyo
+                        value = prev
+                    }
+                }
 				add_to_global_variable_list = {
 					name = sengoku_strong_daimyo_list
 					target = this
@@ -156,23 +200,21 @@
 						divide = 10
 					}
 					if = {
-						limit = {
-							is_great_power = yes
-						}
+						limit = { is_great_power = yes }
 						add = 100
 					}
-				}
+				} 
 				limit = {
-					this != international_organization:japanese_shogunate.leader_country
+					NOT = { is_leader_of_international_organization = international_organization:japanese_shogunate }
 				}
 				position = 2
-				check_range_bounds = no
-				situation:sengoku = {
-					set_variable = {
-						name = sengoku_third_threatening_daimyo
-						value = prev
-					}
-				}
+				check_range_bounds = no 
+                situation:sengoku = {
+                    set_variable = {
+                        name = sengoku_third_threatening_daimyo
+                        value = prev
+                    }
+                }
 				add_to_global_variable_list = {
 					name = sengoku_strong_daimyo_list
 					target = this
@@ -197,23 +239,21 @@
 						divide = 10
 					}
 					if = {
-						limit = {
-							is_great_power = yes
-						}
+						limit = { is_great_power = yes }
 						add = 100
 					}
-				}
+				} 
 				limit = {
-					this != international_organization:japanese_shogunate.leader_country
+					NOT = { is_leader_of_international_organization = international_organization:japanese_shogunate }
 				}
 				position = 3
-				check_range_bounds = no
-				situation:sengoku = {
-					set_variable = {
-						name = sengoku_fourth_threatening_daimyo
-						value = prev
-					}
-				}
+				check_range_bounds = no 
+                situation:sengoku = {
+                    set_variable = {
+                        name = sengoku_fourth_threatening_daimyo
+                        value = prev
+                    }
+                }
 				add_to_global_variable_list = {
 					name = sengoku_strong_daimyo_list
 					target = this
@@ -238,69 +278,112 @@
 						divide = 10
 					}
 					if = {
-						limit = {
-							is_great_power = yes
-						}
+						limit = { is_great_power = yes }
 						add = 100
 					}
-				}
+				} 
 				limit = {
-					this != international_organization:japanese_shogunate.leader_country
+					NOT = { is_leader_of_international_organization = international_organization:japanese_shogunate }
 				}
 				position = 4
-				check_range_bounds = no
-				situation:sengoku = {
-					set_variable = {
-						name = sengoku_fifth_threatening_daimyo
-						value = prev
-					}
-				}
+				check_range_bounds = no 
+                situation:sengoku = {
+                    set_variable = {
+                        name = sengoku_fifth_threatening_daimyo
+                        value = prev
+                    }
+                }
 				add_to_global_variable_list = {
 					name = sengoku_strong_daimyo_list
 					target = this
 				}
 			}
-			every_international_organization_member = {
+
+			every_international_organization_member = { 
 				trigger_event_non_silently = sengoku.1
-			}
-			# One-time CB setup at Sengoku start: non-emperor members get CBs on neighboring non-emperor clans.
-			every_international_organization_member = {
-				limit = {
-					NOT = {
-						has_special_status_in_international_organization = {
-							type = special_status:japanese_emperor
-							international_organization = international_organization:japanese_shogunate
-						}
-					}
-				}
-				every_neighbor_country = {
-					limit = {
-						is_member_of_international_organization = international_organization:japanese_shogunate
-						NOT = {
-							has_special_status_in_international_organization = {
-								type = special_status:japanese_emperor
-								international_organization = international_organization:japanese_shogunate
-							}
-						}
-						NOT = {
-							has_casus_belli_on = prev
-						}
-					}
-					add_casus_belli = {
-						target = prev
-						type = casus_belli:cb_sengoku
-					}
-				}
 			}
 		}
 	}
+
 	on_monthly = {
-		sengoku_reevaluate_strongest_daimyos = yes		#See common/scripted_effects/situation_effects.txt
-		# Temporarily disabled: monthly IO-wide Sengoku CB distribution.
+		sengoku_reevaluate_strongest_daimyos = yes					#See common/scripted_effects/situation_effects.txt
+
+		# Cache whether each clan has a valid hostage candidate so sengoku_ask_for_hostage
+		# visible checks can use a cheap variable lookup instead of any_close_relative per target.
+		international_organization:japanese_shogunate = {
+			every_international_organization_member = {
+				save_scope_as = sengoku_cache_country
+				if = {
+					limit = {
+						ruler ?= {
+							any_close_relative = {
+								owner ?= scope:sengoku_cache_country
+								NOT = { has_variable = hostage_character_country }
+								is_ruler = no
+								OR = {
+									is_adult = no
+									AND = {
+										is_female = yes
+										is_married = no
+									}
+								}
+							}
+						}
+					}
+					set_variable = sengoku_has_hostage_candidate
+				}
+				else = {
+					remove_variable = sengoku_has_hostage_candidate
+				}
+			}
+		}
+
+		random_list = {
+			20 = { #Event to land daimyo
+				trigger = {
+					international_organization:japanese_shogunate = {
+						any_international_organization_member = { is_valid_landable_daimyo = yes }
+					}
+				}
+				international_organization:japanese_shogunate = {
+					random_international_organization_member = {
+						limit = { is_valid_landable_daimyo = yes }
+						trigger_event_non_silently = sengoku.3
+					}
+				}
+			}
+
+			20 = { #Event to give cbs
+				international_organization:japanese_shogunate = {
+					random_international_organization_member = {
+						trigger_event_non_silently = sengoku.4
+					}
+				}
+			}
+
+			20 = { #Event to declare war
+				trigger = {
+					international_organization:japanese_shogunate = {
+						any_international_organization_member = {
+							at_war = no
+						}
+					}
+				}
+				international_organization:japanese_shogunate = {
+					random_international_organization_member = {
+						trigger_event_non_silently = sengoku.5
+					}
+				}
+			}
+
+			200 = { }
+		}
 	}
+
 	map_color = {
 		if = {
 			limit = {
+				exists = owner
 				OR = {
 					international_organization:japanese_shogunate.leader_country = prev.owner
 					situation:sengoku.var:sengoku_threatening_daimyo = prev.owner
@@ -316,8 +399,10 @@
 			value = define:NMapColors|DEFAULT_COLOR
 		}
 	}
+	
 	legend_key = {
 		limit = {
+			exists = owner
 			OR = {
 				international_organization:japanese_shogunate.leader_country = prev.owner
 				situation:sengoku.var:sengoku_threatening_daimyo = prev.owner
@@ -327,20 +412,20 @@
 				situation:sengoku.var:sengoku_fifth_threatening_daimyo = prev.owner
 			}
 		}
+	
 		desc = "LOCATION_OWNER_NAME"
 		color = owner.country_color
 	}
+
 	on_ended = {
 		if = {
 			limit = {
 				exists = international_organization:japanese_shogunate
-				exists = international_organization:japanese_shogunate.leader_country
+				exists  = international_organization:japanese_shogunate.leader_country
 			}
 			international_organization:japanese_shogunate.leader_country = {
 				if = {
-					limit = {
-						tag = YMT
-					}
+					limit = { tag = YMT }
 					change_country_name = JAP
 					change_country_adjective = JAP_ADJ
 				}
@@ -350,16 +435,12 @@
 		else = {
 			situation:sengoku.var:sengoku_threatening_daimyo ?= {
 				if = {
-					limit = {
-						tag = YMT
-					}
+					limit = { tag = YMT }
 					change_country_name = JAP
 					change_country_adjective = JAP_ADJ
 				}
 				form_country = formable_country:JAP_f
-				international_organization:japanese_shogunate ?= {
-					set_leader_country = prev
-				}
+				international_organization:japanese_shogunate ?= { set_leader_country = prev }
 			}
 		}
 		international_organization:japanese_shogunate ?= {
@@ -368,4 +449,7 @@
 			}
 		}
 	}
+
+
+
 }

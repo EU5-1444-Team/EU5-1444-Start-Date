@@ -1454,6 +1454,32 @@ KLK_f = { #Kalmykia
 	form_effect = {
 	}
 }
+KSD_f = { #Khoshud
+    level = 1
+    required_locations_fraction = 1
+    rule = historical
+	potential_requires_own = no
+ 
+    potential = {
+        always = no
+    }
+ 
+    allow = {
+        owns = location:dungkar_amdo  
+    }
+    
+    name = KSD
+    flag = KSD
+    adjective = KSD_ADJ
+    tag = KSD
+    color = map_KSD
+ 
+    provinces = {
+        amdo_province
+    }
+	form_effect = {
+	}
+}
  
 MRZ_f = { #Mari
     level = 3
@@ -1970,7 +1996,7 @@ LWA_f = { #Limbuwan
 	}
  
 	allow = {
-		societal_value:centralization_vs_decentralization < -20
+		societal_value:centralization_vs_decentralization < 20
 	}
 	
 	name = LWA
@@ -1980,6 +2006,63 @@ LWA_f = { #Limbuwan
 	color = map_LWA
 	provinces = {
 		lower_kosi_province
+	}
+	form_effect = {
+		change_government_type = government_type:monarchy
+	}
+}
+HOR_f = { #Hor State
+	level = 2
+	required_locations_fraction = 0.6
+	rule = historical
+	capital_required = no
+	potential_requires_own = no
+	
+	potential = {
+		culture = culture:horpa_culture
+	}
+ 
+	allow = {
+		societal_value:centralization_vs_decentralization < 20
+	}
+	
+	name = HOR
+	flag = HOR
+	adjective = HOR_ADJ
+	tag = HOR
+	color = map_HOR
+	provinces = {
+		tehor_province
+		nyarong_province
+	}
+	form_effect = {
+		change_government_type = government_type:monarchy
+	}
+}
+GOL_f = { #Golog
+	level = 2
+	required_locations_fraction = 0.6
+	rule = historical
+	capital_required = no
+	potential_requires_own = no
+	
+	potential = {
+		culture = culture:amdowa_culture
+	}
+ 
+	allow = {
+		societal_value:centralization_vs_decentralization < 20
+	}
+	
+	name = GOL
+	flag = GOL
+	adjective = GOL_ADJ
+	tag = GOL
+	color = map_GOL
+	provinces = {
+		golog_province
+		setha_province
+		ngapa_province
 	}
 	form_effect = {
 		change_government_type = government_type:monarchy

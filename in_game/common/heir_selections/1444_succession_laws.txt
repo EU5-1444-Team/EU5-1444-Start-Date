@@ -1,0 +1,188 @@
+steppe_pagan_succession = {
+	include_ruler_siblings = yes
+	through_female = yes
+	allow_female = yes
+	allow_children = yes
+	ignore_ruler = yes
+
+	allowed_estates = { nobles_estate }
+	heir_is_allowed = {
+	}
+
+	potential = {
+		government_type = government_type:steppe_horde
+		religion.group = religion_group:folk_asian_group
+	}
+
+	succession_effect = {
+		if = {
+			limit = {
+				modifier:horde_unity_hit_at_ruler_death < 0
+			}
+			custom_tooltip = ON_RULER_DEATH_EFFECT_TT
+			show_as_tooltip = {
+				add_horde_unity = root.modifier:horde_unity_hit_at_ruler_death
+			}
+		}
+	}
+
+	traverse_family_tree = yes
+	sibling_score = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+				if = {
+					limit = {
+						any_parent = {
+							trigger_if = {
+								limit = { exists = scope:target.ruler }
+								this = scope:target.ruler
+							}
+							trigger_else = { always = no }
+						}
+					}
+					value = 2000
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_MALE_DESC"
+				if = {
+					limit = {
+						is_female = no
+					}
+					value = 1000
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+				if = { limit = { modifier:blocked_from_being_ruler = yes } value = -1000 }
+			}
+		}
+		else = {
+			add = {
+				desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+				value = 2000
+			}
+			add = {
+				desc = "HEIR_SELECTION_MALE_DESC"
+				value = 1000
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+				value = -1000
+			}
+		}
+	}
+}
+na_tanistry_succession = {
+	include_ruler_siblings = yes
+	all_in_dynasty = yes
+	through_female = yes
+	allow_female = yes
+	allow_male = no
+	allow_children = yes
+	ignore_ruler = yes
+	use_mothers_dynasty = yes
+
+	allowed_estates = { nobles_estate }
+	heir_is_allowed = {
+	}
+
+	potential = {
+		culture = culture:na_culture
+	}
+
+	allowed = {
+		NOT = { is_subject_of = c:CHI }
+	}
+
+	succession_effect = {
+		add_legitimacy = legitimacy_mild_penalty
+	}
+
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+
+			# SISTER: shares a mother with the current ruler
+			if = {
+				limit = {
+					exists = root.mother
+					exists = scope:target.ruler.mother
+					root.mother = scope:target.ruler.mother
+				}
+				add = {
+					desc = "HEIR_SELECTION_SISTER_OF_RULER_DESC"
+					value = 1000
+				}
+			}
+
+			# DAUGHTER: mother is the current ruler
+			if = {
+				limit = {
+					exists = root.mother
+					exists = scope:target.ruler
+					root.mother = scope:target.ruler
+				}
+				add = {
+					desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+					value = 500
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						scope:target ?= {
+							any_primary_or_accepted_culture = { root.culture = this }
+						}
+					}
+				}
+				add = {
+					desc = "HEIR_SELECTION_NON_ACCEPTED_CULTURE_DESC"
+					value = -100
+				}
+			}
+			if = {
+				limit = { modifier:blocked_from_being_ruler = yes }
+				add = {
+					desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+					value = -1000
+				}
+			}
+		}
+		if = {
+			limit = {
+				not = { exists = root }
+			}
+			add = {
+				desc = "HEIR_SELECTION_SISTER_OF_RULER_DESC"
+				value = 1000
+			}
+			add = {
+				desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+				value = 500
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_NON_ACCEPTED_CULTURE_DESC"
+				value = -100
+			}
+		}
+	}
+}
