@@ -861,3 +861,34 @@ HRT = { #Timurids
 	}
 }
 HRT_ADJ = {	parent = HRT	suffix = "_ADJ" }
+
+ELS = { # Alsace / Elsass
+	type = country
+	text = {
+		localization_key = ELS_german
+		trigger = {
+			OR = {
+				court_language ?= language:german_language
+				culture.language = language:german_language
+			}
+		}
+	}
+	text = {
+		localization_key = ELS_french
+		trigger = {
+			OR = {
+				court_language ?= language:french_language
+				culture.language = language:french_language
+			}
+		}
+	}
+	text = {
+		localization_key = ELS
+		fallback = yes
+	}
+}
+
+ELS_ADJ = {
+	parent = ELS
+	suffix = "_ADJ"
+}
