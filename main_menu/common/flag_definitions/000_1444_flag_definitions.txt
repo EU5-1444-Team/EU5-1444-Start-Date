@@ -1911,6 +1911,13 @@ REPLACE:TIR = { # Tyrol (vanilla list + quartered Görz variant)
 		}
 	}
 	flag_definition = {
+		coa = TIR_habsburg
+		priority = 12
+		trigger = {
+			scope:overlord ?= { tag = HAB }
+		}
+	}
+	flag_definition = {
 		coa = TIR_gorz
 		priority = 10
 		trigger = {
