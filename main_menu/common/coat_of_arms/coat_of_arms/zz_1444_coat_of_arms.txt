@@ -3473,6 +3473,23 @@ BOH_hungary_jagiellon = { # Arms of Vladislaus II of Bohemia and Hungary
 	}
 }
 
+THU_wettin = { # Thuringia and Meissen quartered
+	# https://wappenwiki.org/index.php/House_of_Wettin
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+
+	sub = {
+		parent = "THU"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "MEI"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
 BOH_luxembourg = { # Bohemia and Luxembourg quartered
 	pattern = "pattern_solid.dds"
 	color1 = "red"

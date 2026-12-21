@@ -1194,6 +1194,23 @@ TTL = { # Three Leagues
 	}
 }
 
+THU = { # Thuringia under the House of Wettin
+	flag_definition = {
+		coa = THU
+		priority = 1
+	}
+	flag_definition = {
+		coa = THU_wettin
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				has_regent = no
+				ruler.dynasty ?= dynasty:wettin_dynasty
+			}
+		}
+	}
+}
+
 REPLACE:BOH = { # Bohemia and dynastic variants
 	flag_definition = {
 		coa = BOH
