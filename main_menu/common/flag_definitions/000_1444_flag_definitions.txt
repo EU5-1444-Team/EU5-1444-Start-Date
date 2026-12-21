@@ -1194,6 +1194,20 @@ TTL = { # Three Leagues
 	}
 }
 
+SFC = { # Strasbourg: bishopric arms and civic fallback
+	flag_definition = {
+		coa = SFC_bishopric
+		priority = 10
+		trigger = {
+			government_type = government_type:theocracy
+		}
+	}
+	flag_definition = {
+		coa = SFC
+		priority = 1
+	}
+}
+
 ELS = { # Alsace (own arms: red, white bend cotised fleury)
 	flag_definition = {
 		coa = ELS
