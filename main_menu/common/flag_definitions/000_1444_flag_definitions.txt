@@ -1229,6 +1229,108 @@ REPLACE:BEL = { # Belgium
 	}
 }
 
+REPLACE:NSA = { # Nassau
+	flag_definition = {
+		coa = NSA_duchy
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = NSA_ducal_arms
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					owns = location:trier
+					any_subject = {
+						this = c:TRI
+						is_subject_type = vassal
+					}
+				}
+				OR = {
+					owns = location:cologne
+					any_subject = {
+						this = c:KOL
+						is_subject_type = vassal
+					}
+				}
+				OR = {
+					AND = {
+						owns = location:heidelberg
+						owns = location:kaiserslautern
+						owns = location:zweibrucken
+					}
+					any_subject = {
+						this = c:PAL
+						is_subject_type = vassal
+					}
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = NSA
+		priority = 1
+	}
+	flag_definition = {
+		coa = FCB_emperor
+		priority = 0 # Preserve the vanilla placeholder
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+}
+
+REPLACE:WUR = { # Württemberg
+	flag_definition = {
+		coa = WUR_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR_lozengy
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR_late_kingdom
+		priority = 12
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_kingdom_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR_kingdom_early
+		priority = 11
+		trigger = {
+			scope:actor ?= {
+				government_type = government_type:monarchy
+				owns = location:stuttgart
+				owns = location:urach
+				owns = location:ulm
+			}
+		}
+	}
+	flag_definition = {
+		coa = WUR_late
+		priority = 10
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR
+		priority = 1
+	}
+}
+
 SAD = { # Mecklenburg-Stargard
 	flag_definition = {
 		coa = SAD
