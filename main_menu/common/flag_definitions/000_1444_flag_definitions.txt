@@ -1201,6 +1201,31 @@ ELS = { # Alsace (own arms: red, white bend cotised fleury)
 	}
 }
 
+KUL = { # Brandenburg-Kulmbach (Bayreuth) + Hohenzollern quartered variant
+	flag_definition = {
+		coa = KUL
+		priority = 1
+	}
+	flag_definition = {
+		coa = KUL_brandenburg
+		priority = 10
+		trigger = {
+			exists = dynasty:hohenzollern_brandenburg_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+			}
+		}
+	}
+}
+
 THU = { # Thuringia under the House of Wettin
 	flag_definition = {
 		coa = THU

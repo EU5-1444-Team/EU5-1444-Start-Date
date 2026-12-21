@@ -3814,6 +3814,28 @@ BRA_hohenzollern = { # Brandenburg under the Hohenzollerns - Q1 Brandenburg eagl
 	}
 }
 
+KUL_brandenburg = { # Brandenburg-Kulmbach/Bayreuth under the Hohenzollerns - Q1 Nuremberg lion, Q2 Pomeranian griffin, Q3 Brandenburg eagle, Q4 Zollern checky
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "sub_bayreuth_lion" # Q1 Nuremberg lion
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+	}
+	sub = {
+		parent = "POM" # Q2 Pomeranian griffin
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+	}
+	sub = {
+		parent = "BRA" # Q3 Brandenburg eagle
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_checky" # Q4 Zollern checky
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+}
+
 HAI_wittelsbach = { # Hainaut under the Wittelsbachs: Bavarian lozenges with the quartered Avesnes-Hainaut arms
 	pattern = "pattern_quarterly_flag.dds"
 	color1 = "white"
