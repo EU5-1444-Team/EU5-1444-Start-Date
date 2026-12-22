@@ -1345,6 +1345,20 @@ ELS = { # Alsace (own arms: red, white bend cotised fleury)
 	}
 }
 
+GHJ = { # Later Hojo (Odawara)
+	flag_definition = {
+		coa = GHJ
+		priority = 1
+	}
+}
+
+KGM = { # Maeda (Kaga)
+	flag_definition = {
+		coa = KGM
+		priority = 1
+	}
+}
+
 KUL = { # Brandenburg-Kulmbach (Bayreuth) + Hohenzollern quartered variant
 	flag_definition = {
 		coa = KUL
@@ -1927,16 +1941,30 @@ BAR = { # Bar (Valois-Anjou quarterly variants)
 	}
 }
 
-REPLACE:TUS = { # Tuscany (vanilla list, but the yellow Medici arms are the default)
+REPLACE:TUS = { # Tuscany (vanilla list; the Medici arms live under TUS_medici)
 	flag_definition = {
-		coa = TUS
+		coa = TUS_merchant
 		priority = 1
+	}
+	flag_definition = {
+		coa = TUS_order
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
 	}
 	flag_definition = {
 		coa = TUS_cross
 		priority = 110
 		trigger = {
 			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = TUS_medici
+		priority = 150
+		trigger = {
+			coa_def_medici_dynasty_trigger = yes
 		}
 	}
 }

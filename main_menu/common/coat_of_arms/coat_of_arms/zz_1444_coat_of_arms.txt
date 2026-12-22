@@ -2852,6 +2852,42 @@ SFC_bishopric = { # Strasbourg bishopric: white bend on a red field
         color2 = "white"
     }
 }
+GHJ = { # Later Hojo (Odawara) - mitsu-uroko on red, as the Hojo dynasty arms
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_mon_hojo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.50 } scale = { 0.75 1.0 } }
+	}
+}
+
+KGM = { # Maeda (Kaga) - Maeda plum mon on black, as the Toyama/Maeda mon arms
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "yellow_pale"
+
+	colored_emblem = {
+		texture = "ce_mon_maeda.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+TUS_medici = { # Tuscany under the Medici - the vanilla TUS arms, under their own key so EU4 flag stems stay distinct from the TUS tag file
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "TUS"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+}
+
 ELS = { # Alsace - gules, a bend argent cotised fleury (own def; vanilla ALS stays as is)
     pattern = "pattern_solid.dds"
     color1 = "red"
