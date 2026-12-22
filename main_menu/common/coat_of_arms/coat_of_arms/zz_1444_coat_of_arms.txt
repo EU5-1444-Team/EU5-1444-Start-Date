@@ -2861,7 +2861,7 @@ GHJ = { # Later Hojo (Odawara) - mitsu-uroko on red, as the Hojo dynasty arms
 		texture = "ce_mon_hojo.dds"
 		color1 = color2
 		color2 = color2
-		instance = { position = { 0.5 0.40 } scale = { 0.55 0.75 } }
+		instance = { position = { 0.5 0.50 } scale = { 0.75 1.0 } }
 	}
 }
 
@@ -2875,6 +2875,16 @@ KGM = { # Maeda (Kaga) - Maeda plum mon on black, as the Toyama/Maeda mon arms
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+TUS_medici = { # Tuscany under the Medici - the vanilla TUS arms, under their own key so EU4 flag stems stay distinct from the TUS tag file
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "TUS"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
 	}
 }
 

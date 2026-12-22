@@ -1941,6 +1941,34 @@ BAR = { # Bar (Valois-Anjou quarterly variants)
 	}
 }
 
+REPLACE:TUS = { # Tuscany (vanilla list; the Medici arms live under TUS_medici)
+	flag_definition = {
+		coa = TUS_merchant
+		priority = 1
+	}
+	flag_definition = {
+		coa = TUS_order
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = TUS_cross
+		priority = 110
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = TUS_medici
+		priority = 150
+		trigger = {
+			coa_def_medici_dynasty_trigger = yes
+		}
+	}
+}
+
 REPLACE:MLO = { # Milan (vanilla list + Habsburg escutcheon variant)
 	flag_definition = {
 		coa = MLO
