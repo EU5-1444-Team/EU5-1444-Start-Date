@@ -160,6 +160,12 @@ coa_def_BAV_ensign_trigger = { # Bavaria
 	c:BAV ?= { save_temporary_scope_as = custom_overlord }
 	coa_def_ensign_trigger = yes
 }
-coa_def_hohenzollern_dynasty_trigger = {
-	scope:actor.ruler.dynasty ?= { dynasty:hohenzollern_brandenburg_dynasty ?= this }
+coa_def_hohenzollern_dynasty_trigger = { # hohenzollern
+	scope:actor.ruler.dynasty ?= {
+		OR = {			
+			dynasty:hohenzollern_dynasty ?= this
+			dynasty:hohenzollern_nurnberg_dynasty ?= this
+			dynasty:hohenzollern_brandenburg_dynasty ?= this
+		}
+	}
 }
