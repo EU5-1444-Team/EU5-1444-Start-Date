@@ -2211,3 +2211,40 @@ REPLACE:TIR = { # Tyrol (vanilla list + quartered Görz variant)
 		}
 	}
 }
+REPLACE:NAV = { # Navarre (vanilla + the quarterly arms of the House of Evreux)
+	flag_definition = {
+		coa = NAV
+		priority = 1
+	}
+	flag_definition = {
+		coa = NAV_capetian
+		priority = 20
+		trigger = {
+			coa_def_capetian_navarre_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = NAV_aragon
+		priority = 21
+		trigger = {
+			coa_def_aragon_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = NAV_evreux
+		priority = 22
+		trigger = {
+			OR = {
+				coa_def_evreux_ownership_trigger = yes
+				scope:actor.ruler.dynasty ?= { dynasty:de_evreux_dynasty ?= this }
+			}
+		}
+	}
+	flag_definition = {
+		coa = NAV_republic
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+}

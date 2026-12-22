@@ -213,3 +213,15 @@ coa_def_SPA_is_monarchy_trigger = {
 	country_exists = c:SPA
 	c:SPA ?= { coa_monarchy_trigger = yes }
 }
+coa_def_evreux_ownership_trigger = {
+	scope:actor ?= {
+		OR = {
+			owns = location:evreux
+			any_subject_or_below = { owns = location:evreux }
+		}
+		OR = {
+			NOT = { country_exists = c:EVR }
+			any_subject_or_below = { this = c:EVR }
+		}
+	}
+}
