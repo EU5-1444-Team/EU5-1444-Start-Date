@@ -155,8 +155,8 @@ BEH = { # Blue Horde
 BEH_ADJ = {	parent = BEH suffix = "_ADJ" }
 WHI = {
 	type = country
-	text = { # White Horde
-		localization_key = WHI_horde
+	text = { # White Horde — horde stem White; Horde suffix comes from the horde rules in country_ranks.txt
+		localization_key = WHI_white
 		trigger = {
 			government_type = government_type:steppe_horde
 		}
@@ -167,14 +167,8 @@ WHI = {
 	}
 }
 WHI_ADJ = {	parent = WHI suffix = "_ADJ" }
-NOG = { # Nogai Horde
+NOG = { # Nogai — stem only; Horde/Yurt suffix comes from the horde rules in country_ranks.txt
 	type = country
-	text = {
-		localization_key = NOG_horde
-		trigger = {
-			government_type = government_type:steppe_horde
-		}
-	}
 	text = {
 		localization_key = NOG
 		fallback = yes
@@ -867,6 +861,38 @@ HRT = { #Timurids
 	}
 }
 HRT_ADJ = {	parent = HRT	suffix = "_ADJ" }
+
+ELS = { # Alsace / Elsass
+	type = country
+	text = {
+		localization_key = ELS_german
+		trigger = {
+			OR = {
+				court_language ?= language:german_language
+				culture.language = language:german_language
+			}
+		}
+	}
+	text = {
+		localization_key = ELS_french
+		trigger = {
+			OR = {
+				court_language ?= language:french_language
+				culture.language = language:french_language
+			}
+		}
+	}
+	text = {
+		localization_key = ELS
+		fallback = yes
+	}
+}
+
+ELS_ADJ = {
+	parent = ELS
+	suffix = "_ADJ"
+}
+
 
 TSK = { #Tsakho/Zagu
 	type = country

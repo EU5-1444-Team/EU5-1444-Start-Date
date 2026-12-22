@@ -323,15 +323,15 @@ GLH = {
 
 EFR = {
 	flag_definition = {
-		coa = EFR
-		priority = 1
+		coa = EFR_tricolor
+		priority = 10
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
 	}
 	flag_definition = {
-		coa = EFR_monarchy
-		priority = 2
-		trigger = {
-			coa_def_monarchy_trigger = yes
-		}
+		coa = EFR
+		priority = 1
 	}
 }
 
@@ -1184,5 +1184,873 @@ KOR = {
 	flag_definition = {
 		coa = KOR_generic
 		priority = 1
+	}
+}
+
+TTL = { # Three Leagues
+	flag_definition = {
+		coa = TTL
+		priority = 1
+	}
+}
+
+SFC = { # Strasbourg: bishopric arms and civic fallback
+	flag_definition = {
+		coa = SFC_bishopric
+		priority = 10
+		trigger = {
+			government_type = government_type:theocracy
+		}
+	}
+	flag_definition = {
+		coa = SFC
+		priority = 1
+	}
+}
+
+REPLACE:BEL = { # Belgium
+	flag_definition = {
+		coa = BEL_revolutionary_tricolor
+		priority = 20
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BEL
+		priority = 10
+		trigger = {
+			government_type = government_type:republic
+		}
+	}
+	flag_definition = {
+		coa = BEL_brabant
+		priority = 1
+	}
+}
+
+REPLACE:NSA = { # Nassau
+	flag_definition = {
+		coa = NSA_duchy
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = NSA_ducal_arms
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					owns = location:trier
+					any_subject = {
+						this = c:TRI
+						is_subject_type = vassal
+					}
+				}
+				OR = {
+					owns = location:cologne
+					any_subject = {
+						this = c:KOL
+						is_subject_type = vassal
+					}
+				}
+				OR = {
+					AND = {
+						owns = location:heidelberg
+						owns = location:kaiserslautern
+						owns = location:zweibrucken
+					}
+					any_subject = {
+						this = c:PAL
+						is_subject_type = vassal
+					}
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = NSA
+		priority = 1
+	}
+	flag_definition = {
+		coa = FCB_emperor
+		priority = 0 # Preserve the vanilla placeholder
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+}
+
+REPLACE:WUR = { # Württemberg
+	flag_definition = {
+		coa = WUR_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR_lozengy
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR_late_kingdom
+		priority = 12
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_kingdom_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR_kingdom_early
+		priority = 11
+		trigger = {
+			scope:actor ?= {
+				government_type = government_type:monarchy
+				owns = location:stuttgart
+				owns = location:urach
+				owns = location:ulm
+			}
+		}
+	}
+	flag_definition = {
+		coa = WUR_late
+		priority = 10
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = WUR
+		priority = 1
+	}
+}
+
+SAD = { # Mecklenburg-Stargard
+	flag_definition = {
+		coa = SAD
+		priority = 1
+	}
+}
+
+ELS = { # Alsace (own arms: red, white bend cotised fleury)
+	flag_definition = {
+		coa = ELS
+		priority = 1
+	}
+}
+
+KUL = { # Brandenburg-Kulmbach (Bayreuth) + Hohenzollern quartered variant
+	flag_definition = {
+		coa = KUL
+		priority = 1
+	}
+	flag_definition = {
+		coa = KUL_brandenburg
+		priority = 10
+		trigger = {
+			exists = dynasty:hohenzollern_brandenburg_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+			}
+		}
+	}
+}
+
+THU = { # Thuringia under the House of Wettin
+	flag_definition = {
+		coa = THU
+		priority = 1
+	}
+	flag_definition = {
+		coa = THU_wettin
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				has_regent = no
+				ruler.dynasty ?= dynasty:wettin_dynasty
+			}
+		}
+	}
+}
+
+REPLACE:BOH = { # Bohemia and dynastic variants
+	flag_definition = {
+		coa = BOH
+		priority = 1
+	}
+	flag_definition = {
+		coa = BOH_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BOH_hussite
+		priority = 150
+		trigger = {
+			coa_def_hussite_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BOH_luxembourg
+		priority = 160
+		trigger = {
+			coa_def_luxembourg_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BOH_hungary_jagiellon
+		priority = 161
+		trigger = {
+			coa_def_jagiellon_dynasty_trigger = yes
+			scope:actor ?= {
+				OR = {
+					in_union_with = c:HUN
+					AND = {
+						owns = location:pest
+						NOT = { country_exists = c:HUN }
+					}
+				}
+			}
+		}
+	}
+}
+
+GEL = { # Guelders under the houses of Egmond and Jülich
+	flag_definition = {
+		coa = GEL
+		priority = 1
+	}
+	flag_definition = {
+		coa = GEL_julich
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					ruler.dynasty ?= dynasty:egmond_dynasty
+					ruler.dynasty ?= dynasty:julich_dynasty
+				}
+			}
+		}
+	}
+}
+
+KLE = { # Cleves and Mark
+	flag_definition = {
+		coa = KLE
+		priority = 1
+	}
+	flag_definition = {
+		coa = KLE_mark
+		priority = 10
+		trigger = {
+			scope:actor ?= { owns = location:soest }
+		}
+	}
+}
+
+REPLACE:LAU = { # Saxony-Lauenburg
+	flag_definition = {
+		coa = LAU_horse
+		priority = 1
+	}
+	flag_definition = {
+		coa = SAX
+		priority = 2
+		trigger = {
+			NOT = { country_exists = c:SAX }
+		}
+	}
+	flag_definition = {
+		coa = LAU_askanier
+		priority = 5
+		trigger = {
+			coa_def_askanier_dynasty_trigger = yes
+			coa_def_monarchy_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = LAU_oldenburg
+		priority = 10
+		trigger = {
+			coa_def_oldenburg_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = SAX_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = LAU_bicolor
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:LUX = { # Luxembourg (vanilla list + Moravia and Brandenburg variants)
+	flag_definition = {
+		coa = LUX
+		priority = 1
+	}
+	flag_definition = {
+		coa = LUX_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = LUX_moravia
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					AND = {
+						owns = location:olomouc
+						owns = location:brno
+					}
+					any_subject_or_below = { this = c:MVA }
+					any_subject = {
+						owns = location:olomouc
+						owns = location:brno
+					}
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = LUX_brandenburg
+		priority = 150
+		trigger = {
+			scope:actor ?= {
+				any_subject = {
+					this = c:BRA
+					is_subject_type = vassal
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = LUX_nassau
+		priority = 160
+		trigger = {
+			scope:actor.ruler.dynasty ?= dynasty:nassau_dynasty
+		}
+	}
+	flag_definition = {
+		coa = LUX_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:MFA = { # Montferrat (vanilla list + Palaiologos variant)
+	flag_definition = {
+		coa = MFA
+		priority = 1
+	}
+	flag_definition = {
+		coa = MFA_paleologos
+		priority = 10
+		trigger = {
+			exists = dynasty:palaiologos_monferrato_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:palaiologos_monferrato_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:palaiologos_monferrato_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = MFA_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
+	flag_definition = {
+		coa = BRA
+		priority = 1
+	}
+	flag_definition = {
+		coa = BRA_crown
+		priority = 2
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_crown_scepter_sword
+		priority = 5
+		trigger = {
+			coa_def_kingdom_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_hohenzollern
+		priority = 9
+		trigger = {
+			exists = dynasty:hohenzollern_brandenburg_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_merchant
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:HAI = { # Hainaut (vanilla list + Wittelsbach variant)
+	flag_definition = {
+		coa = HAI
+		priority = 1
+	}
+	flag_definition = {
+		coa = HAI_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = HAI_ancient
+		priority = 50
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:HOL = { # Holland (vanilla DEFAULT + Wittelsbach variant)
+	flag_definition = {
+		coa = HOL
+		priority = 1
+	}
+	flag_definition = {
+		coa = HOL_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+}
+
+REPLACE:PAL = { # Palatinate (vanilla list + Wittelsbach variant)
+	flag_definition = {
+		coa = PAL
+		priority = 1
+	}
+	flag_definition = {
+		coa = PAL_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = PAL_wittelsbach
+		priority = 10
+		trigger = {
+			exists = dynasty:wittelsbach_dynasty
+			OR = {
+				AND = {
+					has_ruler = yes
+					ruler.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+				AND = {
+					has_ruler = no
+					has_heir = yes
+					heir.dynasty ?= dynasty:wittelsbach_dynasty
+				}
+			}
+		}
+	}
+}
+
+REPLACE:FRI = { # Friesland (vanilla DEFAULT + West Frisia monarchy variant)
+	flag_definition = {
+		coa = FRI_monarchy
+		priority = 10
+		trigger = {
+			government_type = government_type:monarchy
+		}
+	}
+	flag_definition = {
+		coa = FRI
+		priority = 1
+	}
+}
+
+REPLACE:BRB = { # Brabant and its Low Countries holdings
+	flag_definition = {
+		coa = BRB
+		priority = 1
+	}
+	flag_definition = {
+		coa = BRB_holland
+		priority = 10
+		trigger = {
+			coa_def_holland_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_flanders
+		priority = 11
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_limburg
+		priority = 12
+		trigger = {
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_flanders_holland
+		priority = 15
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+			coa_def_holland_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_flanders_limburg
+		priority = 16
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_holland_limburg
+		priority = 17
+		trigger = {
+			coa_def_holland_ownership_trigger = yes
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_low_countries
+		priority = 19
+		trigger = {
+			coa_def_flanders_ownership_trigger = yes
+			coa_def_holland_ownership_trigger = yes
+			coa_def_limburg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_luxembourg
+		priority = 20
+		trigger = {
+			coa_def_luxembourg_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRB_valois
+		priority = 20
+		trigger = {
+			OR = {
+				coa_def_valois_dynasty_trigger = yes
+				coa_def_valois_burgundy_dynasty_trigger = yes
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRB_lower_lorraine
+		priority = 21
+		trigger = {
+			coa_def_limburg_ownership_trigger = yes
+			coa_def_flanders_ownership_trigger = yes
+			OR = {
+				coa_def_hainaut_ownership_trigger = yes
+				coa_def_holland_ownership_trigger = yes
+			}
+			coa_def_kingdom_or_higher_trigger = yes
+		}
+	}
+}
+
+ANH = { # Anhalt after 1458
+	flag_definition = {
+		coa = ANH_ascanian
+		priority = 10
+		trigger = {
+			current_date >= 1459.1.1
+		}
+	}
+	flag_definition = {
+		coa = ANH
+		priority = 1
+	}
+}
+
+BAR = { # Bar (Valois-Anjou quarterly variants)
+	flag_definition = {
+		coa = BAR
+		priority = 1
+	}
+	flag_definition = {
+		coa = BAR_valois_anjou
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				ruler.dynasty ?= {
+					OR = {
+						dynasty:valois_anjou_dynasty ?= this
+						dynasty:anjou_dynasty ?= this
+					}
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = BAR_valois_anjou_three_fleurs
+		priority = 11
+		trigger = {
+			coa_def_discovery_age_3_trigger = yes
+			scope:actor ?= {
+				ruler.dynasty ?= {
+					OR = {
+						dynasty:valois_anjou_dynasty ?= this
+						dynasty:anjou_dynasty ?= this
+					}
+				}
+			}
+		}
+	}
+}
+
+REPLACE:TUS = { # Tuscany (vanilla list, but the yellow Medici arms are the default)
+	flag_definition = {
+		coa = TUS
+		priority = 1
+	}
+	flag_definition = {
+		coa = TUS_cross
+		priority = 110
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:MLO = { # Milan (vanilla list + Habsburg escutcheon variant)
+	flag_definition = {
+		coa = MLO
+		priority = 1
+	}
+	flag_definition = {
+		coa = MLO_duchy
+		priority = 2
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = MLO_duchy_france
+		priority = 50
+		trigger = {
+			coa_def_capetian_trigger = yes
+			coa_def_duchy_or_higher_trigger = yes
+			coa_def_discovery_age_3_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = MLO_habsburg
+		priority = 55
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+			OR = {
+				coa_def_habsburg_dynasty_trigger = yes
+				scope:overlord ?= { tag = HAB }
+			}
+		}
+	}
+	flag_definition = {
+		coa = MLO_cross_ambrosian
+		priority = 100
+		trigger = {
+			has_reform = government_reform:ambrosian_republic_reform
+		}
+	}
+	flag_definition = {
+		coa = MLO_revolutionary_republic
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:TIR = { # Tyrol (vanilla list + quartered Görz variant)
+	flag_definition = {
+		coa = TIR
+		priority = 1
+	}
+	flag_definition = {
+		coa = TIR_crown
+		priority = 2
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_emperor
+		priority = 0 # Commented out for now (update to DH if restored)
+		trigger = {
+			coa_def_hre_emperor_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = TIR_habsburg
+		priority = 12
+		trigger = {
+			scope:overlord ?= { tag = HAB }
+		}
+	}
+	flag_definition = {
+		coa = TIR_gorz
+		priority = 10
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					owns = location:gorizia
+					any_subject = { owns = location:gorizia }
+				}
+				OR = {
+					NOT = { country_exists = c:GOR }
+					any_subject = { this = c:GOR }
+				}
+			}
+		}
+	}
+	flag_definition = {
+		coa = TIR_bicolor
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = TIR_bicolor_escutcheon
+		priority = 101
+		trigger = {
+			coa_def_republic_trigger = yes
+			coa_def_discovery_age_3_trigger = yes # or higher rank
+		}
+	}
+	flag_definition = {
+		coa = TIR_tricolor
+		priority = 200
+		trigger = {
+			coa_def_revolutionary_republic_trigger = yes
+		}
 	}
 }

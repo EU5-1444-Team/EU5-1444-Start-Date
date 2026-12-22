@@ -219,3 +219,1463 @@ YM3 = {
 		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }				
 	}		
 }
+# --- 1444 Japanese clan flags (added for all tags in 1444_japan.txt that lacked a COA) ---
+# Branch tags reuse the parent clan mon; fields use each tag's setup color.
+# New kamon DDS files in gfx/coat_of_arms/colored_emblems/ were converted from kamon
+# images downloaded from Wikipedia (EN/JA clan articles) and the kamon-crests
+# repository (MIT, github.com/johnmorrisdotca/kamon-crests). Where no recorded
+# clan crest could be found, a generic vanilla mon texture is used (see comments).
+
+KT2 = { # Kitabatake branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 219 177 118 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_sasa_rindo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+
+NIK = { # Nikaho — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 224 187 0 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_ichimonji_mitsuhoshi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SGO = { # Sagoshi — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 135 0 0 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mokkou.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+ODE = { # Onodera — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 128 128 128 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hanabishi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+OSA = { # Osaki — Ashikaga mon (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 86 111 255 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_ashikaga.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+RSU = { # Rusu — paulownia/Goshichi-no-kiri (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 161 127 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_rusu.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+NIH = { # Nihonmatsu — Ashikaga mon (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 198 165 0 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_ashikaga.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SNO = { # Sano — mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 191 216 153 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HJO = { # Honjo — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 205 0 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe_bishi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NAK = { # Nakajo — ichimonji (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 106 0 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_nakajo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+JNB = { # Jinbo clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 0 82 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_jinbo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+TKA = { # Takanashi — ishida-tatami somenuki (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 78 33 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_takanashi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+SAT = { # Satomi — futatsu-hikiryo (Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 72 0 255 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_satomi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+YMO = { # Yamamoto — tsuru-gashiwa (kamon-crests surname record)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 250 201 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_yamamoto_gashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+ASI = { # Asahina — hidari mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 132 0 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_hidari_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KUW = { # Kuwayama — kikyo (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 147 205 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_kuwayama_kikyo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+OCH = { # Ochi — fujiwara/fuji generic (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 165 102 168 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_fujiwara.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+TSU = { # Tsutsui clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 74 0 0 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_tsutsui.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KKI = { # Kuki — shichiyoumon (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 124 137 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_kuki_shichiyo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+EDA = { # Eda — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 114 168 107 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_arima_mokkou.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AKA = { # Akai clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 198 215 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_akai.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AMO = { # Amago clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 218 186 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_amago.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KOO = { # Kono — katabami (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 49 60 119 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_kono_katabami.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+SAI = { # Saionji — mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 215 191 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+MSU = { # Matsuura — mitsu-boshi (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 0 0 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_matsuura_mitsuboshi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+UKU = { # Uku — futatsu-hikiryo (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 226 255 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_uku_futatsuhiki.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+KMC = { # Kamachi — mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 139 104 255 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+ANA = { # Anan — mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 224 227 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NES = { # Neshin — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 255 244 183 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_futatsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+TNE = { # Tanegashima — mitsu-uroko (Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 85 87 153 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_tanegashima.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+UE4 = { # Uesugi (Fukaya) branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 202 205 217 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_uesugi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NB1 = { # Nanbu branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 22 76 126 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_nanbu.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NB2 = { # Nanbu branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 45 117 183 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_nanbu.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NB3 = { # Nanbu branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 55 127 173 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_nanbu.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HS1 = { # Hosokawa branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 20 70 39 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hosokawa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HS2 = { # Hosokawa branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 23 86 46 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hosokawa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HS3 = { # Hosokawa branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 63 140 91 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hosokawa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HS4 = { # Hosokawa branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 118 187 144 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_hosokawa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HT1 = { # Hatakeyama branch — clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 129 150 61 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hatakeyama.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HT2 = { # Hatakeyama branch — clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 71 89 13 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hatakeyama.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HT3 = { # Hatakeyama branch — clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 62 131 43 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hatakeyama.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AMK = { # Amakusa — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 208 217 100 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mokkou.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NWA = { # Nawa clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 33 55 209 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_nawa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KOG = { # Kanokogi — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 166 138 168 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_suhama.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SHD = { # Shodai — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 60 180 201 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsuhoshi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+MOC = { # Monchusho — generic mon (identity/crest not recorded)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 144 224 221 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_hitotsunami_tomoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SGA = { # Shiga — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 224 220 112 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_ichimonji.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+TTU = { # Totsugi — gyoyo-botan peony (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 163 160 93 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_totsugi_botan.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+TAW = { # Tawara — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 87 212 72 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_karahana.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NIR = { # Niiro — maru ni jumonji (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 55 148 101 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_niiro_jumonji.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+HOG = { # Hongo — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 39 104 125 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_gennji.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KAA = { # Kitahara — shiriawase mitsu-karigane (JA Wikipedia motif / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 157 163 111 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_kitahara_karigane.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+NEJ = { # Nejime — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 196 71 126 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_futatsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+USU = { # Usa Jingu — tomoe (shrine crest type)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 201 77 187 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+UT1 = { # Utsunomiya branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 224 141 217 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_hidari_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+UT2 = { # Utsunomiya branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 56 55 189 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hidari_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+TCB = { # Tachibana clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 173 54 106 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_tachibana.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+OMR = { # Omura — arima-mokko style mon (Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 44 43 161 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_omura.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+MOT = { # Motoyama — hioogi fan (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 156 130 45 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_motoyama_ogi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+UED = { # Ueda — bizen-cho (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 110 85 35 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_ueda_bizencho.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+AZA = { # Akazawa — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 230 226 83 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_kenkatabami.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HIO = { # Hironaka — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 145 191 46 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_onisuhama.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AZI = { # Azai — mitsumori-kikko ni hanabishi (Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 196 26 67 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_azai.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+SUZ = { # Suzuki — sagari-fuji (kamon-crests surname record)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 230 226 83 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_sagari_fuji.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+ANO = { # Amano — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 142 60 199 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+MII = { # Miki — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 214 78 58 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hanabishi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+IBI = { # Ibi — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 36 141 171 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_ishidatami.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SIO = { # Saito — nadeshiko (Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 217 142 41 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_saito.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+AAN = { # Asano clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 28 77 29 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_asano.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KIS = { # Kiso — sasa-rindo (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 147 117 161 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_sasa_rindo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+
+CKU = { # Chiku — musubi knot (JA Wikipedia meyui, approximated via kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 104 125 125 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_chiku_musubi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+NSN = { # Nishina — wari-bishi (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 204 211 219 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_nishina_waribishi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+OG1 = { # Ogasawara branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 162 105 209 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_ogasawara.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+OG2 = { # Ogasawara branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 203 151 219 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_ogasawara.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+OG3 = { # Ogasawara branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 222 222 164 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_ogasawara.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+FUJ = { # Fuji — sagari-fuji (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 237 217 197 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_sagari_fuji.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+KMO = { # Kamakura Kubo — Ashikaga clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 219 50 52 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_ashikaga.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+MUK = { # Murakami clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 61 150 217 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_murakami.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+MTI = { # Maki-Toki — Toki clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 229 170 225 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_toki.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+MIA = { # Mita — mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 213 222 131 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+OAT = { # Ota — kikyo (Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 181 94 150 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_ota_kikyo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+YU1 = { # Yuki branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 160 194 118 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_yuki.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+YU2 = { # Yuki branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 214 168 126 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_yuki.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SO1 = { # Shimosa Soma — same mon as SOM
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 191 116 59 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hosokawa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KAH = { # Kashima — generic mon (no recorded crest found); overrides vanilla KAH
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 219 198 182 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_futatsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+EDO = { # Edo — mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 213 217 152 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HOD = { # Hitachi Oda — Oda clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 201 52 104 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_oda.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HGA = { # Haga — mitsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 138 217 115 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NA1 = { # Nagao branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 240 231 91 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_nagao.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NA2 = { # Nagao branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 237 228 83 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_nagao.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NA3 = { # Nagao branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 247 238 74 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_nagao.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NA4 = { # Nagao branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 247 240 104 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_nagao.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NUM = { # Numata — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 217 59 43 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsuhoshi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SI1 = { # Kozuke Saito — Saito clan mon (nadeshiko)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 224 156 67 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_saito.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+KWD = { # Kawarada — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 112 76 44 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_karahana.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NAR = { # Naraha — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 232 74 219 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsu_domoe_bishi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+TED = { # Tendo — Ashikaga mon (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 179 170 154 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_ashikaga.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AAS = { # Asari — gohon-bone ougi (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 115 188 222 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_gohonboneougi.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AK1 = { # Ando branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 232 104 151 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_akita.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AK2 = { # Ando branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 237 135 173 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_akita.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+AK3 = { # Ando branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 241 115 183 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_akita.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HS5 = { # Hosokawa branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 142 68 173 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_hosokawa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+HNW = { # Hanawa — hana-wachigai generic; overrides vanilla HNW
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 137 137 221 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_hana_wachigai.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KTA = { # Kita — generic mon (no recorded crest found)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 81 81 31 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_kitakabe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+NI1 = { # Narita branch — Narita mon, go-san-kiri (kamon-crests repo)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 28 20 61 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_gosan_kiri.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+NI2 = { # Narita branch — Narita mon, go-san-kiri (kamon-crests repo)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 38 30 71 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_gosan_kiri.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+KT1 = { # Kitabatake branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 16 41 202 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_sasa_rindo.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+
+SB1 = { # Shiba branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 51 93 160 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_shiba.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+SB2 = { # Shiba branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 61 83 165 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_shiba.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KS1 = { # Kasai branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 55 45 100 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsukashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KS2 = { # Kasai branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 28 20 61 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsukashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KS3 = { # Kasai branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 75 85 130 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsukashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KS4 = { # Kasai branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 40 65 110 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsukashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KS5 = { # Kasai branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 90 50 115 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsukashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KS6 = { # Kasai branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 25 45 80 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsukashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+KS7 = { # Kasai branch — parent clan mon
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 60 40 85 }
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_mon_mitsukashiwa.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+# --- remaining 1444 Japanese tags ---
+
+OMO = { # Omori — futatsu-domoe (JA Wikipedia)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 122 195 255 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_futatsu_domoe.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+ICH = { # Ichijo — inverted sagari-fuji (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 232 255 235 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_sagari_fuji.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+SUG = { # Suganuma — generic mon (JA crest file could not be downloaded)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 217 119 87 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_sakuma.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
+
+FJI = { # Fujita — tsuta ivy (kamon-crests surname record)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 110 148 181 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_fujita_tsuta.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+IWM = { # Iwamatsu — go-san-kiri (JA Wikipedia / kamon-crests)
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 199 208 212 }
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_mon_gosan_kiri.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+}

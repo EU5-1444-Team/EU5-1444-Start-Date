@@ -2842,6 +2842,46 @@ SCA_wittelsbach = { # Christopher III Norway
 		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
     }
 }
+SFC_bishopric = { # Strasbourg bishopric: white bend on a red field
+    pattern = "pattern_solid.dds"
+    color1 = "red"
+
+    colored_emblem = {
+        texture = "ce_bend.dds"
+        color1 = "white"
+        color2 = "white"
+    }
+}
+ELS = { # Alsace - gules, a bend argent cotised fleury (own def; vanilla ALS stays as is)
+    pattern = "pattern_solid.dds"
+    color1 = "red"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_bend_cotised_fleury.dds"
+        color1 = "white"
+        color2 = "white"
+    }
+}
+TTL = { # Three Leagues: top quarters split, ibex across the full bottom
+    pattern = "pattern_quarterly_flag.dds"
+    color1 = "white"
+    color2 = "blue"
+    color3 = "white"
+    color4 = "white"
+    sub = {
+        parent = "sub_ttl_black_white" # top-left: left black, right white
+		instance = { scale = { 0.49 0.49 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_ttl_blue_gold" # top-right: nested blue/yellow squares
+		instance = { scale = { 0.49 0.49 } offset = { 0.51 0.0 } }
+    }
+    sub = {
+        parent = "BCH" # bottom: ibex stretched across the full width
+		instance = { scale = { 1.0 0.49 } offset = { 0.0 0.51 } }
+    }
+}
 SCA_denmark = { # Denmark Scandi
 	pattern = "pattern_quarterly_flag.dds"
 	color1 = "red"
@@ -3332,4 +3372,863 @@ NUL = { #Amondaschi
         color3 = "white"
 		instance = { position = { 0.38 0.73 }  scale = { -0.35 0.4 } }
     }
+}
+ING = { # Ingolstadt - city arms: azure panther, red-armed, on argent
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "blue"
+	color3 = "red"
+
+	colored_emblem = {
+		texture = "ce_panther_vomiting_flames_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+GNV = { # Geneva 1440 - per pale Or, demi-eagle sable, red-armed | Gules, key Or palewise
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "yellow"
+	color2 = "red"
+	color3 = "black"
+
+	colored_emblem = {
+		texture = "ce_eagle_wide_per_pale_half.dds"
+		color1 = color3
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+		mask = { 1 }
+	}
+	colored_emblem = {
+		texture = "ce_key_in_pale_short.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.70 0.5 } scale = { -0.5 -1.0 } }
+	}
+}
+KUL = { # Bayreuth (Brandenburg-Kulmbach) - quarterly Zollern checky / Nuremberg lion, crossed horns (EU4 Bayreuth flag)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color3 = "black"
+
+	sub = {
+		parent = "sub_bayreuth_checky" # Q1/Q4 Zollern checky
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_lion" # Q2/Q3 Nuremberg lion
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	colored_emblem = { # black horn NW-SE
+		texture = "ce_bayreuth_horn.dds"
+		color1 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = { # white horn NE-SW, black outline
+		texture = "ce_bayreuth_horn.dds"
+		color1 = color3
+		instance = { position = { 0.5 0.5 } scale = { -1.06 1.06 } }
+	}
+	colored_emblem = { # white horn NE-SW
+		texture = "ce_bayreuth_horn.dds"
+		color1 = color1
+		instance = { position = { 0.5 0.5 } scale = { -1.0 1.0 } }
+	}
+}
+
+MFA_paleologos = { # Montferrat under the Palaiologos marquises — quarterly Montferrat & Byzantine Palaiologos (tetragram cross)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "yellow"
+
+	sub = {
+		parent = "MFA" # Q1 Q4 Montferrat
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BYZ" # Q2 Q3 Palaiologos (Byzantine tetragrammatic cross)
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+		color1 = "grey"
+		color2 = "grey"
+	}
+}
+
+BOH_hungary_jagiellon = { # Arms of Vladislaus II of Bohemia and Hungary
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+
+	sub = {
+		parent = "sub_barry_08"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BOH"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = { parent = "sub_div_quarterly_mid" }
+	sub = {
+		parent = "sub_frame_shield"
+		instance = { scale = { 0.5 0.5 } offset = { 0.25 0.25 } }
+		color1 = "red"
+		color2 = "black"
+	}
+	colored_emblem = {
+		texture = "ce_eagle_crowned_wide.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.49 } scale = { 0.34 0.34 } }
+	}
+}
+
+THU_wettin = { # Thuringia and Meissen quartered
+	# https://wappenwiki.org/index.php/House_of_Wettin
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+
+	sub = {
+		parent = "THU"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "MEI"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
+BOH_luxembourg = { # Bohemia and Luxembourg quartered
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+
+	sub = {
+		parent = "BOH"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "LUX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
+GEL_julich = { # Guelders and Jülich impaled, with the lions facing each other
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+	color3 = "red_light"
+	color4 = "black"
+	color5 = "red_secondary"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.75 0.5 } scale = { 0.5 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_lion_rampant_queue_forchee_crowned_shield.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color2
+		instance = { position = { 0.25 0.5 } scale = { -0.73 0.94 } }
+	}
+	colored_emblem = {
+		texture = "ce_lion_rampant_shield.dds"
+		color1 = color4
+		color2 = color5
+		color3 = color4
+		instance = { position = { 0.75 0.5 } scale = { 0.73 0.94 } }
+	}
+}
+
+KLE_mark = { # Cleves and the County of Mark quartered
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+
+	sub = {
+		parent = "KLE"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "GMK"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
+LAU_askanier = { # Ascanian arms of Saxe-Lauenburg with the electoral swords
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "SAX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+	}
+	sub = {
+		parent = "sub_lau_electoral_swords"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+	}
+	sub = {
+		parent = "sub_TCK"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_lau_palatine_eagle"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+}
+
+sub_lau_electoral_swords = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "white"
+	color3 = "red"
+
+	colored_emblem = {
+		texture = "ce_per_fess.dds"
+		color1 = color1
+		color2 = color2
+	}
+	colored_emblem = {
+		texture = "ce_swords_crossed.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color3
+	}
+}
+
+sub_lau_palatine_eagle = {
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_eagle_crowned_wide.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color2
+	}
+}
+
+LUX_nassau = { # Nassau and Luxembourg quartered
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "NSA"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "LUX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
+LUX_brandenburg = { # Luxembourg with Brandenburg as its vassal
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "LUX"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BRA"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
+LUX_moravia = { # Luxembourg with Moravia — quarterly Luxembourg & Moravia (like BRB_limburg)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "blue_light"
+	color3 = "red_secondary"
+
+	sub = {
+		parent = "LUX" # Q1 Q4 Luxembourg
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "MVA" # Q2 Q3 Moravia
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+		color1 = "grey"
+		color2 = "grey"
+	}
+}
+
+RUG = { # Rügen — Or, a lion rampant sable crowned gules, on a base azure/gules masoned (Rugia arms; full-size lion on yellow, brick base overlaid on its lower half)
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "black"
+	color3 = "red_secondary"
+	color4 = rgb { 135 26 22 }
+	color5 = rgb { 5 90 134 }
+
+	colored_emblem = { # black lion, red crown/claws — entire flag
+		texture = "ce_lion_crowned_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = { # blue base rectangle (bottom half, over the lion)
+		texture = "ce_solid.dds"
+		color1 = color5
+		color2 = color5
+		instance = { position = { 0.5 0.786 } scale = { 1.0 0.428 } }
+	}
+	colored_emblem = { # black divider line at top of base
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.566 } scale = { 1.0 0.012 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.500 0.637 } scale = { 0.342 0.147 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.304 0.780 } scale = { 0.393 0.146 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.696 0.780 } scale = { 0.394 0.146 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.161 0.928 } scale = { 0.338 0.159 } }
+	}
+	colored_emblem = { # red brick outline
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.839 0.928 } scale = { 0.338 0.159 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.500 0.637 } scale = { 0.326 0.131 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.304 0.780 } scale = { 0.377 0.130 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.696 0.780 } scale = { 0.378 0.130 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.161 0.928 } scale = { 0.322 0.143 } }
+	}
+	colored_emblem = { # red brick
+		texture = "ce_solid.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.839 0.928 } scale = { 0.322 0.143 } }
+	}
+}
+
+BRA_wittelsbach = { # Brandenburg under the Wittelsbachs — quarterly Wittelsbach lozengy (Q1/Q4) & Brandenburg eagle (Q2/Q3), LBV-style construction
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "white"
+	color4 = "blue"
+	color5 = "yellow_mid"
+
+	colored_emblem = {
+		texture = "ce_eagle_wide.dds"
+		color1 = color1
+		color2 = color5
+		color3 = color3
+		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle_bones_trefly.dds"
+		color1 = color5
+		color2 = color5
+		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_lozengy_bend.dds"
+		color1 = color4
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
+}
+
+BRA_hohenzollern = { # Brandenburg under the Hohenzollerns - Q1 Brandenburg eagle, Q2/Q3 Nuremberg lion, Q4 Zollern checky (Hohenzollern-Brandenburg arms)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "BRA" # Q1 Brandenburg eagle
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_lion" # Q2/Q3 Nuremberg lion
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_checky" # Q4 Zollern checky
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+}
+
+KUL_brandenburg = { # Brandenburg-Kulmbach/Bayreuth under the Hohenzollerns - Q1 Nuremberg lion, Q2 Pomeranian griffin, Q3 Brandenburg eagle, Q4 Zollern checky
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "sub_bayreuth_lion" # Q1 Nuremberg lion
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+	}
+	sub = {
+		parent = "POM" # Q2 Pomeranian griffin
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+	}
+	sub = {
+		parent = "BRA" # Q3 Brandenburg eagle
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_bayreuth_checky" # Q4 Zollern checky
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+}
+
+HAI_wittelsbach = { # Hainaut under the Wittelsbachs: Bavarian lozenges with the quartered Avesnes-Hainaut arms
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "white"
+	color2 = "yellow"
+	color3 = "white"
+	color4 = "blue"
+
+	colored_emblem = {
+		texture = "ce_lozengy_bend.dds"
+		color1 = color4
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "HAI"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+}
+
+HOL_wittelsbach = { # Holland under the Wittelsbachs — quarterly Wittelsbach lozengy (Q1/Q4) & Holland red lion on gold (Q2/Q3), LBV-style construction
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "yellow"
+	color3 = "white"
+	color4 = "blue"
+	color5 = "blue_secondary"
+
+	colored_emblem = {
+		texture = "ce_lion_wide.dds"
+		color1 = color1
+		color2 = color5
+		color3 = color3
+		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_lozengy_bend.dds"
+		color1 = color4
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
+}
+
+PAL_wittelsbach = { # Palatinate under the Wittelsbachs — LBV construction (quarterly Wittelsbach lozengy Q1/Q4 & gold lion on black Q2/Q3) plus the Arch-Steward's Imperial Orb on a red escutcheon in the centre (centre shield sized like the HRE emperor variants, e.g. FCB_emperor)
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "yellow"
+	color2 = "black"
+	color3 = "white"
+	color4 = "blue"
+	color5 = "red_light"
+
+	colored_emblem = {
+		texture = "ce_lion_crowned_wide.dds"
+		color1 = color1
+		color2 = color5
+		color3 = color5
+		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_lozengy_bend.dds"
+		color1 = color4
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = { # centre escutcheon outline: pure black (slightly larger shield behind the red one; rgb 0 0 0 so it reads against the black quarters too)
+		texture = "ce_shield.dds"
+		color1 = rgb { 0 0 0 }
+		color2 = rgb { 0 0 0 }
+		instance = { position = { 0.5 0.512 } scale = { 0.514 0.495 } }
+	}
+	colored_emblem = { # centre escutcheon field: red (same size as the heart shield on the HRE emperor variants, e.g. FCB_emperor: 82x100px on 384x256 -> quad 0.494x0.476 for this texture's padding)
+		texture = "ce_shield.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.5 0.512 } scale = { 0.494 0.476 } }
+	}
+	colored_emblem = { # Arch-Steward's Imperial Orb (globus cruciger), monochrome gold
+		texture = "ce_globus_cruciger.dds"
+		color1 = "yellow"
+		color2 = "yellow_dark"
+		instance = { position = { 0.5 0.514 } scale = { 0.319 0.406 } }
+	}
+}
+
+FRI_monarchy = { # Friesland under monarchy — two gold lions passant guardant on blue with silver roundels (unique arms per Friesland_Ancient.svg; lion scaling copied from Normandy NRM, roundels in alternating grid clear of the lions)
+	pattern = "pattern_solid.dds"
+	color1 = blue
+
+	colored_emblem = { # silver roundels in alternating grid (behind the lions)
+		texture = "ce_circle.dds"
+		color1 = white
+		instance = { position = { 0.062 0.0417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.188 0.0417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.438 0.0417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.812 0.0417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.938 0.0417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.250 0.1250 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.875 0.1250 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.062 0.2083 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.938 0.2083 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.125 0.2917 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.750 0.4583 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.062 0.5417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.812 0.5417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.938 0.5417 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.062 0.7083 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.938 0.7083 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.125 0.9583 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.375 0.9583 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.625 0.9583 } scale = { 0.080 0.081 } }
+		instance = { position = { 0.750 0.9583 } scale = { 0.080 0.081 } }
+	}
+	colored_emblem = { # two gold lions passant guardant (Normandy scaling; slot2 = tongue/claws red)
+		texture = "ce_lion_passant_guardant_long_wide.dds"
+		color1 = yellow
+		color2 = red
+		color3 = yellow
+		instance = { position = { 0.5 0.275 } scale = { 1.0 1.0 } }
+		instance = { position = { 0.5 0.725 } scale = { 1.0 1.0 } }
+	}
+}
+
+ANH_ascanian = { # Anhalt with the green Saxon crancelin
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "yellow"
+	color4 = "black"
+	color5 = "green"
+
+	colored_emblem = {
+		texture = "ce_eagle_wide_per_pale_half.dds"
+		color1 = color2
+		color2 = "yellow_mid"
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+		mask = { 1 }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color3
+		color2 = color3
+		mask = { 2 }
+	}
+	colored_emblem = {
+		texture = "ce_barry_10.dds"
+		color1 = color4
+		color2 = color3
+		mask = { 2 }
+	}
+	colored_emblem = {
+		texture = "ce_bend_crancelin_saxony.dds"
+		color1 = color5
+		color2 = color5
+		instance = { position = { 0.75 0.5 } scale = { 0.5 1.0 } }
+		mask = { 2 }
+	}
+}
+
+# Jülich-Berg with Ravensberg in the centre, after the supplied Julich_Berg.svg.
+REPLACE:BRG_Julich = {
+	pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
+	color1 = "yellow"
+	color2 = "white"
+	color3 = "black"
+
+	sub = {
+		parent = "JUL" # Jülich in quarters I and IV
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BRG" # Berg in quarters II and III
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "black"
+		color2 = "black"
+		mask = { 3 }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "white"
+		color2 = "white"
+		mask = { 2 }
+	}
+	colored_emblem = {
+		texture = "ce_chevrons_03.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.5 0.505 } scale = { 0.22 0.38 } }
+		mask = { 2 }
+	}
+}
+
+REPLACE:BRG = { # Berg
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue_light"
+	color4 = "blue_light"
+
+	colored_emblem = {
+		texture = "ce_lion_queue_forchee_crowned_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+
+REPLACE:LIM = { # Limbourg
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue_light"
+
+	colored_emblem = {
+		texture = "ce_lion_queue_forchee_crowned_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+
+sub_bordure_red = { # Plain red bordure around a unit square (thickness 11%)
+	# no pattern: only the four bars are drawn
+	color1 = "red_secondary"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.5 0.055 } scale = { 1.0 0.11 } }
+		instance = { position = { 0.5 0.945 } scale = { 1.0 0.11 } }
+		instance = { position = { 0.055 0.5 } scale = { 0.11 1.0 } }
+		instance = { position = { 0.945 0.5 } scale = { 0.11 1.0 } }
+	}
+}
+
+sub_valois_anjou_ancient = { # France ancient (semy of fleurs-de-lis) within a red bordure
+	sub = { parent = "VLS" }
+	sub = { parent = "sub_bordure_red" }
+}
+
+sub_valois_anjou_modern = { # France modern (three fleurs-de-lis) within a red bordure
+	sub = { parent = "VLS_three_fleurs" }
+	sub = { parent = "sub_bordure_red" }
+}
+
+# Bar under René of Anjou (after Rene_Anjou_1420.svg): Valois-Anjou in 1 and 4,
+# Bar in 2 and 3, Lorraine on an escutcheon over the centre.
+BAR_valois_anjou = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "sub_valois_anjou_ancient"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BAR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		color2 = "black"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_fess.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_lorraine_rene.dds"
+		color1 = "red_secondary"
+		color2 = "white"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+}
+
+BAR_valois_anjou_three_fleurs = { # Same with the modern three-fleur France
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "sub_valois_anjou_modern"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "BAR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		color2 = "black"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_fess.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_lorraine_rene.dds"
+		color1 = "red_secondary"
+		color2 = "white"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+}
+
+MLO_habsburg = { # Milan duchy arms with the Habsburg escutcheon in the centre
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "MLO_duchy"
+	}
+	sub = {
+		parent = "sub_habsburg_shield"
+	}
+}
+
+TIR_habsburg = { # Tyrol under the Habsburgs: Habsburg in 1 and 4, Tyrol in 2 and 3
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "HAB"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "TIR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		color2 = "black"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+}
+
+TIR_gorz = { # Tyrol quartered with Görz
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	sub = {
+		parent = "TIR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+	}
+	sub = {
+		parent = "GOR"
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+	}
+	sub = {
+		parent = "sub_quartered_bold"
+		color2 = "black"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
 }

@@ -1632,7 +1632,69 @@ FRI_f = { #Frisia
 	form_effect = {
 	}
 }
+
+TTL_f = { # Three Leagues
+	level = 1
+	required_locations_fraction = 0.7
+	rule = historical
+	capital_required = no
+	potential_requires_own = no
+
+	potential = {
+		OR = {
+			culture = culture:romansh
+			culture = culture:high_alemannic
+		}
+	}
+
+	allow = {
+		owns = location:chur
+	}
+
+	name = TTL
+	flag = TTL
+	adjective = TTL_ADJ
+	tag = TTL
+	color = map_TTL
+
+	locations = {
+		chur zuoz tarasp
+		disentis davos ilanz mesocco
+	}
+	form_effect = {
+	}
+}
  
+ELS_f = { # Alsace / Elsass
+	level = 1
+	required_locations_fraction = 0.7
+	rule = historical
+
+	potential = {
+		OR = {
+			culture = culture:rhine_alemannic
+			culture = culture:high_alemannic
+			tag = SFC # Strasbourg Free City
+		}
+	}
+
+	allow = {
+		owns = location:strasbourg
+	}
+
+	name = ELS
+	flag = ELS
+	adjective = ELS_ADJ
+	tag = ELS
+	color = map_ELS
+
+	areas = {
+		alsace_area
+	}
+	form_effect = {
+	}
+}
+
 POR_f = { #Portugal
 	level = 2
 	required_locations_fraction = 0.8

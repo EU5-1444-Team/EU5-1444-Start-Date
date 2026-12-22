@@ -1,0 +1,266 @@
+# Malta: the white and red field, without the later George Cross.
+# https://www.gov.mt/en/About%20Malta/Pages/Flags-Symbols-and-their-use.aspx
+MTX = {
+    pattern = "pattern_solid.dds"
+    color1 = "white"
+    color2 = "red"
+
+    colored_emblem = {
+        texture = "ce_per_pale.dds"
+        color1 = color1
+        color2 = color2
+    }
+}
+
+# Belgium: Brabant's gold lion with the Saxon arms on a central escutcheon.
+BEL_brabant = {
+    pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
+    color1 = "black"
+    color2 = "black"
+    color3 = "black"
+
+    colored_emblem = {
+        texture = "ce_lion_wide.dds"
+        color1 = "yellow"
+        color2 = "red_light"
+        color3 = "black"
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        mask = { 3 }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "black"
+        color2 = "black"
+        mask = { 2 }
+    }
+    colored_emblem = {
+        texture = "ce_barry_10.dds"
+        color1 = "black"
+        color2 = "yellow"
+        instance = { position = { 0.5 0.505 } scale = { 0.215 0.375 } }
+        mask = { 2 }
+    }
+    colored_emblem = {
+        texture = "ce_bend_crancelin_saxony.dds"
+        color1 = "green"
+        color2 = "green"
+        instance = { position = { 0.5 0.5 } scale = { 0.22 0.37 } }
+        mask = { 2 }
+    }
+}
+
+BEL_revolutionary_tricolor = {
+    sub = {
+        parent = "BEL"
+        instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+    }
+}
+
+# Early Württemberg kingdom banner: Württemberg and Swabia side by side.
+REPLACE:WUR_kingdom_early = {
+    pattern = "pattern_solid.dds"
+    color1 = "yellow"
+
+    sub = {
+        parent = "WUR"
+        instance = { scale = { 0.5 1.0 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "SWA"
+        instance = { scale = { 0.5 1.0 } offset = { 0.5 0.0 } }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "black"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.012 1.0 } }
+    }
+}
+
+# Nassau: the four quarters and heart shield from Nassau_Duchy.svg.
+NSA_ducal_arms = {
+    pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
+    color1 = "black"
+    color2 = "black"
+    color3 = "black"
+
+    sub = {
+        parent = "TRI_cross"
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "PAL"
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "SYN"
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "KOL_cross"
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "black"
+        color2 = "black"
+        mask = { 3 }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "blue"
+        color2 = "blue"
+        mask = { 2 }
+    }
+    colored_emblem = {
+        texture = "ce_billety.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { position = { 0.5 0.505 } scale = { 0.23 0.39 } }
+        mask = { 2 }
+    }
+    colored_emblem = {
+        texture = "ce_lion_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "red_secondary"
+        color3 = "yellow"
+        instance = { position = { 0.5 0.505 } scale = { 0.25 0.33 } }
+        mask = { 2 }
+    }
+}
+
+# Würzburg prince-bishopric: Franconian Rake quartered with the Rennfähnlein.
+REPLACE:WBG = {
+    pattern = "pattern_solid.dds"
+    color1 = "red"
+
+    sub = {
+        parent = "FKN"
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_wbg_rennfaehnlein"
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+        instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+}
+
+sub_wbg_rennfaehnlein = {
+    pattern = "pattern_solid.dds"
+    color1 = "blue"
+
+    colored_emblem = {
+        texture = "ce_rennfaehnlein_wurzburg.dds"
+        color1 = "yellow"
+        color2 = "red"
+        color3 = "white"
+        # The texture's artwork sits up-left of its canvas centre (content
+        # bbox x 36-373, y 39-469 of 512); offset it so the banner is centred.
+        instance = { position = { 0.6 0.504 } scale = { 1.0 1.0 } }
+    }
+}
+
+# Mecklenburg-Stargard: red field with the arm and ring from Layer_2 of
+# Historical European Tags' MST_Mecklenburg-Stargard.svg.
+SAD = {
+    pattern = "pattern_solid.dds"
+    color1 = "red"
+
+    textured_emblem = {
+        texture = "te_stargard_arm.dds"
+        instance = { position = { 0.5 0.5 } scale = { 0.73 0.75 } }
+    }
+}
+
+# Coburg: later Saxe-Coburg and Gotha arms adapted as a banner.
+CBR = {
+    pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
+    color1 = "yellow"
+    color2 = "yellow"
+    color3 = "black"
+
+    colored_emblem = {
+        texture = "ce_quarterly_tricolor.dds"
+        color1 = "yellow"
+        color2 = "blue"
+        color3 = "black"
+    }
+
+    # Thuringia uses red for the upper stripe and silver for the next.
+    colored_emblem = {
+        texture = "ce_solid.dds" # Eye backing, as in THU
+        color1 = "white"
+        color2 = "white"
+        instance = { position = { 0.257 0.098 } scale = { 0.025 0.025 } }
+    }
+    colored_emblem = {
+        texture = "ce_lion_barruly_crowned_wide.dds"
+        color1 = "red_mid"
+        color2 = "white"
+        color3 = "yellow"
+        instance = { position = { 0.25 0.25 } scale = { -0.49 0.49 } }
+    }
+
+    # Flanders (quarter II) and Brabant (quarter IV).
+    colored_emblem = {
+        texture = "ce_lion_wide.dds"
+        color1 = "black"
+        color2 = "red_secondary"
+        color3 = "white"
+        instance = { position = { 0.75 0.25 } scale = { 0.49 0.49 } }
+    }
+    colored_emblem = {
+        texture = "ce_lion_wide.dds"
+        color1 = "yellow"
+        color2 = "red_light"
+        color3 = "black"
+        instance = { position = { 0.75 0.75 } scale = { 0.49 0.49 } }
+    }
+
+    # Henneberg's rooster on a green mount (quarter III).
+    colored_emblem = {
+        texture = "ce_mount_03_in_base.dds"
+        color1 = "green_secondary"
+        color2 = "green_secondary"
+        instance = { position = { 0.25 0.79 } scale = { 0.5 0.42 } }
+    }
+    colored_emblem = {
+        texture = "ce_cock.dds"
+        color1 = "black"
+        color2 = "red"
+        color3 = "white"
+        instance = { position = { 0.25 0.75 } scale = { -0.47 0.47 } }
+    }
+
+    # The pattern masks clip the barred field and crancelin to the Wettin shield.
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "black"
+        color2 = "black"
+        mask = { 3 }
+    }
+    colored_emblem = {
+        texture = "ce_barry_10.dds"
+        color1 = "black"
+        color2 = "yellow"
+        instance = { position = { 0.5 0.505 } scale = { 0.215 0.375 } }
+        mask = { 2 }
+    }
+    colored_emblem = {
+        texture = "ce_bend_crancelin_saxony.dds"
+        color1 = "green"
+        color2 = "green"
+        instance = { position = { 0.5 0.5 } scale = { 0.22 0.37 } }
+        mask = { 2 }
+    }
+    textured_emblem = {
+        texture = "te_crown_royal.dds"
+        instance = { position = { 0.5 0.276 } scale = { 0.34 0.27 } }
+    }
+}

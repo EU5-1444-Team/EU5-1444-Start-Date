@@ -127,7 +127,6 @@
 		trigger = {
 			government_type = government_type:steppe_horde
 			culture = culture:nogai
-			NOT = { tag = NOG }
 			OR = {
 				country_rank_is_kingdom = yes
 				country_rank_is_empire = yes
@@ -631,7 +630,7 @@
 		trigger = {
 			tag = MOR
 			ruler_or_heir_if_regent.dynasty ?= {
-				dynasty:saadiid_dynasty ?= this
+				dynasty:saadi_dynasty ?= this
 			}
 			country_rank_is_empire = yes
 			religion.group = religion_group:muslim
@@ -1310,7 +1309,7 @@
 		trigger = {
 			tag = MOR
 			ruler_or_heir_if_regent.dynasty ?= {
-				dynasty:marinid_dynasty ?= this
+				dynasty:wattasid_dynasty ?= this
 			}
 			country_rank_is_kingdom = yes
 			religion.group = religion_group:muslim
@@ -2011,7 +2010,7 @@
 		trigger = {
 			tag = MOR
 			ruler_or_heir_if_regent.dynasty ?= {
-				dynasty:saadisid_dynasty ?= this
+				dynasty:saadi_dynasty ?= this
 			}
 			country_rank_is_duchy = yes
 			religion.group = religion_group:muslim
