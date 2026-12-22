@@ -1669,6 +1669,56 @@ ELS_f = { # Alsace / Elsass
 	}
 }
 
+GHJ_f = { # Later Hojo (Odawara Hojo)
+	level = 1
+	required_locations_fraction = 0.7
+	rule = historical
+
+	potential = {
+		NOT = { tag = JAP }
+	}
+
+	allow = {
+	}
+
+	name = GHJ
+	flag = GHJ
+	adjective = GHJ_ADJ
+	tag = GHJ
+	color = map_GHJ
+
+	provinces = {
+		sagami_province izu_province musashi_province
+	}
+	form_effect = {
+	}
+}
+
+KGM_f = { # Maeda (Kaga Domain)
+	level = 1
+	required_locations_fraction = 0.7
+	rule = historical
+
+	potential = {
+		NOT = { tag = JAP }
+	}
+
+	allow = {
+	}
+
+	name = KGM
+	flag = KGM
+	adjective = KGM_ADJ
+	tag = KGM
+	color = map_KGM
+
+	provinces = {
+		kaga_province ecchuu_province
+	}
+	form_effect = {
+	}
+}
+
 POR_f = { #Portugal
 	level = 2
 	required_locations_fraction = 0.8
