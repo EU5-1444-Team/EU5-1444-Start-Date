@@ -67,23 +67,23 @@ SLJ = {
     colored_emblem = {
         texture = "ce_chevron.dds"
         color1 = color2
-        mask {1}			
+        mask = { 1 }			
     }
     colored_emblem = {
         texture = "ce_chevron.dds"
         color1 = color1
-        mask {2}			
+        mask = { 2 }			
     }
     colored_emblem = {
         texture = "ce_crescent.dds"
         color1 = color1
-        mask {1}			
+        mask = { 1 }			
         instance = { position = { 0.5 0.325 } scale = { 0.35 0.35 } }				
     }
     colored_emblem = {
         texture = "ce_crescent.dds"
         color1 = color2
-        mask {2}		
+        mask = { 2 }		
         instance = { position = { 0.5 0.325 } scale = { 0.35 0.35 } }				
     }
     colored_emblem = {
@@ -129,7 +129,7 @@ EPI_tocco = {
             position = { 0.250 0.500 }
             scale = { 0.500 1.000 }
         }
-        mask {1}
+        mask = { 1 }
     }
     colored_emblem = {
         texture = "ce_eagle_doubleheaded_crowned_wide.dds"
@@ -158,7 +158,7 @@ EPI_tocco2 = {
             position = { 0.250 0.6500 }
             scale = { 0.500 0.75 }
         }
-        mask {1}
+        mask = { 1 }
     }
     colored_emblem = {
         texture = "ce_lion_rampant_wide.dds"
@@ -978,26 +978,6 @@ KNS = { # Kunság, also Cumania
 		color1 = "yellow_mid"
 		instance = { position = { 0.85 0.2 } scale = { -0.3 0.3 } }		
 	}
-	pattern = "pattern_solid.dds"
-	color1="blue_light"
-	color2 = "yellow_mid"
-	colored_emblem = {
-		texture = "ce_lion_queue_forchee_crowned_wide.dds"
-		color1 = color2
-		color2 = color2
-		color3 = color2
-		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }		
-	}
-	colored_emblem = {
-		texture = "ab_cresecent_faced.dds"
-		color1 = "white"
-		instance = { position = { 0.15 0.7 } scale = { -0.35 0.35 } }		
-	}
-	colored_emblem = {
-		texture = "ce_star_06_mena.dds"
-		color1 = "yellow_mid"
-		instance = { position = { 0.85 0.2 } scale = { -0.3 0.3 } }		
-	}
 }
 #Golden Hordes
 GTH = { # Great Horde
@@ -1707,21 +1687,6 @@ ORN = {
     }
 }
 
-MCA = {
-    # Modica
-    pattern = "pattern_solid.dds"
-    color1 = "blue_light"
-    colored_emblem = {
-        texture = "ce_eagle_crowned_wide.dds"
-        color1 = "white"
-        color2 = "white"
-        color3 = "yellow"
-        instance = {
-            position = { 0.500 0.500 }
-            scale = { 1.000 1.000 }
-        }
-    }
-}
 
 VIZ = {
     # Vizcaya
@@ -1768,7 +1733,7 @@ ATS_ancient = {
         texture = "ce_cross_asturias.dds"
         color1 = yellow
         color2 = green
-        color3 = pink
+        color3 = red
         instance = {
             position = { 0.500 0.508 }
             scale = { 0.700 0.700 }
@@ -2016,11 +1981,11 @@ JMT = {
         color1="yellow"
         color2 ="white"
         color3 ="white"
-        instance = { scale = { 0.9 0.8 } offset = { 0.0 0.0 } }
+        instance = { scale = { 0.9 0.8 } position = { 0.5 0.5 } }
     }
     textured_emblem = {
         texture = "te_border_ermine_plus.dds"
-        instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+        instance = { scale = { 1.0 1.0 } position = { 0.5 0.5 } }
     }
 }
 
@@ -2925,6 +2890,36 @@ SCA_denmark = { # Denmark Scandi
 	color3 = "white"
     sub = {
         parent = "DAN_lions" # Q1 Denmark
+		instance = { scale = { 0.49 0.49 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "DAN_lions" # Q1 Denmark
+		instance = { scale = { 0.49 0.49 } offset = { 0.51 0.51 } }
+    }
+    sub = {
+        parent = "NOR" # Q2 Norway
+		instance = { scale = { 0.49 0.49 } offset = { 0.51 0.0 } }
+    }
+    sub = {
+        parent = "SWE" # Q2 Sweden
+		instance = { scale = { 0.49 0.49 } offset = { 0.0 0.51 } }
+    }
+    sub = {
+        parent = "sub_white_cross"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_SCA_coa"
+		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+    }
+}
+SCA_skane = { # Scandinavia formed by Scania
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "blue"
+	color3 = "white"
+    sub = {
+        parent = "SKE" # Q1 Skane
 		instance = { scale = { 0.49 0.49 } offset = { 0.0 0.0 } }
     }
     sub = {
@@ -4545,5 +4540,30 @@ TIR_gorz = { # Tyrol quartered with Görz
 		parent = "sub_quartered_bold"
 		color2 = "black"
 		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
+	}
+}
+ENG_commonwealth = { # Commonwealth of England, 1649: per pale St George's cross and the Irish harp
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "white"
+	color2 = "blue"
+	color3 = "red"
+	color4 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_harp_ireland.dds"
+		color1 = color4
+		color2 = "white"
+		instance = { position = { 0.75 0.5 } scale = { 0.85 0.85 } }
+	}
+	colored_emblem = {
+		texture = "ce_cross_per_pale.dds"
+		color1 = color3
+		color2 = color3
+	}
+	colored_emblem = {
+		texture = "ce_divider_per_pale.dds"
+		color1 = "black"
+		color2 = "black"
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
 	}
 }
