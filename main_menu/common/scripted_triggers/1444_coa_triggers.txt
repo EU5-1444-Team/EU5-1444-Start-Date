@@ -150,3 +150,8 @@ coa_def_BRB_ownership_trigger = {
 		}
 	}
 }
+coa_def_LUX_ensign_trigger = { # Luxembourg
+	country_exists = c:LUX
+	c:LUX ?= { save_temporary_scope_as = custom_overlord }
+	coa_def_ensign_trigger = yes
+}

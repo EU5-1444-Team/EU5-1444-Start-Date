@@ -1424,7 +1424,7 @@ REPLACE:BOH = { # Bohemia and dynastic variants
 		coa = BOH_luxembourg
 		priority = 160
 		trigger = {
-			coa_def_luxembourg_dynasty_trigger = yes
+			coa_def_LUX_ensign_trigger = yes 
 		}
 	}
 	flag_definition = {
@@ -1612,7 +1612,7 @@ REPLACE:MFA = { # Montferrat (vanilla list + Palaiologos variant)
 	}
 }
 
-REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
+REPLACE:BRA = { # Brandenburg
 	flag_definition = {
 		coa = BRA
 		priority = 1
@@ -1628,7 +1628,172 @@ REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
 		coa = BRA_crown_scepter_sword
 		priority = 5
 		trigger = {
+	coa_def_duchy_or_higher_trigger = yes
+			OR = {
 			coa_def_kingdom_or_higher_trigger = yes
+			coa_def_date_after_1600 = yes
+			}
+		}
+	}	
+	flag_definition = {
+		coa = BRA_wittelsbach
+		priority = 10
+		trigger = {
+			OR = {
+			coa_def_wittelsbach_dynasty_trigger = yes
+			coa_def_BAV_ensign_trigger = yes
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_wittelsbach_duchy
+		priority = 11
+		trigger = {
+			OR = {
+			coa_def_wittelsbach_dynasty_trigger = yes
+			coa_def_BAV_ensign_trigger = yes
+			}
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_wittelsbach_POM
+		priority = 12
+		trigger = {
+		coa_def_pomerania_ownership_trigger = yes
+			OR = {
+			coa_def_wittelsbach_dynasty_trigger = yes
+			coa_def_BAV_ensign_trigger = yes
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_wittelsbach_duchy_POM
+		priority = 13
+		trigger = {
+			OR = {
+			coa_def_wittelsbach_dynasty_trigger = yes
+			coa_def_BAV_ensign_trigger = yes
+			}
+			coa_def_duchy_or_higher_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_wittelsbach_kingdom
+		priority = 14
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+			OR = {
+			coa_def_wittelsbach_dynasty_trigger = yes
+			coa_def_BAV_ensign_trigger = yes
+			}
+			OR = {
+			coa_def_kingdom_or_higher_trigger = yes
+			coa_def_date_after_1600 = yes
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_luxembourg
+		priority = 15
+		trigger = {
+			OR = {
+			coa_def_luxembourg_dynasty_trigger = yes
+			coa_def_LUX_ensign_trigger = yes
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_luxembourg_duchy
+		priority = 16
+		trigger = {
+			OR = {
+			coa_def_luxembourg_dynasty_trigger = yes
+			coa_def_LUX_ensign_trigger = yes
+			}
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_luxembourg_POM
+		priority = 17
+		trigger = {
+			OR = {
+			coa_def_luxembourg_dynasty_trigger = yes
+			coa_def_LUX_ensign_trigger = yes
+			}
+			coa_def_pomerania_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_luxembourg_duchy_POM
+		priority = 18
+		trigger = {
+			OR = {
+			coa_def_luxembourg_dynasty_trigger = yes
+			coa_def_LUX_ensign_trigger = yes
+			}
+			coa_def_duchy_or_higher_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_luxembourg_kingdom
+		priority = 19
+		trigger = {
+			coa_def_duchy_or_higher_trigger = yes
+			OR = {
+			coa_def_luxembourg_dynasty_trigger = yes
+			coa_def_LUX_ensign_trigger = yes
+			}
+			OR = {
+			coa_def_kingdom_or_higher_trigger = yes
+			coa_def_date_after_1600 = yes
+			}
+		}
+	}
+	flag_definition = {
+		coa = BRA_hohenzollern
+		priority = 20
+		trigger = {
+		coa_def_hohenzollern_dynasty_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_hohenzollern_duchy
+		priority = 21
+		trigger = {
+			coa_def_hohenzollern_dynasty_trigger = yes
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_hohenzollern_POM
+		priority = 22
+		trigger = {
+		coa_def_hohenzollern_dynasty_trigger = yes
+		coa_def_pomerania_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_hohenzollern_duchy_POM
+		priority = 23
+		trigger = {
+			coa_def_pomerania_ownership_trigger = yes
+			coa_def_hohenzollern_dynasty_trigger = yes
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = BRA_hohenzollern_kingdom
+		priority = 24
+		trigger = {
+			coa_def_hohenzollern_dynasty_trigger = yes
+			OR = {
+			coa_def_kingdom_or_higher_trigger = yes
+			coa_def_date_after_1600 = yes
+			}
 		}
 	}
 	flag_definition = {
@@ -1637,43 +1802,7 @@ REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
 		trigger = {
 			coa_def_hre_emperor_trigger = yes
 		}
-	}
-	flag_definition = {
-		coa = BRA_hohenzollern
-		priority = 9
-		trigger = {
-			exists = dynasty:hohenzollern_brandenburg_dynasty
-			OR = {
-				AND = {
-					has_ruler = yes
-					ruler.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
-				}
-				AND = {
-					has_ruler = no
-					has_heir = yes
-					heir.dynasty ?= dynasty:hohenzollern_brandenburg_dynasty
-				}
-			}
-		}
-	}
-	flag_definition = {
-		coa = BRA_wittelsbach
-		priority = 10
-		trigger = {
-			exists = dynasty:wittelsbach_dynasty
-			OR = {
-				AND = {
-					has_ruler = yes
-					ruler.dynasty ?= dynasty:wittelsbach_dynasty
-				}
-				AND = {
-					has_ruler = no
-					has_heir = yes
-					heir.dynasty ?= dynasty:wittelsbach_dynasty
-				}
-			}
-		}
-	}
+	}		
 	flag_definition = {
 		coa = BRA_merchant
 		priority = 100
@@ -1687,7 +1816,7 @@ REPLACE:BRA = { # Brandenburg (vanilla list + Wittelsbach variant)
 		trigger = {
 			coa_def_revolutionary_republic_trigger = yes
 		}
-	}
+	}	
 }
 
 REPLACE:HAI = { # Hainaut (vanilla list + Wittelsbach variant)

@@ -407,3 +407,80 @@ sub_bayreuth_lion = { # Nuremberg lion quarter for Bayreuth (KUL)
 		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
 	}
 }
+sub_coa_archchamberlain = { 
+	#pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "red"	
+	textured_emblem = {
+		texture = "z_coa_archchamberlain.dds"
+		instance = { position = { 0.5 0.5 } scale = { 0.4 0.4 } }
+	}
+}
+sub_bordure_red = { # Plain red bordure around a unit square (thickness 11%)
+	# no pattern: only the four bars are drawn
+	color1 = "red_secondary"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.5 0.055 } scale = { 1.0 0.11 } }
+		instance = { position = { 0.5 0.945 } scale = { 1.0 0.11 } }
+		instance = { position = { 0.055 0.5 } scale = { 0.11 1.0 } }
+		instance = { position = { 0.945 0.5 } scale = { 0.11 1.0 } }
+	}
+}
+
+sub_lorraine_shield = { # lorraine shield
+	colored_emblem = {
+		texture = "ce_escutcheon_fess.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_lorraine_rene.dds"
+		color1 = "red_secondary"
+		color2 = "white"
+		color3 = "black"
+		instance = { position = { 0.5 0.51 } scale = { 0.42 0.42 } }
+	}
+}
+
+sub_valois_anjou_modern = { # France modern (three fleurs-de-lis) within a red bordure
+	sub = { parent = "VLS_three_fleurs" }
+	sub = { parent = "sub_bordure_red" }
+}
+sub_lau_electoral_swords = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "white"
+	color3 = "red"
+
+	colored_emblem = {
+		texture = "ce_per_fess.dds"
+		color1 = color1
+		color2 = color2
+	}
+	colored_emblem = {
+		texture = "ce_swords_crossed.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color3
+	}
+}
+
+sub_lau_palatine_eagle = {
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_eagle_crowned_wide.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color2
+	}
+}
