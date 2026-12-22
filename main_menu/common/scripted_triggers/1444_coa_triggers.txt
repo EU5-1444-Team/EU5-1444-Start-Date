@@ -155,3 +155,11 @@ coa_def_LUX_ensign_trigger = { # Luxembourg
 	c:LUX ?= { save_temporary_scope_as = custom_overlord }
 	coa_def_ensign_trigger = yes
 }
+coa_def_BAV_ensign_trigger = { # Bavaria
+	country_exists = c:BAV
+	c:BAV ?= { save_temporary_scope_as = custom_overlord }
+	coa_def_ensign_trigger = yes
+}
+coa_def_hohenzollern_dynasty_trigger = {
+	scope:actor.ruler.dynasty ?= { dynasty:hohenzollern_brandenburg_dynasty ?= this }
+}
