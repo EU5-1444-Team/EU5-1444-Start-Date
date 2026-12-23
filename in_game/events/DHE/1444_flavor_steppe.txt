@@ -1173,26 +1173,32 @@ flavor_steppe.26 = { # Kalmykia Rising
 			change_location_owner = c:TRH
             add_core = c:TRH
             change_integration_level = core
+            change_control = control_radical_bonus
 		}
         location:remontnoye = {
 			change_location_owner = c:TRH
             add_core = c:TRH
             change_integration_level = core
+            change_control = control_ultimate_bonus
 		}
         location:priyutnoye = {
 			change_location_owner = c:TRH
             add_core = c:TRH
             change_integration_level = core
+            change_control = control_ultimate_bonus
 		}
         location:raguli = {
 			change_location_owner = c:TRH
             add_core = c:TRH
             change_integration_level = core
+            change_control = control_ultimate_bonus
+
 		}
         location:gorodovikovsk = {
 			change_location_owner = c:TRH
             add_core = c:TRH
             change_integration_level = core
+            change_control = control_ultimate_bonus
 		}
 
         set_capital = location:elista
@@ -1238,18 +1244,21 @@ flavor_steppe.26 = { # Kalmykia Rising
             every_location_in_area = {
                 limit = { is_ownable = yes has_owner = no }
                 change_location_owner = c:TRH
+                change_control = control_severe_bonus
             }
         }
         area:majar_area = {
             every_location_in_area = {
                 limit = { is_ownable = yes has_owner = no }
                 change_location_owner = c:TRH
+                change_control = control_severe_bonus
             }
         }
         area:matrega_area = {
             every_location_in_area = {
                 limit = { is_ownable = yes has_owner = no }
                 change_location_owner = c:TRH
+                change_control = control_severe_bonus
             }
         }
         every_owned_location = {
@@ -1330,9 +1339,6 @@ flavor_steppe.27 = { # Khoshut migration
         }
         international_organization:northern_yuan = { remove_country_from_international_organization = c:KHO }
  
-        region:tibet_region = { every_location_in_region = { discover_location = root } }
-        region:west_china_region = { every_location_in_region = { discover_location = root } }
- 
         if = {
             limit = { c:KHO = { country_rank_level < 3 } }
             c:KHO = { set_country_rank = country_rank:rank_kingdom }
@@ -1342,18 +1348,15 @@ flavor_steppe.27 = { # Khoshut migration
             change_location_owner = c:KHO
             add_core = c:KHO
             change_integration_level = core
+            change_location_rank_effect = { location_rank = location_rank:town }
+            change_control = control_radical_bonus
         }
 
         area:amdo_area = {
             every_location_in_area = {
                 limit = { is_ownable = yes has_owner = no }
                 change_location_owner = c:KHO
-            }
-        }
-        province_definition:kumkol_province = {
-            every_location_in_province_definition = {
-                limit = { is_ownable = yes has_owner = no }
-                change_location_owner = c:KHO
+                change_control = control_severe_bonus
             }
         }
  
@@ -1485,6 +1488,7 @@ flavor_steppe.28 = { # Fall of Lhasa
             change_location_owner = c:GPH
             add_core = c:GPH
             change_integration_level = core
+            change_control = control_severe_bonus
         }
  
         c:GPH = { set_capital = location:lhasa }
