@@ -2248,3 +2248,602 @@ REPLACE:NAV = { # Navarre (vanilla + the quarterly arms of the House of Evreux)
 		}
 	}
 }
+REPLACE:PLC = { # Polish-Lithuanian Commonwealth   
+	flag_definition = {
+		coa = PLC
+		subject_canton = PLC
+		priority = 1
+	}
+	flag_definition = {
+		coa = PLC_lithuania
+		subject_canton = PLC_lithuania
+		priority = 2
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+		}
+	}
+	# Hadiach Union embowed
+	flag_definition = {
+		coa = PLC_ruthenia
+		priority = 10
+		trigger = {
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}
+	}
+	flag_definition = {
+		coa = PLC_lithuania_ruthenia
+		priority = 11
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}
+	}
+	
+	# Additional quartered designs - Polish
+	flag_definition = {
+		coa = PLC_pomerania
+		priority = 20
+		trigger = {
+			coa_def_pomerania_ownership_trigger = yes
+		}
+	}		
+	flag_definition = {
+		coa = PLC_bohemia
+		priority = 21
+		trigger = {
+			coa_def_bohemia_ownership_trigger = yes
+		}
+	}		
+	flag_definition = {
+		coa = PLC_ruthenia_pomerania
+		priority = 23
+		trigger = {
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = PLC_ruthenia_bohemia
+		priority = 24            
+		trigger = {  
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+		}
+	}         
+	flag_definition = {
+		coa = PLC_bohemia_pomerania
+		priority = 25
+		trigger = {
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+		}
+	}
+	
+	# Lithuanian
+	flag_definition = {
+		coa = PLC_lithuania_novgorod
+		priority = 30
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+		}
+	}
+	flag_definition = { 
+		coa = PLC_lithuania_ruthenia_novgorod
+		priority = 31
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+		}
+	}
+		flag_definition = { 
+		coa = PLC_lithuania_bohemia_novgorod
+		priority = 32
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+		}
+	}
+		flag_definition = { 
+		coa = PLC_lithuania_bohemia_ruthenia
+		priority = 33
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+		}
+	}
+	
+	# late
+	flag_definition = {
+		coa = PLC_coa
+		subject_canton = PLC
+		priority = 50
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_lithuania_coa
+		subject_canton = PLC_lithuania
+		priority = 51
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			
+		}		
+	}
+	flag_definition = {
+		coa = PLC_ruthenia_coa
+		subject_canton = PLC_ruthenia
+		priority = 55
+		trigger = {
+			
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+			coa_def_revolutions_age_6_trigger = yes		
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_lithuania_ruthenia_coa
+		subject_canton = PLC_lithuania_ruthenia
+		priority = 54
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+			coa_def_revolutions_age_6_trigger = yes		
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_ruthenia_coa_early
+		subject_canton = PLC_ruthenia
+		priority = 52
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_lithuania_ruthenia_coa_early
+		subject_canton = PLC_lithuania_ruthenia
+		priority = 53
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+# With Bohemia
+	flag_definition = {
+		coa = PLC_bohemia_coa
+		subject_canton = PLC
+		priority = 70
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_lithuania_bohemia_coa
+		subject_canton = PLC_lithuania
+		priority = 71
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_bohemia_novgorod_coa
+		subject_canton = PLC
+		priority = 72
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_bohemia_novgorod_coa_late
+		subject_canton = PLC_lithuania
+		priority = 73
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+		}		
+	}
+	flag_definition = {
+		coa = PLC_bohemia_pomerania_coa
+		subject_canton = PLC
+		priority = 71
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_bohemia_ruthenia_coa
+		subject_canton = PLC
+		priority = 75
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_bohemia_ruthenia_coa_late
+		subject_canton = PLC_lithuania
+		priority = 76
+		trigger = {
+			
+			coa_def_bohemia_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes				
+		}		
+	}
+	flag_definition = {
+		coa = PLC_bohemia_ruthenia_coa_LIT
+		subject_canton = PLC
+		priority = 77
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_bohemia_ruthenia_coa_late_LIT
+		subject_canton = PLC_lithuania
+		priority = 78
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes				
+		}		
+	}
+	#pomerania
+	flag_definition = {
+		coa = PLC_pomerania_coa
+		subject_canton = PLC
+		priority = 60
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_pomerania_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_pomerania_ruthenia_coa
+		subject_canton = PLC
+		priority = 62
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_pomerania_ownership_trigger = yes	
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_pomerania_ruthenia_coa
+		subject_canton = PLC
+		priority = 63
+		trigger = {
+			
+			coa_def_pomerania_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_ruthenia_novgorod_coa_late
+		subject_canton = PLC
+		priority = 66
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_ruthenia_novgorod_coa_late
+		subject_canton = PLC_lithuania
+		priority = 67
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			
+			coa_def_bohemia_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes				
+		}		
+	}
+#republic
+flag_definition = {
+		coa = PLC_coa
+		subject_canton = PLC
+		priority = 150
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_lithuania_coa
+		subject_canton = PLC_lithuania
+		priority = 151
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_R_ruthenia_coa
+		subject_canton = PLC_ruthenia
+		priority = 155
+		trigger = {
+			coa_def_republic_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+			coa_def_revolutions_age_6_trigger = yes		
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_lithuania_ruthenia_coa
+		subject_canton = PLC_lithuania_ruthenia
+		priority = 154
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+			coa_def_revolutions_age_6_trigger = yes		
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_ruthenia_coa_early
+		subject_canton = PLC_ruthenia
+		priority = 152
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_lithuania_ruthenia_coa_early
+		subject_canton = PLC_lithuania_ruthenia
+		priority = 153
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+# With Bohemia
+	flag_definition = {
+		coa = PLC_R_bohemia_coa
+		subject_canton = PLC
+		priority = 170
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_lithuania_bohemia_coa
+		subject_canton = PLC_lithuania
+		priority = 171
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_R_bohemia_novgorod_coa
+		subject_canton = PLC
+		priority = 172
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_bohemia_novgorod_coa_late
+		subject_canton = PLC_lithuania
+		priority = 173
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+		}		
+	}
+	flag_definition = {
+		coa = PLC_R_bohemia_pomerania_coa
+		subject_canton = PLC
+		priority = 171
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_bohemia_ruthenia_coa
+		subject_canton = PLC
+		priority = 175
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_bohemia_ruthenia_coa_late
+		subject_canton = PLC_lithuania
+		priority = 176
+		trigger = {
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes				
+		}		
+	}
+	flag_definition = {
+		coa = PLC_R_bohemia_ruthenia_coa_LIT
+		subject_canton = PLC
+		priority = 177
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+	flag_definition = {
+		coa = PLC_R_bohemia_ruthenia_coa_late_LIT
+		subject_canton = PLC_lithuania
+		priority = 178
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_bohemia_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes				
+		}		
+	}
+	#pomerania
+	flag_definition = {
+		coa = PLC_R_pomerania_coa
+		subject_canton = PLC
+		priority = 160
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_R_pomerania_ruthenia_coa
+		subject_canton = PLC
+		priority = 162
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes	
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_R_pomerania_ruthenia_coa
+		subject_canton = PLC
+		priority = 163
+		trigger = {
+			coa_def_republic_trigger = yes
+			coa_def_pomerania_ownership_trigger = yes
+            coa_def_revolutions_age_6_trigger = yes		
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes
+		}		
+	}
+	flag_definition = {
+		coa = PLC_R_ruthenia_novgorod_coa_late
+		subject_canton = PLC
+		priority = 166
+		trigger = {
+			coa_def_lithuanian_trigger = yes
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_republic_trigger = yes
+			coa_def_novgorod_ownership_trigger = yes
+			coa_def_kiev_ownership_trigger = yes
+			coa_def_volhynia_ownership_trigger = yes
+			coa_def_halych_ownership_trigger = yes	
+		}		
+	}	
+}
