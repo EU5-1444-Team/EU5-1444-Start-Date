@@ -12,9 +12,13 @@ Writes, below main_menu/common:
   flag_definitions/001_1444_polish_kings.txt
   scripted_triggers/1444_polish_kings_triggers.txt
 
-Usage: EU5_GAME=<EU5 folder> python3 tools/generate_polish_kings.py
+A flag can only ask for a dynasty that EU5 or this mod defines. The families of
+EU4_ONLY are mere surnames in EU5. The Dynamic Tag Identity mod for EU4 has
+flags for them too: --eu4 writes those, to its tools/eu4_only_flags/common.
+
+Usage: EU5_GAME=<EU5 folder> python3 tools/generate_polish_kings.py [--eu4 FOLDER]
 """
-import glob, os, re, sys
+import argparse, glob, os, re, sys
 
 MOD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "main_menu", "common")
 GAME = os.path.join(os.environ.get("EU5_GAME", ""), "main_menu", "common")
@@ -60,6 +64,9 @@ HOUSES = {
     "kotromanic": ("kotromanic_dynasty", ""), "draculesti": ("draculesti_dynasty", ""), "bonde": ("Bonde", ""),
     "romanov": ("romanov_dynasty", ""), "tudor": ("tudor_dynasty", ""),
 }
+
+EU4_ONLY = set("""bathory wisniowiecki leszczynski poniatowski potocki lubomirski sapieha teczynski lanckoronski
+    mielzynski chodkiewicz opalinski taczanowski pac sanguszko tyszkiewicz kurnatowski""".split())
 
 LILIES = """colored_emblem = { texture = "ce_fleur_de_lis.dds" color1 = "yellow" color2 = "yellow"
     instance = { position = { 0.38 0.31 } scale = { 0.42 0.42 } }
@@ -276,25 +283,30 @@ def flag(coa, priority, triggers, canton=None):
         lines += ["\t\ttrigger = {", *(f"\t\t\t{name} = yes" for name in triggers), "\t\t}"]
     return "\n".join([*lines, "\t}"])
 
-def write(folder, text):
-    with open(f"{MOD}/{folder}/{OUT[folder]}", "w", encoding="utf-8-sig", newline="\n") as f:
+def write(root, folder, text):
+    os.makedirs(f"{root}/{folder}", exist_ok=True)
+    with open(f"{root}/{folder}/{OUT[folder]}", "w", encoding="utf-8-sig", newline="\n") as f:
         f.write(HEADER + text.rstrip("\n") + "\n")
 
 def main():
+    args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    args.add_argument("--eu4", metavar="FOLDER", help="write the flags that only EU4 can show, to this folder")
+    eu4 = args.parse_args().eu4
     if not os.path.isdir(GAME):
         raise SystemExit("set EU5_GAME to the EU5 folder")
     coats, known, lists = definitions(COATS), definitions(TRIGGERS), definitions(FLAGS)
     if FIRST_PRIORITY + len(LANDS) - 1 > LAST_PRIORITY:
         raise SystemExit("no priorities left between the lands and the absolute monarchy")
-    new, coat_texts = {}, [quartered(*row) for row in QUARTERED.items()]
-    # A dynasty without arms of its own name takes those of the surname.
-    for house, (source, _) in HOUSES.items():
-        if f"{house}_dynasty" not in coats:
-            coat_texts.append(f'{house}_dynasty = {{ pattern = "pattern_solid.dds" color1 = "red" sub = {{ parent = "{source}" }} }}\n')
-    poland = ["POL = { # Poland: the usual arms, with the king's shield", flag("POL", 1, ())]
-    commonwealth = ["REPLACE:PLC = { # Poland-Lithuania: vanilla list + the king's shield",
-                    "\t" + lists["PLC"].strip().replace("\r", "")]
-    for house in HOUSES:
+    houses = [house for house in HOUSES if (house in EU4_ONLY) == bool(eu4)]
+    new = {}
+    if eu4:  # added to the lists of this mod
+        coat_texts, poland, commonwealth = [], ["POL = {"], ["PLC = {"]
+    else:
+        coat_texts = [quartered(*row) for row in QUARTERED.items()]
+        poland = ["POL = { # Poland: the usual arms, with the king's shield", flag("POL", 1, ())]
+        commonwealth = ["REPLACE:PLC = { # Poland-Lithuania: vanilla list + the king's shield",
+                        "\t" + lists["PLC"].strip().replace("\r", "")]
+    for house in houses:
         ruled, layers = condition(house, known, new), shield(house, coats)
         coat_texts.append(coat(f"POL_king_{house}", "POL", layers))
         poland.append(flag(f"POL_king_{house}", 10, (ruled,), f"POL_king_{house}"))
@@ -303,10 +315,11 @@ def main():
             coat_texts.append(coat(name, arms, layers))
             # The house comes first: it rules out nearly every entry.
             commonwealth.append(flag(name, FIRST_PRIORITY + rank, (ruled, *triggers), name))
-    write(COATS, "\n".join(coat_texts))
-    write(TRIGGERS, "\n".join(new.values()))
-    write(FLAGS, "\n".join([*poland, "}", "", *commonwealth, "}"]))
-    print(f"{len(HOUSES)} houses, {len(HOUSES) * (len(LANDS) + 1)} flags, {len(new)} new triggers")
+    root = eu4 or MOD
+    write(root, COATS, "\n".join(coat_texts))
+    write(root, TRIGGERS, "\n".join(new.values()))
+    write(root, FLAGS, "\n".join([*poland, "}", "", *commonwealth, "}"]))
+    print(f"{len(houses)} houses, {len(houses) * (len(LANDS) + 1)} flags, {len(new)} new triggers -> {root}")
 
 if __name__ == "__main__":
     sys.exit(main())
