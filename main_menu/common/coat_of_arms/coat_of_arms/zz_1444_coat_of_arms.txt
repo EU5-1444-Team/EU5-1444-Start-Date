@@ -4547,3 +4547,838 @@ TIR_gorz = { # Tyrol quartered with Görz
 		instance = { scale = { 1.0 1.0 } offset = { 0.0 0.0 } }
 	}
 }
+PLC_bohemia = { # Poland PLC with Bohemia
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_POL"  # Q1 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_LIT" # Q2 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_BOH" # Q3 Bohemia
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_POL" # Q4 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_ruthenia_bohemia = { # Poland PLC with Bohemia & Ruthenia
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_POL"  # Q1 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_BOH" # Q2 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_KIE" # Q3 Kiev
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_LIT" # Q4 Bohemia
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_ruthenia_pomerania = { # Poland PLC with Pomerania & Ruthenia
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_POL"  # Q1 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_KIE" # Q2 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_POM" # Q3 Kiev
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_LIT" # Q4 Pomerania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_pomerania = { # Poland PLC with Pomerania
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_POL"  # Q1 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_LIT" # Q2 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_POM" # Q3 Pomerania
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_POL" # Q4 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_bohemia_pomerania = { # Poland PLC with Bohemia & Pomerania
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_POL"  # Q1 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_BOH" # Q2 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_POM" # Q3 Bohemia
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_LIT" # Q4 Pomerania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_lithuania_ruthenia_novgorod = { # Lithuania PLC w/ Novgorod & Ruthenia
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_LIT"  # Q1 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_KIE" # Q2 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_NOV" # Q3 Novgorod
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_POL" # Q4 Ruthenia
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_lithuania_bohemia = { # Lithuania PLC with Novgorod
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_LIT"  # Q1 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_POL" # Q2 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_BOH" # Q3 Novgorod
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_LIT" # Q4 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_lithuania_bohemia_ruthenia = { # Lithuania PLC with Novgorod
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_LIT"  # Q1 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_BOH" # Q2 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_KIE" # Q3 Novgorod
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_POL" # Q4 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_lithuania_bohemia_novgorod = { # Lithuania PLC with Novgorod
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+
+    sub = {
+        parent = "sub_LIT"  # Q1 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.0 } }
+    }
+    sub = {
+        parent = "sub_BOH" # Q2 Poland
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.0 } }
+    }
+    sub = {
+        parent = "sub_NOV" # Q3 Novgorod
+		instance = { scale = { 0.5 0.5 } offset = { 0.0 0.5 } }
+    }
+    sub = {
+        parent = "sub_POL" # Q4 Lithuania
+		instance = { scale = { 0.5 0.5 } offset = { 0.5 0.5 } }
+    }
+    sub = {
+        parent = "sub_quartered_plc"
+		color1 = "yellow"
+		color2 = "yellow"
+    }
+}
+PLC_ruthenia_coa = { # January uprising flag
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "te_coa_poland_lithuania_ruthenia.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_ruthenia_coa_early = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "te_coa_poland_lithuania_ruthenia.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_lithuania_ruthenia_coa_early = { # Lithuanian version
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "te_coa_lithuania_poland_ruthenia.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_BOH.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_lithuania_bohemia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_BOH_LIT.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_pomerania_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_BOH_POM.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_ruthenia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_BOH_UKR.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_ruthenia_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_PLC_BOH_UKR.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_novgorod_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_NOV_BOH_LIT.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_ruthenia_coa_LIT = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_BOH_UKR_LIT.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_ruthenia_coa_late_LIT = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_PLC_BOH_UKR_LIT.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_bohemia_novgorod_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_PLC_NOV_BOH_LIT.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_ruthenia_novgorod_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_NOV_UKR_LIT.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_ruthenia_novgorod_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_PLC_NOV_UKR_LIT.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_pomerania_ruthenia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_POM_UKR.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_pomerania_ruthenia_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_PLC_POM_UKR.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+PLC_pomerania_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_PLC_POM.dds"
+		instance = { position = { 0.375 0.5 } scale = { 0.95 0.95 } }
+	}
+}
+
+
+
+PLC_R_ruthenia_coa = { # January uprising flag
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "te_R_coa_poland_lithuania_ruthenia.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_ruthenia_coa_early = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "te_R_coa_poland_lithuania_ruthenia.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_lithuania_ruthenia_coa = { # Lithuanian version
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "te_R_coa_lithuania_poland_ruthenia.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_lithuania_ruthenia_coa_early = { # Lithuanian version
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "te_R_coa_lithuania_poland_ruthenia.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_BOH.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_lithuania_bohemia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_BOH_LIT.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_pomerania_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_BOH_POM.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_ruthenia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_BOH_UKR.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_ruthenia_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_BOH_UKR.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_novgorod_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_NOV_BOH_LIT.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_ruthenia_coa_LIT = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_BOH_UKR_LIT.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_ruthenia_coa_late_LIT = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_BOH_UKR_LIT.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_bohemia_novgorod_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_NOV_BOH_LIT.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_ruthenia_novgorod_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_NOV_UKR_LIT.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_ruthenia_novgorod_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_NOV_UKR_LIT.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_pomerania_ruthenia_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_POM_UKR.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_pomerania_ruthenia_coa_late = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_POM_UKR.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
+PLC_R_pomerania_coa = { # 
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "blue"
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.33 } }
+	}
+	textured_emblem = {
+		texture = "z_R_PLC_POM.dds"
+		instance = { position = { 0.375 0.55 } scale = { 1.1 1.1 } }
+	}
+}
