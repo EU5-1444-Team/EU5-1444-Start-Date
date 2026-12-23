@@ -150,3 +150,78 @@ coa_def_BRB_ownership_trigger = {
 		}
 	}
 }
+coa_def_LUX_ensign_trigger = { # Luxembourg
+	country_exists = c:LUX
+	c:LUX ?= { save_temporary_scope_as = custom_overlord }
+	coa_def_ensign_trigger = yes
+}
+coa_def_BAV_ensign_trigger = { # Bavaria
+	country_exists = c:BAV
+	c:BAV ?= { save_temporary_scope_as = custom_overlord }
+	coa_def_ensign_trigger = yes
+}
+coa_def_hohenzollern_dynasty_trigger = { # hohenzollern
+	scope:actor.ruler.dynasty ?= {
+		OR = {			
+			dynasty:hohenzollern_dynasty ?= this
+			dynasty:hohenzollern_nurnberg_dynasty ?= this
+			dynasty:hohenzollern_brandenburg_dynasty ?= this
+		}
+	}
+}
+coa_def_danish_trigger = {
+	scope:actor ?= {
+		exists = culture
+		culture = culture:danish
+	}
+}
+coa_def_swedish_trigger = {
+	scope:actor ?= {
+		exists = culture
+		culture = culture:swedish
+	}
+}
+coa_def_norwegian_trigger = {
+	scope:actor ?= {
+		exists = culture
+		culture = culture:norwegian
+	}
+}
+coa_def_SKE_trigger = { # Scania
+	scope:actor ?= { has_or_had_tag = SKE }
+}
+coa_def_own_ireland = {
+	scope:actor ?= {
+		any_owned_location = { region = region:ireland_region }
+	}
+}
+coa_def_spanish_cross_trigger = { # Spain flies the Cross of Burgundy itself, see SPA in the vanilla flag definitions
+	coa_def_reformation_age_4_trigger = yes
+	country_exists = c:SPA
+	c:SPA ?= {
+		OR = {
+			country_rank = country_rank:rank_kingdom
+			country_rank = country_rank:rank_empire
+		}
+		any_subject_or_below = {
+			is_subject_type = colonial_nation
+			capital ?= { continent = continent:america }
+		}
+	}
+}
+coa_def_SPA_is_monarchy_trigger = {
+	country_exists = c:SPA
+	c:SPA ?= { coa_monarchy_trigger = yes }
+}
+coa_def_evreux_ownership_trigger = {
+	scope:actor ?= {
+		OR = {
+			owns = location:evreux
+			any_subject_or_below = { owns = location:evreux }
+		}
+		OR = {
+			NOT = { country_exists = c:EVR }
+			any_subject_or_below = { this = c:EVR }
+		}
+	}
+}
