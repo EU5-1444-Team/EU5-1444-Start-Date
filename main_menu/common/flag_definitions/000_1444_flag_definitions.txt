@@ -1445,7 +1445,7 @@ REPLACE:BOH = { # Bohemia and dynastic variants
 	}
 }
 
-GEL = { # Guelders under the houses of Egmond and Jülich
+GEL = { # Guelders under the houses of Egmond, Jülich and La Marck
 	flag_definition = {
 		coa = GEL
 		priority = 1
@@ -1460,6 +1460,81 @@ GEL = { # Guelders under the houses of Egmond and Jülich
 					ruler.dynasty ?= dynasty:julich_dynasty
 				}
 			}
+		}
+	}
+	flag_definition = {
+		coa = GEL_la_marck
+		priority = 50
+		trigger = {
+			coa_def_monarchy_trigger = yes
+			scope:actor ?= { ruler.dynasty ?= dynasty:mark_dynasty }
+		}
+	}
+}
+
+REPLACE:BRG = { # Berg (vanilla list + La Marck variant)
+	flag_definition = {
+		coa = BRG
+		priority = 1
+	}
+	flag_definition = {
+		coa = BRG_julich
+		priority = 10
+		trigger = {
+			coa_def_julich_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = GEL_la_marck
+		priority = 50
+		trigger = {
+			coa_def_monarchy_trigger = yes
+			scope:actor ?= { ruler.dynasty ?= dynasty:mark_dynasty }
+		}
+	}
+	flag_definition = {
+		coa = BRG_grand_duchy
+		priority = 100
+		trigger = {
+			coa_def_republic_trigger = yes
+		}
+	}
+}
+
+REPLACE:JUL = { # Jülich (vanilla list without Heimbach + Egmond and La Marck variants)
+	flag_definition = {
+		coa = JUL
+		priority = 1
+	}
+	flag_definition = {
+		coa = JUL_berg
+		priority = 10
+		trigger = {
+			coa_def_berg_ownership_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = JUL_late
+		priority = 20
+		trigger = {
+			coa_def_absolutism_age_5_trigger = yes
+			coa_def_duchy_or_higher_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = GEL_julich
+		priority = 40
+		trigger = {
+			coa_def_monarchy_trigger = yes
+			scope:actor ?= { ruler.dynasty ?= dynasty:egmond_dynasty }
+		}
+	}
+	flag_definition = {
+		coa = GEL_la_marck
+		priority = 50
+		trigger = {
+			coa_def_monarchy_trigger = yes
+			scope:actor ?= { ruler.dynasty ?= dynasty:mark_dynasty }
 		}
 	}
 }
